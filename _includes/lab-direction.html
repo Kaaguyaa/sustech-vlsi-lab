@@ -1,0 +1,34 @@
+<div class="field-intro">
+  <a class="field-back" href="{{ local_root }}index.html#research">← {{ t.research }}</a>
+  <h1>{{ direction.title[page.locale] | escape }}</h1>
+  <p>{{ direction.intro[page.locale] | escape }}</p>
+</div>
+<ul class="category-index research-index">
+  {% for topic in direction.subtopics %}<li><a href="#{{ topic.id }}">{{ topic.name[page.locale] | escape }}</a></li>{% endfor %}
+</ul>
+{% for topic in direction.subtopics %}
+<section class="chip-gallery" id="{{ topic.id }}">
+  <h2>{{ topic.name[page.locale] | escape }}</h2>
+  <p class="subtopic-intro">{{ topic.intro[page.locale] | escape }}</p>
+  {% assign matches = site.data[direction.gallery] | where: 'subtopic', topic.id %}
+  {% for chip in matches %}
+    <article class="chip" id="{{ topic.id }}-{{ forloop.index }}">
+      <h3>{{ chip.name[page.locale] | escape }}</h3>
+      <p class="chip-function">{{ chip.function[page.locale] | escape }}</p>
+      <dl class="chip-specs">
+        <div><dt>{{ chip.process_label[page.locale] | default: t.process }}</dt><dd>{{ chip.process | escape }}</dd></div>
+        <div><dt>{{ chip.metric_label[page.locale] | default: t.measured }}</dt><dd>{{ chip.metrics[page.locale] | escape }}</dd></div>
+      </dl>
+      <div class="chip-figures">
+        {% for figure in chip.figures %}
+          <figure>
+            <a href="{{ page.root }}{{ figure.image | escape }}"><img loading="lazy" src="{{ page.root }}{{ figure.image | escape }}" alt="{{ figure.caption[page.locale] | escape }}"></a>
+            <figcaption>{{ figure.caption[page.locale] | escape }}</figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+      <p class="chip-source">{{ t.paper_source }} · <a href="https://doi.org/{{ chip.doi | escape }}">{{ chip.venue | escape }} {{ chip.year }}</a></p>
+    </article>
+  {% endfor %}
+</section>
+{% endfor %}

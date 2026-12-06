@@ -1,0 +1,30 @@
+<ul class="category-index" aria-label="{{ t.team }}"><li><a href="#pi">{{ t.people }}</a></li>{% for group in site.data.team.groups %}<li><a href="#group-{{ forloop.index }}">{{ group.title[page.locale] | escape }} <small>{{ group.members.size }}</small></a></li>{% endfor %}</ul>
+<section class="directory-section" id="pi">
+  <h2>{{ t.people }}</h2>
+  <div class="person"><img src="{{ page.root }}images/longyang-lin.jpg" alt="{{ t.pi }}" width="332" height="350">
+    <div><h3>{{ t.pi }}</h3>{% for paragraph in t.bio %}<p class="pi-bio">{{ paragraph | escape }}</p>{% endfor %}</div>
+  </div>
+</section>
+{% for group in site.data.team.groups %}
+  {% assign group_number = forloop.index %}
+  <section class="directory-section" id="group-{{ group_number }}">
+    <h2>{{ group.title[page.locale] | escape }}</h2>
+    <ul class="roster">
+      {% for member in group.members %}
+        <li id="member-{{ group_number }}-{{ forloop.index }}" class="member">
+          {% if member.image %}<img loading="lazy" src="{{ page.root }}{{ member.image | escape }}" alt="{{ member.name[page.locale] | escape }}">{% endif %}
+          <div class="member-info"><h3>{{ member.name[page.locale] | escape }}</h3><p>{{ member.role[page.locale] | escape }}</p>
+            {% if member.bio or member.gallery or member.email or member.phone %}
+              <details><summary>{{ t.bio_link }}</summary>
+                {% if member.bio %}<p class="body-copy">{{ member.bio[page.locale] | escape | newline_to_br }}</p>{% endif %}
+                {% if member.email %}<p><a href="mailto:{{ member.email | escape }}">{{ member.email | escape }}</a></p>{% endif %}
+                {% if member.phone %}<p><a href="tel:{{ member.phone | escape }}">{{ member.phone | escape }}</a></p>{% endif %}
+                {% for photo in member.gallery %}<img class="gallery-photo" src="{{ page.root }}{{ photo | escape }}" loading="lazy" alt="{{ member.name[page.locale] | escape }}">{% endfor %}
+              </details>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

@@ -1,0 +1,19 @@
+<div class="news-list">
+  {% for story in dated_news %}
+    {% if story.blocks.size == 0 %}
+      <div class="news-item news-headline-only" id="story-{{ story.id }}"><time datetime="{{ story.date }}">{{ story.date }}</time><strong>{{ story.title[page.locale] | escape }}</strong></div>
+      {% continue %}
+    {% endif %}
+    <details class="news-item" id="story-{{ story.id }}">
+      <summary{% if story.previous_id %} id="story-{{ story.previous_id }}"{% endif %}><time datetime="{{ story.date }}">{{ story.date }}</time><strong>{{ story.title[page.locale] | escape }}</strong></summary>
+      <article>
+        {% if story.original_date %}<p class="journal">{{ t.published }} <time datetime="{{ story.original_date }}">{{ story.original_date }}</time></p>{% endif %}
+        {% for block in story.blocks %}
+          {% if block.image %}<figure><img src="{{ page.root }}{{ block.image | escape }}" loading="lazy" alt="{{ block.alt[page.locale] | escape }}">
+            {% if block.caption[page.locale] %}<figcaption>{{ block.caption[page.locale] | escape }}</figcaption>{% endif %}</figure>
+          {% elsif block.text %}<p>{{ block.text[page.locale] | escape | newline_to_br }}</p>{% endif %}
+        {% endfor %}
+      </article>
+    </details>
+  {% endfor %}
+</div>

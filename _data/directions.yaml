@@ -1,0 +1,98 @@
+- slug: full-stack-ai
+  gallery: chips_ai
+  title:
+    zh: 高能效人工智能芯片全栈设计
+    en: Full-Stack Design of Energy-Efficient AI Chips
+  intro:
+    zh: 面向端侧 AI 推理加速，研究从存储电路、处理器架构到编译部署的全栈设计，支持计算机视觉、大语言模型、多模态与具身智能应用。
+    en: Our work on edge AI inference spans memory circuits, processor architectures, and compiler deployment for computer vision, large language models, multimodal systems, and embodied AI.
+  subtopics:
+  - id: memory-computing
+    name:
+      zh: 多层次融合存内计算
+      en: Multi-Level Compute-in-Memory
+    intro:
+      zh: 结合 SRAM、eDRAM 等易失存储器和 RRAM、MRAM、FeRAM 等非易失存储器，研究数字与模拟存内计算电路。
+      en: We explore digital and analog compute-in-memory with volatile memories such as SRAM and eDRAM and nonvolatile memories such as RRAM, MRAM, and FeRAM.
+  - id: npu
+    name:
+      zh: 高灵活性NPU架构
+      en: Flexible NPU Architectures
+    intro:
+      zh: 针对 CNN 与 Transformer 的算子和数据复用方式，研究基于存内计算的自适应数据流架构。
+      en: We develop adaptive compute-in-memory dataflows for the operators and data reuse patterns of CNN and Transformer inference.
+  - id: vector
+    name:
+      zh: 高通量向量处理器
+      en: High-Throughput Vector Processors
+    intro:
+      zh: 研究 32 路 SIMD 向量处理架构，通过算法与硬件协同设计加速 Softmax 和 LayerNorm 等算子。
+      en: We study 32-way SIMD vector processing and co-design algorithms and hardware for operators such as Softmax and LayerNorm.
+  - id: software
+    name:
+      zh: 高效全软件栈
+      en: Efficient AI Software Stack
+    intro:
+      zh: 以定制 AI 编译器贯通模型导入、算子映射、代码生成与硬件部署。
+      en: Our custom AI compiler connects model import, operator mapping, code generation, and deployment on hardware.
+- slug: extreme-environments
+  gallery: chips_extreme
+  title:
+    zh: 极端条件芯片设计
+    en: Chip Design for Extreme Environments
+  intro:
+    zh: 面向超低温量子纠错和强辐射环境下的图像感知，研究低温计算、片上温度监测和受辐照像素的在线修复。
+    en: We design chips for quantum error correction at cryogenic temperatures and for imaging under radiation. Our work covers cryogenic computation, on-chip thermal monitoring, and online repair of irradiated
+      pixels.
+  subtopics:
+  - id: quantum-decoding
+    name:
+      zh: 超低温量子纠错加速器
+      en: Cryogenic Quantum Error-Correction Accelerators
+    intro:
+      zh: 面向 4 K 环境下的量子纠错解码，研究低温标准单元库、解码器架构及功耗优化。
+      en: We investigate cryogenic standard-cell libraries, decoder architectures, and power optimization for quantum error correction at 4 K.
+  - id: cryo-digital
+    name:
+      zh: 超低温数字电路
+      en: Cryogenic Digital Circuits
+    intro:
+      zh: 研究双边电压缩放与低温标准单元设计，降低超低温数字电路的电压摆幅和功耗。
+      en: We use bi-voltage scaling and cryogenic standard-cell design to reduce voltage swings and power consumption in cryogenic digital circuits.
+  - id: thermal-monitoring
+    name:
+      zh: 低温热监测
+      en: Cryogenic Thermal Monitoring
+    intro:
+      zh: 面向 4–400 K 宽温区，研究小面积、低功耗、高线性度的分布式温度传感器。
+      en: We design compact, low-power distributed sensors for linear temperature monitoring over 4–400 K.
+  - id: radiation-imaging
+    name:
+      zh: 抗辐射自愈图像传感
+      en: Self-Healing Image Sensors for Radiation Environments
+    intro:
+      zh: 利用像素级局部退火在线修复辐射损伤，并结合片上神经形态推理实现图像识别。
+      en: We use local annealing to repair radiation damage at the pixel level and combine sensing with on-chip neuromorphic inference for image recognition.
+- slug: ultra-low-power
+  gallery: chips_low_power
+  title:
+    zh: 超低功耗芯片设计
+    en: Ultra-Low-Power Chip Design
+  intro:
+    zh: 面向无电池物联网终端与可穿戴设备，研究长时间运行所需的时钟电路，以及从环境中采集、转换和管理微弱能量的电路。
+    en: For batteryless IoT nodes and wearables, we study the clock circuits needed for sustained operation and the circuits that harvest, convert, and manage small amounts of ambient energy.
+  subtopics:
+  - id: crystal-oscillators
+    name:
+      zh: 亚纳瓦晶体振荡器
+      en: Subnanowatt Crystal Oscillators
+    intro:
+      zh: 通过零电压检测与闭环时序控制，在 −40 °C 至 125 °C 范围内维持低功耗晶体振荡。
+      en: We use zero-voltage detection and closed-loop timing control to sustain low-power crystal oscillation from −40 °C to 125 °C.
+  - id: energy-harvesting
+    name:
+      zh: 微能量采集与电源管理
+      en: Energy Harvesting and Power Management
+    intro:
+      zh: 研究从微弱环境能源取电的电路，以及随可用功率调整供电和负载的电源管理方法，使无电池终端能够持续运行。
+      en: We study circuits that harvest weak ambient energy and power-management techniques that adapt the supply and load so that batteryless devices can sustain operation.

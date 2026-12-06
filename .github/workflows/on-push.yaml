@@ -1,27 +1,53 @@
-name: on-push
-run-name: On push to main
+name: Publish lab website
 
 on:
-  # run on commit to main branch
   push:
-    branches:
-      - main
-
-  # run manually by user
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  actions: read
-  contents: write
-  pull-requests: write
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
-  update-citations:
-    # skip first run because nothing enabled or setup yet
-    if: github.run_number != 1
-    uses: ./.github/workflows/update-citations.yaml
-    secrets: inherit
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build bilingual website
+        env:
+          JEKYLL_ENV: production
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
+        run: |
+          printf '\nurl: %s\n' "$PAGES_ORIGIN" >> _config.yaml
+          bundle exec jekyll build --baseurl "$PAGES_BASE_PATH"
+          test -s _site/index.html && test -s _site/en/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
 
-  build-site:
-    needs: update-citations
-    uses: ./.github/workflows/build-site.yaml
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

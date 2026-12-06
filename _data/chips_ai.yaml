@@ -1,0 +1,141 @@
+- subtopic: memory-computing
+  name:
+    zh: 全模拟感知与推理视觉芯片
+    en: Fully Analog Vision SoC
+  process: 55 nm CMOS · 1T1R RRAM
+  function:
+    zh: 将 128 × 128 像素阵列与 2 Mbit 多级 RRAM 集成在同一芯片上，利用电压和脉宽信号完成从图像感知到多层卷积推理的处理。
+    en: A 128 × 128 pixel array and 2 Mbit of multilevel RRAM share a voltage- and pulse-width-domain signal path for image sensing and multilayer convolutional inference.
+  metrics:
+    zh: 多层推理模式下，系统能效达 345.54 TOPS/W。在 400 帧/秒下，含感知前端的芯片平均功耗为 252 µW。15 层网络在 CIFAR-10 上的实测 Top-1 准确率为 87.4%。
+    en: In multilayer inference mode, the system achieved 345.54 TOPS/W and drew 252 µW on average at 400 frames/s, including the sensing front end. A 15-layer network achieved 87.4% measured top-1 accuracy on CIFAR-10.
+  venue: JSSC
+  year: 2026
+  doi: 10.1109/JSSC.2026.3737258
+  figures:
+    - image: images/chips/ai/vision-soc-die.webp
+      caption:
+        zh: 3.3 × 2.7 mm 裸片，标出了像素阵列和 RRAM 等模块。
+        en: The 3.3 × 2.7 mm die with the pixel array and RRAM blocks identified.
+    - image: images/chips/ai/vision-soc-test.webp
+      caption:
+        zh: 测试平台，包括芯片板、FPGA 控制器、示波器和显示测试图案的屏幕。
+        en: The test bench with the chip board, FPGA controller, oscilloscope, and test-pattern monitor.
+- subtopic: npu
+  name:
+    zh: AdaPIM 通用视觉存算一体加速器
+    en: AdaPIM General-Purpose Vision Accelerator
+  process: 22 nm CMOS
+  function:
+    zh: 编译器为不同视觉模型配置存算一体阵列。芯片动态调整计算宏之间的并行方式，并在寄存器和全局缓冲区复用特征数据，支持卷积网络及视觉 Transformer。
+    en: A compiler configures the compute-in-memory array for each vision model. The chip adapts parallelism across macros and reuses features in registers and a global buffer to run CNNs and vision Transformers.
+  metrics:
+    zh: 在 0.55 V、84 MHz 和 INT8 精度下，峰值芯片能效达 63.9 TOPS/W。四种视觉模型的系统延迟为 1.87–17.16 ms/帧，包含外部存储器访问时间。
+    en: Peak chip efficiency was 63.9 TOPS/W at 0.55 V and 84 MHz with INT8 arithmetic. System latency across four vision models ranged from 1.87 to 17.16 ms/frame, including external memory access.
+  venue: JSSC
+  year: 2026
+  doi: 10.1109/JSSC.2026.3654682
+  figures:
+    - image: images/chips/ai/adapim-die.webp
+      caption:
+        zh: 裸片上的四个存算核心、向量处理器和全局缓冲区。
+        en: The die with its four compute-in-memory cores, vector processor, and global buffer.
+    - image: images/chips/ai/adapim-test.webp
+      caption:
+        zh: 实物测试平台，芯片测试板经 FPGA 板连接上位机。
+        en: The test-chip PCB connects to the host computer through an FPGA board.
+- subtopic: vector
+  name:
+    zh: AdaPIM 的 32 路 SIMD 向量单元
+    en: AdaPIM 32-Lane SIMD Vector Core
+  process: 22 nm CMOS
+  function:
+    zh: 在 AdaPIM 中，向量单元承担 Transformer 的 Softmax 和层归一化（LayerNorm）。第一条流水线计算当前向量的统计量，第二条流水线同时归一化前一个向量。
+    en: AdaPIM uses its vector core for Transformer Softmax and layer normalization. One pipeline collects statistics for the current vector while a second pipeline normalizes the preceding vector.
+  metric_label: {zh: 算子评测, en: Operator evaluation}
+  metrics:
+    zh: 在 1,024 × 1,024 矩阵上，相较三遍扫描、单流水线的基线，两遍扫描算法减少 33% 的访存，结合双流水线后延迟降低 59%。流水线填满后每周期输出 32 个结果。
+    en: On a 1,024 × 1,024 matrix, the two-pass algorithm reduced memory accesses by 33% relative to a three-pass, single-pipeline baseline. Adding the second pipeline cut latency by 59% relative to that baseline. The core produces 32 outputs per cycle in steady state.
+  venue: JSSC
+  year: 2026
+  doi: 10.1109/JSSC.2026.3654682
+  figures:
+    - image: images/chips/ai/adapim-simd.webp
+      caption:
+        zh: Softmax 和层归一化共用的双流水线及相邻向量的执行时序。
+        en: The two pipelines shared by Softmax and layer normalization, with the execution schedule for consecutive vectors.
+    - image: images/chips/ai/adapim-vector-eval.webp
+      caption:
+        zh: 从三遍扫描改为两遍扫描，再加入流水线并行后的归一化访存量和延迟。
+        en: Normalized memory accesses and latency after introducing the two-pass algorithm and then pipeline parallelism.
+- subtopic: software
+  name:
+    zh: CIMWise 存内计算端到端编译器
+    en: CIMWise End-to-End Compiler for Compute-in-Memory
+  process: IREE / MLIR
+  process_label: {zh: 编译框架, en: Compiler framework}
+  function:
+    zh: 基于 IREE 的前端接收神经网络模型，定制后端联合搜索存算阵列的并行方式、分块执行顺序和缓冲区分配，将调度策略编译成可在目标平台运行的程序。
+    en: An IREE frontend imports neural networks. A custom backend jointly searches array parallelism, tile execution order, and buffer allocation, then compiles the selected schedule into a program for the target platform.
+  metric_label: {zh: 编译策略评测, en: Compiler evaluation}
+  metrics:
+    zh: 原文在同一 AdaPIM 架构上比较不同编译策略。六项基准中，与 CIM-MLC 相比，CIMWise 使总体能耗降低 58%、延迟降低 19%。作者还使用 22 nm AdaPIM 芯片验证了端到端部署，并用实测结果核对模拟器。
+    en: Across six benchmarks on the same AdaPIM architecture, CIMWise reduced overall energy consumption by 58% and latency by 19% relative to CIM-MLC. The authors also verified end-to-end deployment on a 22 nm AdaPIM chip and checked their simulator against measurements.
+  venue: ICCAD
+  year: 2025
+  doi: 10.1109/ICCAD66269.2025.11240989
+  figures:
+    - image: images/chips/ai/cimwise-tuning.webp
+      caption:
+        zh: 自动调优框架搜索并行方式、调度和缓冲区分配，依据硬件代价模型选择方案。
+        en: The auto-tuner explores parallelism, scheduling, and buffer allocation against a hardware cost model.
+    - image: images/chips/ai/cimwise-platform.webp
+      caption:
+        zh: 编译器在上位机生成可执行文件，经 FPGA 驱动 AdaPIM 测试芯片运行模型。
+        en: Host-generated executables run through an FPGA connected to the AdaPIM test chip.
+- subtopic: memory-computing
+  name:
+    zh: 8T SRAM 数字存内计算宏
+    en: 8T SRAM Digital Compute-in-Memory Macro
+  process: 22 nm CMOS
+  function:
+    zh: 在 6T SRAM 锁存器内嵌入两个晶体管实现 NOR 运算，使每个 8T 存储单元能直接完成一位数字乘法。测试芯片集成了 64 × 64 个存算单元。
+    en: Two added transistors embed a NOR function in a 6T SRAM latch so each 8T bitcell can perform a one-bit digital multiplication. The test chip contains a 64 × 64 array of these bitcells.
+  metrics:
+    zh: 在 0.55 V、INT4 精度、输入翻转率 6.25% 和权重稀疏度 90% 的条件下，存算宏实测峰值能效为 126 TOPS/W。
+    en: The macro reached a measured peak efficiency of 126 TOPS/W at 0.55 V with INT4 arithmetic, a 6.25% input toggle rate, and 90% weight sparsity.
+  venue: TCAS-II
+  year: 2025
+  doi: 10.1109/TCSII.2025.3583043
+  figures:
+    - image: images/chips/ai/8t-die.webp
+      caption:
+        zh: 22 nm 裸片上的 8T SRAM 宏、测试控制电路和移位器。
+        en: The 8T SRAM macro, test controller, and shifter on the 22 nm die.
+    - image: images/chips/ai/8t-efficiency.webp
+      caption:
+        zh: 不同供电电压、输入翻转率和权重稀疏度下的宏实测能效。
+        en: Measured macro efficiency at different supply voltages, input toggle rates, and weight sparsities.
+- subtopic: memory-computing
+  name:
+    zh: 64 kb STT-MRAM 非易失数字存内计算宏
+    en: 64 kb STT-MRAM digital compute-in-memory macro
+  process: 40 nm STT-MRAM
+  function:
+    zh: 在存储单元内完成乘法和数字化，在计算宏内进行可重构精度的数字累加，支持 4、8、12 和 16 位并行矩阵向量乘法。
+    en: The bitcells perform multiplication and digitization in place. A precision-reconfigurable digital accumulator supports parallel matrix–vector multiplication at 4, 8, 12, and 16 bits.
+  metrics:
+    zh: 在上述精度配置下，实测计算延迟为 7.4–29.6 ns，能效为 7.02–112.3 TOPS/W。8 位残差网络和 16 位物理信息神经网络均达到对应软件基准的推理精度。
+    en: Across these precision settings, measured latency ranged from 7.4 to 29.6 ns and energy efficiency from 7.02 to 112.3 TOPS/W. The macro matched software inference accuracy on an 8-bit residual network and on 16-bit physics-informed neural networks.
+  venue: Nature Electronics
+  year: 2025
+  doi: 10.1038/s41928-025-01479-y
+  figures:
+    - image: images/chips/ai/mram-die.webp
+      caption:
+        zh: STT-MRAM 数字存内计算宏及片上测试模块。
+        en: STT-MRAM digital compute-in-memory macro and on-chip test modules.
+    - image: images/chips/ai/mram-test.webp
+      caption:
+        zh: 推理测试平台，包括芯片测试板、NI PXIe 控制系统和用于测量功耗的源表。
+        en: The inference test bench includes the chip board, NI PXIe control system, and source-measure units for power measurements.

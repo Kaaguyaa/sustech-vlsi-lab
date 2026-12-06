@@ -61,6 +61,31 @@ jobs:
           # add files user instance of template needs, but template itself doesn't
           mv -f .github/user_pull_request_template.md .github/pull_request_template.md
 
+      - name: Commit changed files
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          branch: gh-pages
+          commit_message: "Clear branch"
+
+      - name: Checkout main branch contents
+        uses: actions/checkout@v7
+
+      - name: Remove files user doesn't need
+        run: |
+          # remove files template itself needs, but user instance of template doesn't
+          rm -rf \
+            CHANGELOG.md \
+            testbed.md \
+            .github/ISSUE_TEMPLATE \
+            .github/DISCUSSION_TEMPLATE \
+            .github/workflows/versioning.yaml \
+            .github/pull_request_template.md \
+
+      - name: Rename files
+        run: |
+          # add files user instance of template needs, but template itself doesn't
+          mv -f .github/user_pull_request_template.md .github/pull_request_template.md
+
       - name: Set vars for personalization
         run: |
           user="${{ github.repository_owner }}"

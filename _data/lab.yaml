@@ -1,0 +1,63 @@
+email: linly@sustech.edu.cn
+zh:
+  corresponding_author: 通讯作者
+  equal_author: 共同第一作者
+  team: 团队成员
+  publications: 学术成果
+  news: 新闻动态
+  all_people: 查看全体成员
+  all_works: 查看全部成果
+  all_news: 查看全部新闻
+  bio_link: 个人简介
+  record_link: 查看原文
+  published: 原文发布日期
+  name: 低功耗智能感算IC设计实验室
+  university: 南方科技大学
+  school: 深港微电子学院
+  intro: 我们研究芯片如何在有限的能量下感知和处理信息，工作涵盖超低功耗数字电路、多传感器融合芯片和高能效人工智能处理器。
+  research: 研究方向
+  gallery: 芯片展示
+  process: 工艺
+  measured: 实测指标
+  paper_source: 论文发表
+  people: 课题组负责人
+  pi: 林龙扬
+  bio:
+    - 林龙扬博士，于2018年获得新加坡国立大学博士学位，2018-2021年于新加坡国立大学任博士后研究员，2021年5月加入南方科技大学深港微电子学院任助理教授，2026年11月升任长聘副教授。林龙扬博士长期在集成电路设计领域从事前沿研究，研究方向包括低功耗及高能效集成电路设计、自适应数字电路设计、多传感器融合芯片设计、集成电路硬件安全、超低温集成电路设计等；在先进CMOS工艺成功流片超过20次；在集成电路领域顶级期刊 IEEE Journal of Solid-State Circuits 发表论文12篇、芯片奥林匹克 ISSCC 7 篇、顶级会议 Symposium on VLSI Circuits 11篇；出版英文专著 1 本；专利申请 10 项；担任国际期刊 IEEE TVLSI 及 IET JoE 的副编辑；研究成果曾被40多家国际杂志媒体报道。
+  works: 近期论文
+  scholar: 查看 Google Scholar
+  contact: 联系我们
+  inquiry: 如对课题组的研究感兴趣，欢迎通过邮件联系林龙扬老师。
+  skip: 跳至正文
+  menu: 主导航
+en:
+  corresponding_author: Corresponding author
+  equal_author: Co-first author
+  team: Team
+  publications: Publications
+  news: News
+  all_people: Meet the team
+  all_works: All publications
+  all_news: All news
+  bio_link: Biography
+  record_link: View publication
+  published: Originally published
+  name: Intelligent VLSI Circuits and Systems Design Lab
+  university: Southern University of Science and Technology
+  school: School of Microelectronics
+  intro: We study how chips can sense and process information on a limited energy budget. Our work spans ultra-low-power digital circuits, sensor fusion chips, and energy-efficient AI processors.
+  research: Research
+  gallery: Chip Gallery
+  process: Process
+  measured: Measured performance
+  paper_source: Publication
+  people: Principal Investigator
+  pi: Longyang Lin
+  bio:
+    - Dr. Longyang Lin received his PhD from the National University of Singapore in 2018 and worked there as a postdoctoral researcher from 2018 to 2021. He joined the School of Microelectronics at the Southern University of Science and Technology as an assistant professor in May 2021 and was promoted to tenured associate professor in November 2026. His research in integrated circuit design spans low-power and energy-efficient integrated circuits, adaptive digital circuits, sensor fusion chips, hardware security, and cryogenic integrated circuits. He has completed more than 20 successful tape-outs in advanced CMOS processes. He has published 12 papers in the IEEE Journal of Solid-State Circuits, 7 at ISSCC, often called the “Chip Olympics,” and 11 at the Symposium on VLSI Circuits. He has published one book in English and filed 10 patent applications. He serves as an associate editor of IEEE TVLSI and IET JoE. More than 40 international media outlets have covered his research.
+  works: Recent Publications
+  scholar: View Google Scholar
+  contact: Contact
+  inquiry: For questions about the lab’s research, please email Dr. Longyang Lin.
+  skip: Skip to content
+  menu: Main navigation

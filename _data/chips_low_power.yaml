@@ -1,0 +1,99 @@
+- subtopic: crystal-oscillators
+  name:
+    zh: 0.72 nW 亚谐波注入晶体振荡器
+    en: 0.72 nW subharmonic-injection crystal oscillator
+  process: 22 nm FDSOI
+  function:
+    zh: 为周期唤醒的传感节点提供 32 kHz 时钟。电路用零电压检测校准脉冲注入时刻，使晶振在温度变化时保持稳定。
+    en: The oscillator supplies a 32 kHz clock for periodically activated sensor nodes. A zero-voltage detector
+      corrects pulse-injection timing as temperature changes.
+  metrics:
+    zh: 核心面积 0.006 mm²，工作温度为 −40 至 125 °C。在 0.3 V、25 °C 下，实测功耗为 718 pW，阿伦偏差最低为 11 ppb。
+    en: The 0.006 mm² core operated from −40 to 125 °C. At 0.3 V and 25 °C, it consumed 718 pW and reached an
+      Allan deviation floor of 11 ppb.
+  venue: VLSI
+  year: 2024
+  doi: 10.1109/VLSITechnologyandCir46783.2024.10631555
+  figures:
+  - image: images/chips/low-power/crystal-2024-die.webp
+    caption:
+      zh: 晶振裸片及注入控制电路布局
+      en: Oscillator die and pulse-injection control layout
+  - image: images/chips/low-power/crystal-2024-temperature.webp
+    caption:
+      zh: 五颗芯片的频率偏差和功耗随温度的实测变化
+      en: Measured frequency deviation and power versus temperature for five chips
+- subtopic: crystal-oscillators
+  name:
+    zh: 425 pW 自适应振幅调节晶体振荡器
+    en: 425 pW crystal oscillator with adaptive amplitude regulation
+  process: 22 nm FDSOI
+  function:
+    zh: 振荡器在基频处注入脉冲，用零电压检测调整注入时刻，并按振幅调节脉冲宽度，以降低驱动功耗。
+    en: The oscillator injects pulses at the fundamental frequency. A zero-voltage detector adjusts injection
+      timing, and pulse-width control regulates amplitude to reduce driver power.
+  metrics:
+    zh: 核心面积 0.016 mm²，工作温度为 −40 至 125 °C。在 0.3 V、25 °C 下，32 kHz 晶振实测功耗为 425 pW，阿伦偏差最低为 3.7 ppb。
+    en: The 0.016 mm² core operated from −40 to 125 °C. At 0.3 V and 25 °C, the 32 kHz oscillator consumed 425
+      pW and reached an Allan deviation floor of 3.7 ppb.
+  venue: VLSI
+  year: 2025
+  doi: 10.23919/VLSITechnologyandCir65189.2025.11074963
+  figures:
+  - image: images/chips/low-power/crystal-2025-die.webp
+    caption:
+      zh: 晶振裸片与核心电路分区
+      en: Oscillator die and core circuit blocks
+  - image: images/chips/low-power/crystal-2025-temperature.webp
+    caption:
+      zh: 五颗芯片在不同温度下的实测功耗
+      en: Measured oscillator power versus temperature for five chips
+- subtopic: energy-harvesting
+  name:
+    zh: 直接最大功率点跟踪的弱光采能芯片
+    en: Low-light energy harvesting with direct maximum power point tracking
+  process: 180 nm CMOS
+  function:
+    zh: 传感器接口和微控制器协同调整功耗，使太阳能电池工作在最大功率点附近，无需中间直流变换级。
+    en: The sensor interface and microcontroller adjust their power demand together to keep the solar cell near
+      its maximum power point without an intermediate DC–DC stage.
+  metrics:
+    zh: 在 0.3 V 下，系统最低功耗为 3.1 nW。使用 4.1 × 4.1 mm 的太阳能电池时，芯片在 1 lx 照度下可持续运行。
+    en: Minimum system power was 3.1 nW at 0.3 V. A 4.1 × 4.1 mm solar cell sustained operation at 1 lx.
+  venue: VLSI
+  year: 2020
+  doi: 10.1109/VLSICircuits18222.2020.9162898
+  figures:
+  - image: images/chips/low-power/multi-sensor-die.webp
+    caption:
+      zh: 多传感器芯片显微照片
+      en: Multisensor die micrograph
+  - image: images/chips/low-power/multi-sensor-test.webp
+    caption:
+      zh: 照度计、太阳能电池和测试板
+      en: Light meter, solar cell and test board
+- subtopic: energy-harvesting
+  name:
+    zh: 支持无电池运行的集成电源管理芯片
+    en: Integrated power management for batteryless operation
+  process: 180 nm CMOS
+  function:
+    zh: 电源管理单元根据太阳能输入与电池剩余能量切换供电模式，并调整微控制器的工作频率。即使电池耗尽，系统也能用采集的光能启动。
+    en: The power management unit selects the supply mode and adjusts the microcontroller clock to the available
+      solar power and battery energy. Harvested light can restart the system with an empty battery.
+  metrics:
+    zh: 系统实测功耗范围为 1.85 nW 至 343 µW，对应时钟频率为 1.7 Hz 至 2.4 MHz。系统可从 2 nW 采集功率自启动，相当于 0.8 mm² 片上太阳能电池在 100 lx 下的输出。
+    en: Measured system power ranged from 1.85 nW at 1.7 Hz to 343 µW at 2.4 MHz. The system started from 2 nW
+      of harvested power, equivalent to the output of a 0.8 mm² on-chip solar cell at 100 lx.
+  venue: JSSC
+  year: 2020
+  doi: 10.1109/JSSC.2019.2959742
+  figures:
+  - image: images/chips/low-power/harvesting-pmu-die.webp
+    caption:
+      zh: 集成电源管理单元与微控制器的芯片裸片
+      en: Die integrating the power management unit and microcontroller
+  - image: images/chips/low-power/harvesting-pmu-waveforms.webp
+    caption:
+      zh: 采能输入变化与供电恢复的实测波形
+      en: Measured response to changing harvested power and power recovery

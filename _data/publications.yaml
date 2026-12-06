@@ -1,0 +1,2698 @@
+# Sources: Longyang Lin’s SUSTech faculty site and Google Scholar profile hCgyjCoAAAAJ.
+- id: books
+  label:
+    zh: 专著
+    en: Books
+  entries:
+  - citation: 'S. Jain, L. Lin, M. Alioto, Adaptive Digital Circuits for Power-Performance Range beyond Wide Voltage Scaling
+      – From the Clock Path to the Data Path, Springer, 2020, doi: 10.1007/978-3-030-38796-9, eBook ISBN 978-3-030-38796-9,
+      Hardcover ISBN 978-3-030-38795-2.'
+    link: https://doi.org/10.1007/978-3-030-38796-9
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Adaptive Digital Circuits for Power-Performance Range beyond Wide Voltage Scaling – From the Clock Path to the
+      Data Path
+    venue: ''
+    detail: 'Springer, 2020, doi: 10.1007/978-3-030-38796-9, eBook ISBN 978-3-030-38796-9, Hardcover ISBN 978-3-030-38795-2'
+    year: 2020
+    anchor: books-1
+- id: journals
+  label:
+    zh: 国际期刊论文
+    en: International Journals
+  entries:
+  - authors:
+    - name: Zhengke Yang
+    - name: Xiao Liu
+    - name: Haofeng Yu
+    - name: Zhen Kong
+    - name: Humiao Li
+    - name: Liang Ran
+    - name: Zhichao Lu
+    - name: Xinhe Feng
+    - name: Liang Zhao
+    - name: Yida Li
+    - name: Jiamin Li
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: An Intelligent Vision SoC With Fully Analog Sensing-to-Inference Pipeline and Linearity-Recovery RRAM Compute-in-Memory
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(11), 6000-6013, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2026.3737258
+    anchor: scholar-olpn-zPbct0C
+    scholar_rank: 1
+    featured: true
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11767984/11722536.pdf
+  - authors:
+    - name: Ruijie Peng
+      equal: true
+    - name: Humiao Li
+      equal: true
+    - name: Zhen Kong
+    - name: Jin Wang
+    - name: Weirong Dong
+    - name: Yida Li
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: A Posit-FP-Mixed FMA With Bitwidth-Adaptive Clocking and Accuracy-Throughput Optimization
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 34(11), 3467-3477, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tvlsi.2026.3722648
+    anchor: scholar-XiVPGOgt02cC
+    scholar_rank: 5
+    featured: true
+    role_source: https://ieeexplore.ieee.org/ielx8/92/11751636/11670253.pdf
+  - authors:
+    - name: Zhen Wang
+      equal: true
+    - name: Biyi Jiang
+      equal: true
+    - name: Ruoge Pan
+    - name: Liang Ran
+    - name: Huansong Tang
+    - name: Khalil Harrabi
+    - name: Yanghui Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+      corresponding: true
+    title: Wide field-of-view anisotropic optoelectronic resistive memory for monocular in-sensor 3D motion perception and
+      localization system
+    venue: Nature Communications
+    detail: 17(1), 9470, 2026
+    year: 2026
+    link: https://doi.org/10.1038/s41467-026-76261-5
+    anchor: scholar-bnK-pcrLprsC
+    scholar_rank: 6
+    role_source: https://www.nature.com/articles/s41467-026-76261-5
+  - authors:
+    - name: Quan Cheng
+    - name: Qiufeng Li
+    - name: Zhengke Yang
+    - name: Zhen Kong
+    - name: Gaoqiang Niu
+    - name: Yuan Liang
+    - name: Jiamin Li
+    - name: Jeong Hoan Park
+    - name: Wang Liao
+    - name: Hiromitsu Awano
+    - name: Takashi Sato
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    - name: Masanori Hashimoto
+      corresponding: true
+    title: 'Raisu: A Radiation-Tolerant Neuromorphic Imager With In-Pixel Self-Healing and Unified Spiking Processing for
+      Spaceborne Vision'
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(11), 6517-6530, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2026.3715724
+    anchor: scholar-5ugPr518TE4C
+    scholar_rank: 7
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11767984/11637121.pdf
+  - authors:
+    - name: Jiaer Chen
+    - name: Yingna Huang
+    - name: Zhongqi Li
+    - name: Han Wu
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+    - name: Jerald Yoo
+      corresponding: true
+    title: A 3-D Connectivity CMOS Ising Machine With 12-Way Toroidal Hexagonal Close-Packed Supply-and-Bulk Injection Locking
+      Oscillators for Combinatorial Optimization
+    venue: 'IEEE Transactions on Circuits and Systems I: Regular Papers'
+    detail: 73(8), 5064-5077, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tcsi.2026.3704449
+    anchor: scholar-wbdj-CoPYUoC
+    scholar_rank: 9
+    role_source: https://ieeexplore.ieee.org/ielx8/8919/11627725/11609666.pdf
+  - authors:
+    - name: Conghao Gao
+    - name: Weiran Chen
+    - name: Zhenghao Li
+    - name: Yiqing Lan
+    - name: Chenyuan Zhang
+    - name: Yida Li
+    - name: Yipeng Lu
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+      corresponding: true
+    title: A Single-Transducer Ultrasound System for Concurrent Power Harvesting and Adaptive Backscatter Communication
+      in Bio-Implants
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(10), 5433-5444, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2026.3690876
+    anchor: scholar-kRWSkSYxWN8C
+    scholar_rank: 10
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11705693/11581407.pdf
+  - authors:
+    - name: Quan Cheng
+    - name: Longyang Lin
+      pi: true
+    - name: Mingqiang Huang
+    - name: Qiufeng Li
+    - name: Zhengke Yang
+    - name: Liuyao Dai
+    - name: Hao Yu
+    - name: Ruilin Zhang
+    - name: Yu-Jen Chen
+    - name: Yiyu Shi
+    - name: Masanori Hashimoto
+      corresponding: true
+    title: A 22-nm End-to-End Edge--AI Processor With Booth-Value-Confined Acceleration and Hardware-Aware Layer-Wise Model
+      Deployment
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 34(9), 2873-2886, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tvlsi.2026.3701365
+    anchor: scholar-BrmTIyaxlBUC
+    scholar_rank: 13
+    role_source: https://ieeexplore.ieee.org/ielx8/92/11667419/11559576.pdf
+  - authors:
+    - name: Jin Wang
+      equal: true
+    - name: Yufu Zhang
+      equal: true
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: 'TriCIM: A General CIM-Capacity-Aware Framework for Optimizing Model, Layer, and Tile-Stationary Dataflows in
+      CIM Accelerators'
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 34(7), 2187-2200, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tvlsi.2026.3688907
+    anchor: scholar-D_sINldO8mEC
+    scholar_rank: 17
+    role_source: https://ieeexplore.ieee.org/ielx8/92/11589510/11511842.pdf
+  - authors:
+    - name: Quan Cheng
+    - name: Qiufeng Li
+    - name: Weirong Dong
+    - name: Mingtao Zhang
+    - name: Ruilin Zhang
+    - name: Mingqiang Huang
+    - name: Hao Yu
+    - name: Yiyu Shi
+    - name: Hiromitsu Awano
+    - name: Takashi Sato
+    - name: Mehdi Saligane
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+      corresponding: true
+    title: 'Frieren: A Fault-Tolerant Reconfigurable Energy-Efficient Computing Architecture With Enhanced Reliability in
+      Harsh Environments'
+    venue: IEEE Transactions on Computers
+    detail: 75(7), 2589-2603, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tc.2026.3688989
+    anchor: scholar-VOx2b1Wkg3QC
+    scholar_rank: 18
+    role_source: https://ieeexplore.ieee.org/ielx8/12/11557416/11501953.pdf
+  - authors:
+    - name: Zhen Kong
+    - name: Jun Lan
+    - name: Humiao Li
+    - name: Zhengke Yang
+    - name: Weirong Dong
+    - name: Junjie He
+    - name: Haoran Lyu
+    - name: Xuye Wang
+    - name: Yingjie Zhu
+    - name: Saurabh Jain
+    - name: Xiao Huang
+    - name: Zhixiong Li
+    - name: Jiamin Li
+    - name: Feichi Zhou
+    - name: Yida Li
+      corresponding: true
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: Stable On-Chip MLC RRAM With a Bitline Regulation-Free Analog MAC Scheme for High-Efficiency In-Memory Computing
+    venue: IEEE Electron Device Letters
+    detail: 47(6), 1109-1112, 2026
+    year: 2026
+    link: https://doi.org/10.1109/led.2026.3680336
+    anchor: scholar-5Ul4iDaHHb8C
+    scholar_rank: 20
+    role_source: https://ieeexplore.ieee.org/ielx8/55/11535901/11471816.pdf
+  - authors:
+    - name: Biyi Jiang
+    - name: Jiayi Xu
+    - name: Liang Ran
+    - name: Xinhe Feng
+    - name: Khalil Harrabi
+    - name: Yida Li
+      corresponding: true
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    - name: Feichi Zhou
+      corresponding: true
+    title: An On‐Demand Neuromorphic Vision System Enabled by a Multi‐Paradigm Neuromorphic Device and Hierarchical Reconfigurability
+      Designed from Device to System Level
+    venue: Advanced Science
+    detail: e20448, 2026
+    year: 2026
+    link: https://doi.org/10.1002/advs.202520448
+    anchor: scholar-tOudhMTPpwUC
+    scholar_rank: 26
+    role_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13325477/
+  - authors:
+    - name: Jin Wang
+    - name: Moxiao Lou
+    - name: Zhengke Yang
+    - name: Zhixiong Li
+    - name: Jiamin Li
+    - name: Yida Li
+    - name: Jerald Yoo
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: 'AdaPIM: A CIM-Based General-Purpose Vision Accelerator With Adaptive Inter-Macro Parallelism and Multi-Level
+      Feature Reuse'
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(8), 4399-4413, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2026.3654682
+    anchor: scholar-738O_yMBCRsC
+    scholar_rank: 27
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11623245/11366232.pdf
+  - authors:
+    - name: Shilong Li
+    - name: Chengbo Yang
+    - name: Hao Su
+    - name: Haoyang Li
+    - name: Yuhuan Lin
+    - name: Yiyuan Cai
+    - name: Zhizhao Ma
+    - name: Shenghua Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+    - name: Hongyu Yu
+    - name: Kai Chen
+    - name: Yida Li
+    title: A New Y‐Function MOSFET Mobility Extraction Method Accounting for Coulomb Scattering at Cryogenic Temperatures
+    venue: 'International Journal of Numerical Modelling: Electronic Networks, Devices and Fields'
+    detail: 39(1), e70147, 2026
+    year: 2026
+    link: https://doi.org/10.1002/jnm.70147
+    anchor: scholar-l7t_Zn2s7bgC
+    scholar_rank: 32
+  - authors:
+    - name: Yiyuan Cai
+      equal: true
+    - name: Liu Zhang
+      equal: true
+    - name: Yunfeng Xie
+    - name: Hefei Wang
+    - name: Yi Yang
+    - name: Yuhuan Lin
+    - name: Hao Su
+    - name: Feichi Zhou
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    - name: Shenghua Zhou
+    - name: Kai Chen
+      corresponding: true
+    title: Analysis of 40-nm Cryo-CMOS Oscillator Design Based on Metal Interconnect Resistance Modeling Down to 4 K
+    venue: IEEE Transactions on Electron Devices
+    detail: 73(1), 35-43, 2026
+    year: 2026
+    link: https://doi.org/10.1109/ted.2025.3635075
+    anchor: scholar-nb7KW1ujOQ8C
+    scholar_rank: 36
+    role_source: https://ieeexplore.ieee.org/ielx8/16/11344061/11298459.pdf
+  - authors:
+    - name: Jun Lan
+    - name: Humiao Li
+    - name: Meishan Zhang
+    - name: Moxiao Lou
+    - name: Jiqing Lu
+    - name: Zhixiong Li
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    title: Low-Power and Reconfigurable Logic-in-Memory (LiM) Based on Complementary FeFET-pFET Technology
+    venue: IEEE Electron Device Letters
+    detail: 47(2), 285-288, 2026
+    year: 2026
+    link: https://doi.org/10.1109/led.2025.3635780
+    anchor: scholar-dshw04ExmUIC
+    scholar_rank: 37
+  - authors:
+    - name: Jiqing Lu
+      equal: true
+    - name: Zelin Yuan
+      equal: true
+    - name: Jun Lan
+    - name: Xuewei Feng
+    - name: Tian Tan
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+      corresponding: true
+    - name: Yida Li
+      corresponding: true
+    title: Oxide-Based CMOS Logic Circuits Enabled by Monolithically 3D Stacked SnOx p-FET and IGZO n-FET With Matched Threshold
+      Voltage
+    venue: IEEE Electron Device Letters
+    detail: 47(2), 317-320, 2026
+    year: 2026
+    link: https://doi.org/10.1109/led.2025.3635160
+    anchor: scholar-p2g8aNsByqUC
+    scholar_rank: 38
+    role_source: https://ieeexplore.ieee.org/ielx8/55/11367788/11261867.pdf
+  - authors:
+    - name: Zhenghao Li
+    - name: Yuxing Zhi
+    - name: Weirong Dong
+    - name: Huaijun Wang
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+      corresponding: true
+    title: A Low-Power Speech-Based Depression Recognition Processor With Hierarchical Local–Global Network
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 34(2), 519-529, 2026
+    year: 2026
+    link: https://doi.org/10.1109/tvlsi.2025.3625064
+    anchor: scholar-CHSYGLWDkRkC
+    scholar_rank: 39
+    role_source: https://ieeexplore.ieee.org/ielx8/92/11361320/11224022.pdf
+  - authors:
+    - name: Hui Zhang
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    - name: Dingyi Xiong
+    - name: Massimo Alioto
+    title: Laser Voltage Probing Attack Detection via Leakage Shift Monitoring Without Dedicated Sensors at 4.35% Area Overhead
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(1), 281-292, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2025.3609473
+    anchor: scholar-f2IySw72cVMC
+    scholar_rank: 55
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11318064/11173930.pdf
+  - authors:
+    - name: Tao He
+    - name: Yabin Zheng
+    - name: Longyang Lin
+      pi: true
+    - name: Yongfu Li
+    - name: Guoxing Wang
+    - name: Jian Zhao
+      corresponding: true
+    title: A 9.5-pJ/bit 40-Mbps Quasi-Static Body Channel Transceiver With Compact Adaptive Equalization
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 61(5), 2141-2152, 2026
+    year: 2026
+    link: https://doi.org/10.1109/jssc.2025.3602683
+    anchor: scholar-pyW8ca7W8N0C
+    scholar_rank: 56
+    role_source: https://ieeexplore.ieee.org/ielx8/4/11494345/11159177.pdf
+  - authors:
+    - name: Wenhui Wang
+      equal: true
+    - name: Tao Zhang
+      equal: true
+    - name: Zelin Yuan
+    - name: Haoran Peng
+    - name: Jun Lan
+    - name: Zhixiong Li
+    - name: Yongle Wu
+    - name: Xuewei Feng
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+      corresponding: true
+    - name: Panpan Zhang
+      corresponding: true
+    - name: Yida Li
+      corresponding: true
+    title: Device to Circuit Co‐Design Utilizing High‐Performance PEALD Indium‐Gallium‐Zinc Oxide Thin‐Film Transistor Enabling
+      Technology Node Scaling in Monolithic 3D Systems
+    venue: Advanced Science
+    detail: 13(6), e10551, 2025
+    year: 2025
+    link: https://doi.org/10.1002/advs.202510551
+    anchor: scholar-SP6oXDckpogC
+    scholar_rank: 33
+    role_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12866809/
+  - authors:
+    - name: Humiao Li
+      equal: true
+    - name: Zheng Chai
+      equal: true
+    - name: Weirong Dong
+    - name: Junjie He
+    - name: Ruijie Peng
+    - name: Shiheng Li
+    - name: Zhen Kong
+    - name: Xihui Yuan
+    - name: Xianwang Wang
+    - name: Zhengke Yang
+    - name: Haoran Lyu
+    - name: Haofeng Yu
+    - name: Xue Zhou
+    - name: Jiamin Li
+    - name: Feichi Zhou
+    - name: Yida Li
+    - name: Zongben Xu
+    - name: Tai Min
+      corresponding: true
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: A lossless and fully parallel spintronic compute-in-memory macro for artificial intelligence chips
+    venue: Nature Electronics
+    detail: 8(11), 1046-1058, 2025
+    year: 2025
+    link: https://doi.org/10.1038/s41928-025-01479-y
+    anchor: scholar-b0M2c_1WBrUC
+    scholar_rank: 41
+    role_source: https://www.nature.com/articles/s41928-025-01479-y
+  - authors:
+    - name: Zhizhao Ma
+    - name: Shilong Li
+    - name: Jiarui Ma
+    - name: Yuxuan Zhou
+    - name: Yuefeng Chen
+    - name: Jinfeng Li
+    - name: Chao Luo
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Kai Chen
+    - name: Quan Chen
+    title: Investigation and modeling of subthreshold turn-on voltage in bulk and FDSOI MOSFETs at cryogenic temperatures
+    venue: Applied Physics Letters
+    detail: 127(17), 2025
+    year: 2025
+    link: https://doi.org/10.1063/5.0287858
+    anchor: scholar-NhqRSupF_l8C
+    scholar_rank: 42
+  - authors:
+    - name: Haihua Du
+    - name: Jiawei Fan
+    - name: Yitao Huang
+    - name: Longyang Lin
+      pi: true
+    - name: Jiuchao Qian
+    title: A Sketch-Based Cross-Modal Retrieval Model for Building Localization Without Satellite Signals
+    venue: Electronics
+    detail: 14(19), 3936, 2025
+    year: 2025
+    link: https://doi.org/10.3390/electronics14193936
+    anchor: scholar-bFI3QPDXJZMC
+    scholar_rank: 51
+  - authors:
+    - name: Meishan Zhang
+    - name: Mei Shen
+    - name: Wenhui Wang
+    - name: Jun Lan
+    - name: Jiqing Lu
+    - name: Yida Dong
+    - name: Xiao Huang
+    - name: Zhixiong Li
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    title: Indium Alloying as a Mobility Booster in IGZO Thin‐Film‐Transistor via Plasma‐Enhanced Atomic Layer Deposition
+      Approach for BEOL Compatible Circuits
+    venue: Advanced Electronic Materials
+    detail: 11(16), e00162, 2025
+    year: 2025
+    link: https://doi.org/10.1002/aelm.202500162
+    anchor: scholar-D03iK_w7-QYC
+    scholar_rank: 52
+  - authors:
+    - name: Jiayi Xu
+      equal: true
+    - name: Biyi Jiang
+      equal: true
+    - name: Weizhen Wang
+      equal: true
+    - name: Zhifeng Guo
+    - name: Junsen Gao
+    - name: Xinyan Hu
+    - name: Jingkai Qin
+    - name: Liang Ran
+    - name: Longyang Lin
+      pi: true
+    - name: Songhua Cai
+      corresponding: true
+    - name: Yida Li
+      corresponding: true
+    - name: Feichi Zhou
+      corresponding: true
+    title: High-order dynamics in an ultra-adaptive neuromorphic vision device
+    venue: Nature Nanotechnology
+    detail: 20(10), 1419-1430, 2025
+    year: 2025
+    link: https://doi.org/10.1038/s41565-025-01984-3
+    anchor: scholar-yD5IFk8b50cC
+    scholar_rank: 53
+    role_source: https://www.nature.com/articles/s41565-025-01984-3
+  - authors:
+    - name: Yiqing Lan
+    - name: Longyang Lin
+      pi: true
+    - name: Jerald Yoo
+    - name: Jiamin Li
+      corresponding: true
+    title: A Leakage-Suppressing Differential-Drive Rectifier for Sporadic Wearable Triboelectric Energy Harvesting
+    venue: 'IEEE Transactions on Circuits and Systems II: Express Briefs'
+    detail: 72(11), 1645-1649, 2025
+    year: 2025
+    link: https://doi.org/10.1109/tcsii.2025.3589597
+    anchor: scholar-4OULZ7Gr8RgC
+    scholar_rank: 59
+    role_source: https://ieeexplore.ieee.org/ielx8/8920/11230143/11082379.pdf
+  - authors:
+    - name: Moxiao Lou
+      equal: true
+    - name: Jin Wang
+      equal: true
+    - name: Humiao Li
+    - name: Zhengke Yang
+    - name: Quan Cheng
+    - name: Jiamin Li
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: Area-Efficient and Low-Power 8T Compute-SRAM Bitcell Design for Digital Compute-In-Memory Macros in 22nm CMOS
+    venue: 'IEEE Transactions on Circuits and Systems II: Express Briefs'
+    detail: 72(11), 1605-1609, 2025
+    year: 2025
+    link: https://doi.org/10.1109/tcsii.2025.3583043
+    anchor: scholar-u_35RYKgDlwC
+    scholar_rank: 60
+    role_source: https://ieeexplore.ieee.org/ielx8/8920/11230143/11050911.pdf
+  - authors:
+    - name: Yuan Liang
+      equal: true
+      corresponding: true
+    - name: Shiqi Chen
+      equal: true
+    - name: Huizi Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: Quan Cheng
+    - name: Masanori Hashimoto
+    title: A 292.2-to-321.4-GHz Synchronized Source Generator With −58.7-dBc Spurious Tone and 136.7-fsrms Integrated Jitter
+      in 22-nm CMOS Technology
+    venue: IEEE Transactions on Microwave Theory and Techniques
+    detail: 73(10), 7572-7587, 2025
+    year: 2025
+    link: https://doi.org/10.1109/tmtt.2025.3571451
+    anchor: scholar-zA6iFVUQeVQC
+    scholar_rank: 63
+    role_source: https://ieeexplore.ieee.org/ielx8/22/11224421/11022965.pdf
+  - authors:
+    - name: Yuhuan Lin
+    - name: Zhizhao Ma
+    - name: Shilong Li
+    - name: Tianyue Wen
+    - name: Yuxuan Zhou
+    - name: Hao Su
+    - name: Shenghua Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+      corresponding: true
+    - name: Kai Chen
+      corresponding: true
+    title: Characterization and Modeling of MOSFET Series Resistance Down to 4 K
+    venue: IEEE Journal of the Electron Devices Society
+    detail: 13, 297-302, 2025
+    year: 2025
+    link: https://doi.org/10.1109/jeds.2025.3544738
+    anchor: scholar-M05iB0D1s5AC
+    scholar_rank: 70
+    role_source: https://ieeexplore.ieee.org/ielx8/6245494/10834603/10899824.pdf
+  - authors:
+    - name: Zhizhao Ma
+    - name: Hao Su
+    - name: Yuhuan Lin
+    - name: Shenghua Zhou
+    - name: Feichi Zhou
+    - name: Xiaoguang Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Kai Chen
+    title: Comprehensive analysis of MOSFET threshold voltage extraction method considering DIBL effect from 300 K down
+      to 10 K
+    venue: Solid-State Electronics
+    detail: 224, 109045, 2025
+    year: 2025
+    link: https://doi.org/10.1016/j.sse.2024.109045
+    anchor: scholar-RYcK_YlVTxYC
+    scholar_rank: 72
+  - authors:
+    - name: Yingjie Zhu
+    - name: Yiqing Lan
+    - name: Humiao Li
+    - name: Haoran Lyu
+    - name: Zhen Kong
+    - name: Jian Zhao
+    - name: Yida Li
+    - name: Guoxing Wang
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: An Adaptive Subharmonic Pulse Injection Crystal Oscillator Achieving —40 ∘ C to 125 ∘ C Operation
+    venue: IEEE Solid-State Circuits Letters
+    detail: 7, 351-354, 2024
+    year: 2024
+    link: https://doi.org/10.1109/lssc.2024.3503615
+    anchor: scholar-J_g5lzvAfSwC
+    scholar_rank: 73
+    role_source: https://ieeexplore.ieee.org/ielx8/8011414/10359146/10759691.pdf
+  - authors:
+    - name: Jiqing Lu
+    - name: Mei Shen
+    - name: Xuewei Feng
+    - name: Tian Tan
+    - name: Haoyue Guo
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+    - name: Yida Li
+    title: p-Type Oxide Thin-Film Transistor with Unprecedented Hole Field-Effect Mobility for an All-Oxide CMOS CFET-like
+      Inverter Suitable for Monolithic 3D Integration
+    venue: Nano Letters
+    detail: 24(48), 15260-15267, 2024
+    year: 2024
+    link: https://doi.org/10.1021/acs.nanolett.4c03742
+    anchor: scholar-NaGl4SEjCO4C
+    scholar_rank: 74
+  - authors:
+    - name: Hao Su
+    - name: Yiyuan Cai
+    - name: Yuhuan Lin
+    - name: Yunfeng Xie
+    - name: Yongfeng Mai
+    - name: Shenghua Zhou
+    - name: Guangchong Hu
+    - name: Yu He
+    - name: Feichi Zhou
+    - name: Xiaoguang Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Hongyu Yu
+    - name: Kai Chen
+    title: Investigation of long channel bulk MOSFETs threshold voltage model down to 10 mK and key analog parameters at
+      4 K
+    venue: 'International Journal of Numerical Modelling: Electronic Networks, Devices and Fields'
+    detail: 37(3), e3258, 2024
+    year: 2024
+    link: https://doi.org/10.1002/jnm.3258
+    anchor: scholar-NMxIlDl6LWMC
+    scholar_rank: 86
+  - authors:
+    - name: Hao Su
+    - name: Yiyuan Cai
+    - name: Shenghua Zhou
+    - name: Guangchong Hu
+    - name: Yu He
+    - name: Yunfeng Xie
+    - name: Yuhuan Lin
+    - name: Chunhui Li
+    - name: Tianqi Zhao
+    - name: Jun Lan
+    - name: Wenhui Wang
+    - name: Wenxin Li
+    - name: Feichi Zhou
+    - name: Xiaoguang Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Hongyu Yu
+    - name: Kai Chen
+      corresponding: true
+    title: A Physical Charge-Based Analytical Threshold Voltage Model for Cryogenic CMOS Design
+    venue: IEEE Journal of the Electron Devices Society
+    detail: 12, 859-867, 2024
+    year: 2024
+    link: https://doi.org/10.1109/jeds.2024.3359664
+    anchor: scholar-blknAaTinKkC
+    scholar_rank: 91
+    role_source: https://ieeexplore.ieee.org/ielx7/6245494/10416702/10416243.pdf
+  - citation: 'J. Li, Y. Dong, L. Lin, J. S. Y. Tan, J. Y. Fong and J. Yoo, “Concurrent Body-Coupled Powering and Communication
+      ICs With a Single Electrode,” in IEEE Journal of Solid-State Circuits, vol. 59, no. 4, pp. 1006-1016, April 2024,
+      doi: 10.1109/JSSC.2024.3353386.'
+    link: https://doi.org/10.1109/JSSC.2024.3353386
+    authors:
+    - name: J. Li
+      equal: true
+    - name: Y. Dong
+      equal: true
+    - name: L. Lin
+      pi: true
+    - name: J. S. Y. Tan
+    - name: J. Y. Fong
+    - name: J. Yoo
+      corresponding: true
+    title: Concurrent Body-Coupled Powering and Communication ICs With a Single Electrode
+    venue: IEEE Journal of Solid-State Circuits
+    detail: 'vol. 59, no. 4, pp. 1006-1016, April 2024, doi: 10.1109/JSSC.2024.3353386'
+    year: 2024
+    anchor: journals-1
+    role_source: https://ieeexplore.ieee.org/ielx7/4/10480871/10433569.pdf
+  - authors:
+    - name: Quanzhou Zhu
+    - name: Biyi Jiang
+    - name: Jun Lan
+    - name: Zeyu Hou
+    - name: Yida Dong
+    - name: Zhongrui Wang
+    - name: Xuewei Feng
+    - name: Mei Shen
+    - name: Hongyu Yu
+    - name: Kai Chen
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+    - name: Yida Li
+    title: Analog HfxZr1‐xO2 Memristors with Tunable Linearity for Implementation in a Self‐Organizing Map Neural Network
+    venue: Advanced Electronic Materials
+    detail: 10(4), 2300508, 2023
+    year: 2023
+    link: https://doi.org/10.1002/aelm.202300508
+    anchor: scholar-k_IJM867U9cC
+    scholar_rank: 89
+  - authors:
+    - name: Jun Lan
+    - name: Zhixiong Li
+    - name: Zhenjie Chen
+    - name: Quanzhou Zhu
+    - name: Wenhui Wang
+    - name: Muhammad Zaheer
+    - name: Jiqing Lu
+    - name: Jinxuan Liang
+    - name: Mei Shen
+    - name: Peng Chen
+    - name: Kai Chen
+    - name: Guobiao Zhang
+    - name: Zhongrui Wang
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    title: Improved Performance of HfxZnyO‐Based RRAM and its Switching Characteristics down to 4 K Temperature
+    venue: Advanced Electronic Materials
+    detail: 9(3), 2201250, 2023
+    year: 2023
+    link: https://doi.org/10.1002/aelm.202201250
+    anchor: scholar-mB3voiENLucC
+    scholar_rank: 103
+  - citation: 'V. Dinh, N. Bui, V. Nguyen, D. John, L. Lin, Q. Trinh, “NUTS-BSNN: A non-uniform time-step binarized spiking
+      neural network with energy-efficient in-memory computing macro”. Neurocomputing (2023), 560, 126838.'
+    authors:
+    - name: V. Dinh
+    - name: N. Bui
+    - name: V. Nguyen
+    - name: D. John
+    - name: L. Lin
+      pi: true
+    - name: Q. Trinh
+    title: 'NUTS-BSNN: A non-uniform time-step binarized spiking neural network with energy-efficient in-memory computing
+      macro'
+    venue: Neurocomputing
+    detail: (2023), 560, 126838
+    year: 2023
+    anchor: journals-2
+  - citation: 'W. Wang, K. Li, J. Lan, M. Shen, Z. Wang, X. Feng, H. Yu, K. Chen, J. Li, F. Zhou, L. Lin, P. Zhang, Y. Li,
+      “CMOS backend-of-line compatible memory array and logic circuitries enabled by high performance atomic layer deposited
+      ZnO thin-film transistor,”. Nature Communications, 14(1), 6079, 2023, doi: 10.1038/s41467-023-41868-5.'
+    link: https://doi.org/10.1038/s41467-023-41868-5
+    authors:
+    - name: W. Wang
+    - name: K. Li
+    - name: J. Lan
+    - name: M. Shen
+    - name: Z. Wang
+    - name: X. Feng
+    - name: H. Yu
+    - name: K. Chen
+    - name: J. Li
+    - name: F. Zhou
+    - name: L. Lin
+      pi: true
+    - name: P. Zhang
+    - name: Y. Li
+    title: CMOS backend-of-line compatible memory array and logic circuitries enabled by high performance atomic layer deposited
+      ZnO thin-film transistor
+    venue: Nature Communications
+    detail: '14(1), 6079, 2023, doi: 10.1038/s41467-023-41868-5'
+    year: 2023
+    anchor: journals-3
+  - citation: T. He, Y. Zheng, X. Liang, J. Li, L. Lin, W. Zhao, Y. Li, J. Zhao. “A Highly Energy-Efficient Body-Coupled
+      Transceiver Employing a Power-on-Demand Amplifier”. Cyborg Bionic Syst. 2023;4:0030. doi:10.34133/cbsystems.0030.
+    link: https://doi.org/10.34133/cbsystems.0030
+    authors:
+    - name: T. He
+    - name: Y. Zheng
+    - name: X. Liang
+    - name: J. Li
+    - name: L. Lin
+      pi: true
+    - name: W. Zhao
+    - name: Y. Li
+    - name: J. Zhao
+    title: A Highly Energy-Efficient Body-Coupled Transceiver Employing a Power-on-Demand Amplifier
+    venue: Cyborg Bionic Syst
+    detail: 2023;4:0030. doi:10.34133/cbsystems.0030
+    year: 2023
+    anchor: journals-4
+  - citation: 'Q. Duong, Q. Trinh, V. Nguyen, D. Dao, D. Luong, V. Hoang, L. Lin, J. Deepu. “A low-power charge-based integrate-and-fire
+      circuit for binarized-spiking neural network”. Int J Circ Theor Appl. 2023; 51(7): 3404-3414. doi:10.1002/cta.3573'
+    link: https://doi.org/10.1002/cta.3573
+    authors:
+    - name: Q. Duong
+    - name: Q. Trinh
+    - name: V. Nguyen
+    - name: D. Dao
+    - name: D. Luong
+    - name: V. Hoang
+    - name: L. Lin
+      pi: true
+    - name: J. Deepu
+    title: A low-power charge-based integrate-and-fire circuit for binarized-spiking neural network
+    venue: Int J Circ Theor Appl
+    detail: '2023; 51(7): 3404-3414. doi:10.1002/cta.3573'
+    year: 2023
+    anchor: journals-5
+  - citation: 'T. He, J. Luo, Z. Kong, X. Liang, L. Lin, B. Zhao, L. Qi, Y. Li, G. Wang, J. Zhao, “A Re-Configurable Body
+      Channel Transceiver Towards Wearable and Flexible Biomedical Sensor Networks,” in IEEE Transactions on Biomedical
+      Circuits and Systems, vol. 17, no. 5, pp. 1022-1034, Oct. 2023, doi: 10.1109/TBCAS.2023.3290085.'
+    link: https://doi.org/10.1109/TBCAS.2023.3290085
+    authors:
+    - name: T. He
+    - name: J. Luo
+    - name: Z. Kong
+    - name: X. Liang
+    - name: L. Lin
+      pi: true
+    - name: B. Zhao
+    - name: L. Qi
+    - name: Y. Li
+    - name: G. Wang
+    - name: J. Zhao
+    title: A Re-Configurable Body Channel Transceiver Towards Wearable and Flexible Biomedical Sensor Networks
+    venue: IEEE Transactions on Biomedical Circuits and Systems
+    detail: 'vol. 17, no. 5, pp. 1022-1034, Oct. 2023, doi: 10.1109/TBCAS.2023.3290085'
+    year: 2023
+    anchor: journals-6
+  - citation: 'H. Zhang, L. Lin, Q. Fang and M. Alioto, “Laser Voltage Probing Attack Detection With 100% Area/Time Coverage
+      at Above/Below the Bandgap Wavelength and Fully-Automated Design,” in IEEE Journal of Solid-State Circuits (JSSC),
+      doi: 10.1109/JSSC.2023.3274596.'
+    link: https://doi.org/10.1109/JSSC.2023.3274596
+    authors:
+    - name: H. Zhang
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+      corresponding: true
+    - name: Q. Fang
+    - name: M. Alioto
+    title: Laser Voltage Probing Attack Detection With 100% Area/Time Coverage at Above/Below the Bandgap Wavelength and
+      Fully-Automated Design
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'doi: 10.1109/JSSC.2023.3274596'
+    anchor: journals-7
+    year: 2023
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/659.html
+  - citation: 'L. Fassio, L. Lin, R. De Rose, M. Lanuzza, F. Crupi and M. Alioto, “Voltage Reference With Corner-Aware Replica
+      Selection/Merging for 1.4-mV Accuracy in Harvested Systems Down to 3.9 pW, 0.2 V,” in IEEE Access, vol. 11, pp. 3584-3596,
+      2023, doi: 10.1109/ACCESS.2023.3234621.'
+    link: https://doi.org/10.1109/ACCESS.2023.3234621
+    authors:
+    - name: L. Fassio
+    - name: L. Lin
+      pi: true
+    - name: R. De Rose
+    - name: M. Lanuzza
+    - name: F. Crupi
+    - name: M. Alioto
+    title: Voltage Reference With Corner-Aware Replica Selection/Merging for 1.4-mV Accuracy in Harvested Systems Down to
+      3.9 pW, 0.2 V
+    venue: IEEE Access
+    detail: 'vol. 11, pp. 3584-3596, 2023, doi: 10.1109/ACCESS.2023.3234621'
+    year: 2023
+    anchor: journals-8
+  - authors:
+    - name: Muhammad Zaheer
+    - name: Aziz-Ur-Rahim Bacha
+    - name: Iqra Nabi
+    - name: Jun Lan
+    - name: Wenhui Wang
+    - name: Mei Shen
+    - name: Kai Chen
+    - name: Guobiao Zhang
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Muhammad Irshad
+    - name: Faridullah Faridullah
+    - name: Awais Arifeen
+    - name: Yida Li
+    title: All Solution-Processed Inorganic, Multilevel Memristors Utilizing Liquid Metals Electrodes Suitable for Analog
+      Computing
+    venue: ACS Omega
+    detail: 7(45), 40911-40919, 2022
+    year: 2022
+    link: https://doi.org/10.1021/acsomega.2c03893
+    anchor: scholar-hC7cP41nSMkC
+    scholar_rank: 105
+  - authors:
+    - name: Jiqing Lu
+    - name: Wenhui Wang
+    - name: Jinxuan Liang
+    - name: Jun Lan
+    - name: Longyang Lin
+      pi: true
+    - name: Feichi Zhou
+    - name: Kai Chen
+    - name: Guobiao Zhang
+    - name: Mei Shen
+    - name: Yida Li
+    title: Contact Resistance Reduction of Low Temperature Atomic Layer Deposition ZnO Thin Film Transistor Using Ar Plasma
+      Surface Treatment
+    venue: IEEE Electron Device Letters
+    detail: 43(6), 890-893, 2022
+    year: 2022
+    link: https://doi.org/10.1109/led.2022.3169345
+    anchor: scholar-qUcmZB5y_30C
+    scholar_rank: 111
+  - citation: 'J. Basu, K. Ali, L. Lin and M. Alioto, “Picowatt-Power Analog Gain Stages in Super-Cutoff Region With Purely-Harvested
+      Demonstration,” in IEEE Solid-State Circuits Letters, vol. 5, pp. 226-229, 2022, doi: 10.1109/LSSC.2022.3203693.'
+    link: https://doi.org/10.1109/LSSC.2022.3203693
+    authors:
+    - name: J. Basu
+    - name: K. Ali
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Picowatt-Power Analog Gain Stages in Super-Cutoff Region With Purely-Harvested Demonstration
+    venue: IEEE Solid-State Circuits Letters
+    detail: 'vol. 5, pp. 226-229, 2022, doi: 10.1109/LSSC.2022.3203693'
+    year: 2022
+    anchor: journals-9
+  - citation: 'W. Mao, K. Li, Q. Cheng, L. Dai, B. Li, X. Xie, H. Li, L. Lin, H. Yu, “A Configurable Floating-Point Multiple-Precision
+      Processing Element for HPC and AI Converged Computing,” IEEE Transactions on Very Large Scale Integration (VLSI) Systems,
+      vol. 30, no. 2, pp. 213-226, Feb. 2022, doi: 10.1109/TVLSI.2021.3128435.'
+    link: https://doi.org/10.1109/TVLSI.2021.3128435
+    authors:
+    - name: W. Mao
+    - name: K. Li
+    - name: Q. Cheng
+    - name: L. Dai
+    - name: B. Li
+    - name: X. Xie
+    - name: H. Li
+    - name: L. Lin
+      pi: true
+    - name: H. Yu
+    title: A Configurable Floating-Point Multiple-Precision Processing Element for HPC and AI Converged Computing
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 'vol. 30, no. 2, pp. 213-226, Feb. 2022, doi: 10.1109/TVLSI.2021.3128435'
+    year: 2022
+    anchor: journals-10
+  - citation: 'S. Jain, L. Lin# and M. Alioto, “±CIM SRAM for Signed In-Memory Broad-Purpose Computing From DSP to Neural
+      Processing,” IEEE Journal of Solid-State Circuits (JSSC), vol. 56, no. 10, pp. 2981-2992, Oct. 2021, doi: 10.1109/JSSC.2021.3092759.
+      (#corresponding author)'
+    link: https://doi.org/10.1109/JSSC.2021.3092759
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+      corresponding: true
+    - name: M. Alioto
+    title: ±CIM SRAM for Signed In-Memory Broad-Purpose Computing From DSP to Neural Processing
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 56, no. 10, pp. 2981-2992, Oct. 2021, doi: 10.1109/JSSC.2021.3092759.'
+    year: 2021
+    anchor: journals-11
+  - citation: 'L. Fassio, L. Lin, R. De Rose, M. Lanuzza, F. Crupi and M. Alioto, “A 0.6-to-1.8V CMOS Current Reference
+      with Near-100% Power Utilization,” IEEE Transactions on Circuits and Systems II: Express Briefs, early access, doi:
+      10.1109/TCSII.2021.3085607.'
+    link: https://doi.org/10.1109/TCSII.2021.3085607
+    authors:
+    - name: L. Fassio
+    - name: L. Lin
+      pi: true
+    - name: R. De Rose
+    - name: M. Lanuzza
+    - name: F. Crupi
+    - name: M. Alioto
+    title: A 0.6-to-1.8V CMOS Current Reference with Near-100% Power Utilization
+    venue: 'IEEE Transactions on Circuits and Systems II: Express Briefs'
+    detail: 'early access, doi: 10.1109/TCSII.2021.3085607'
+    anchor: journals-12
+    year: 2021
+  - citation: 'L. Fassio*, L. Lin*, R. De Rose, M. Lanuzza, F. Crupi and M. Alioto, “Trimming-Less Voltage Reference for
+      Highly Uncertain Harvesting Down to 0.25 V, 5.4 pW,” IEEE Journal of Solid-State Circuits (JSSC), vol. 56, no. 10,
+      pp. 3134-3144, Oct. 2021, doi: 10.1109/JSSC.2021.3081440. (*equally credited authors)'
+    link: https://doi.org/10.1109/JSSC.2021.3081440
+    authors:
+    - name: L. Fassio
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: R. De Rose
+    - name: M. Lanuzza
+    - name: F. Crupi
+    - name: M. Alioto
+    title: Trimming-Less Voltage Reference for Highly Uncertain Harvesting Down to 0.25 V, 5.4 pW
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 56, no. 10, pp. 3134-3144, Oct. 2021, doi: 10.1109/JSSC.2021.3081440.'
+    year: 2021
+    anchor: journals-13
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Sub-nW Microcontroller with Dual-mode Standard Cells and Self-startup for Battery-Indifferent
+      Sensor Nodes”, IEEE Journal of Solid-State Circuits (JSSC), vol. 56, no. 5, pp. 1618-1629, May 2021, doi: 10.1109/JSSC.2020.3038115.'
+    link: https://doi.org/10.1109/JSSC.2020.3038115
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Sub-nW Microcontroller with Dual-mode Standard Cells and Self-startup for Battery-Indifferent Sensor Nodes
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 56, no. 5, pp. 1618-1629, May 2021, doi: 10.1109/JSSC.2020.3038115'
+    year: 2021
+    anchor: journals-14
+  - authors:
+    - name: Jiamin Li
+    - name: Yilong Dong
+    - name: Jeong Hoan Park
+    - name: Longyang Lin
+      pi: true
+    - name: Tao Tang
+    - name: Jerald Yoo
+    title: Body-Area Powering With Human Body-Coupled Power Transmission and Energy Harvesting ICs
+    venue: IEEE Transactions on Biomedical Circuits and Systems
+    detail: 14(6), 1263-1273, 2020
+    year: 2020
+    link: https://doi.org/10.1109/tbcas.2020.3039191
+    anchor: scholar-kNdYIx-mwKoC
+    scholar_rank: 126
+  - citation: 'L. Fassio, F. Settino, L. Lin, et al., “A Robust, High-Speed and Energy-Efficient Ultralow-Voltage Level
+      Shifter,” in IEEE Transactions on Circuits and Systems II: Express Briefs, early access, doi: 10.1109/TCSII.2020.3033253.'
+    link: https://doi.org/10.1109/TCSII.2020.3033253
+    authors:
+    - name: L. Fassio
+    - name: F. Settino
+    - name: L. Lin
+      pi: true
+    - name: et al.
+    title: A Robust, High-Speed and Energy-Efficient Ultralow-Voltage Level Shifter
+    venue: 'IEEE Transactions on Circuits and Systems II: Express Briefs'
+    detail: 'early access, doi: 10.1109/TCSII.2020.3033253'
+    anchor: journals-15
+    year: 2020
+  - citation: 'S. Jain, L. Lin, M. Alioto, “Broad-Purpose In-Memory Computing for Signal Monitoring and Machine Learning
+      Workloads,” in IEEE Solid-State Circuits Letters, vol. 3, pp. 394-397, 2020, doi: 10.1109/LSSC.2020.3024838.'
+    link: https://doi.org/10.1109/LSSC.2020.3024838
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Broad-Purpose In-Memory Computing for Signal Monitoring and Machine Learning Workloads
+    venue: IEEE Solid-State Circuits Letters
+    detail: 'vol. 3, pp. 394-397, 2020, doi: 10.1109/LSSC.2020.3024838'
+    year: 2020
+    anchor: journals-16
+  - citation: 'S. Jain, L. Lin#, M. Alioto, “Drop-In Energy-Performance Range Extension in Microcontrollers Beyond VDD Scaling”,
+      in IEEE Journal of Solid-State Circuits (JSSC), vol. 55, no. 10, pp. 2670-2679, Oct. 2020, doi: 10.1109/JSSC.2020.3005778.
+      (#corresponding author)'
+    link: https://doi.org/10.1109/JSSC.2020.3005778
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+      corresponding: true
+    - name: M. Alioto
+    title: Drop-In Energy-Performance Range Extension in Microcontrollers Beyond VDD Scaling
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 55, no. 10, pp. 2670-2679, Oct. 2020, doi: 10.1109/JSSC.2020.3005778.'
+    year: 2020
+    anchor: journals-17
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Integrated Power Management for Battery-Indifferent Systems with Ultra-Wide
+      Adaptation down to nW”, in IEEE Journal of Solid-State Circuits (JSSC), vol. 55, no. 4, pp. 967-976, April 2020, doi:
+      10.1109/JSSC.2019.2959742.'
+    link: https://doi.org/10.1109/JSSC.2019.2959742
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Integrated Power Management for Battery-Indifferent Systems with Ultra-Wide Adaptation down to nW
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 55, no. 4, pp. 967-976, April 2020, doi: 10.1109/JSSC.2019.2959742'
+    year: 2020
+    anchor: journals-18
+  - citation: 'S. Jain, L. Lin, M. Alioto, “Automated Design of Reconfigurable Micro-Architectures for Accelerators under
+      Wide Voltage Scaling”, in IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 28, no. 3, pp. 777-790,
+      March 2020, doi: 10.1109/TVLSI.2019.2950959.'
+    link: https://doi.org/10.1109/TVLSI.2019.2950959
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Automated Design of Reconfigurable Micro-Architectures for Accelerators under Wide Voltage Scaling
+    venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+    detail: 'vol. 28, no. 3, pp. 777-790, March 2020, doi: 10.1109/TVLSI.2019.2950959'
+    year: 2020
+    anchor: journals-19
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Reconfigurable Clock Networks for Wide Voltage Scaling,” in IEEE Journal of
+      Solid-State Circuits (JSSC), vol. 54, no. 9, pp. 2622-2631, Sept. 2019, doi: 10.1109/JSSC.2019.2925269.'
+    link: https://doi.org/10.1109/JSSC.2019.2925269
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Reconfigurable Clock Networks for Wide Voltage Scaling
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 54, no. 9, pp. 2622-2631, Sept. 2019, doi: 10.1109/JSSC.2019.2925269'
+    year: 2019
+    anchor: journals-20
+  - citation: 'O. Aiello, P. Crovetti, L. Lin, M. Alioto, “A pW-Power Hz-Range Oscillator Operating with a 0.3V-1.8V Unregulated
+      Supply”, in IEEE Journal of Solid-State Circuits (JSSC), vol. 54, no. 5, pp. 1487-1496, May 2019, doi: 10.1109/JSSC.2018.2886336.'
+    link: https://doi.org/10.1109/JSSC.2018.2886336
+    authors:
+    - name: O. Aiello
+    - name: P. Crovetti
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: A pW-Power Hz-Range Oscillator Operating with a 0.3V-1.8V Unregulated Supply
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 54, no. 5, pp. 1487-1496, May 2019, doi: 10.1109/JSSC.2018.2886336'
+    year: 2019
+    anchor: journals-21
+  - citation: 'S. Jain, L. Lin, M. Alioto, “Dynamically Adaptable Pipeline for Energy-Efficient Microarchitectures under
+      Wide Voltage Scaling,” in IEEE Journal of Solid-State Circuits (JSSC), vol. 53, no. 2, pp. 632-641, Feb. 2018, doi:
+      10.1109/JSSC.2017.2768406.'
+    link: https://doi.org/10.1109/JSSC.2017.2768406
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Dynamically Adaptable Pipeline for Energy-Efficient Microarchitectures under Wide Voltage Scaling
+    venue: IEEE Journal of Solid-State Circuits (JSSC)
+    detail: 'vol. 53, no. 2, pp. 632-641, Feb. 2018, doi: 10.1109/JSSC.2017.2768406'
+    year: 2018
+    anchor: journals-22
+  - citation: 'S. Jain, L. Lin, M. Alioto, “Design-Oriented Energy Models for Wide Voltage Scaling down to the Minimum Energy
+      Point,” in IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), vol. 64, no. 12, pp. 3115-3125, Dec.
+      2017, doi: 10.1109/TCSI.2017.2736540.'
+    link: https://doi.org/10.1109/TCSI.2017.2736540
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Design-Oriented Energy Models for Wide Voltage Scaling down to the Minimum Energy Point
+    venue: 'IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I)'
+    detail: 'vol. 64, no. 12, pp. 3115-3125, Dec. 2017, doi: 10.1109/TCSI.2017.2736540'
+    year: 2017
+    anchor: journals-23
+- id: conferences
+  label:
+    zh: 国际会议论文
+    en: International Conferences
+  entries:
+  - authors:
+    - name: Yanling Jiang
+    - name: Junyi Wang
+    - name: Xihui Qian
+    - name: Zhixiong Li
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    title: High-Reliability O(1) Logic-Depth LDPC Decoder for Edge AI Storage
+    venue: 2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+    detail: 335-339, 2026
+    year: 2026
+    link: https://doi.org/10.1109/aicas69579.2026.11762005
+    anchor: scholar-WA5NYHcadZ8C
+    scholar_rank: 2
+    featured: true
+  - authors:
+    - name: Weirong Dong
+    - name: Kai Zhou
+    - name: Zhen Kong
+    - name: Zhengke Yang
+    - name: Quan Cheng
+    - name: Haoyuan Li
+    - name: Junkai Huang
+    - name: Jun Lan
+    - name: Yida Li
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+    title: 'VeRA+: Vector-Based Lightweight Compensation for Drift-Resilient RRAM In-Memory Computing'
+    venue: Proceedings of the 63rd ACM/IEEE Design Automation Conference
+    detail: 1-7, 2026
+    year: 2026
+    link: https://doi.org/10.1145/3770743.3804309
+    anchor: scholar-t6usbXjVLHcC
+    scholar_rank: 8
+  - authors:
+    - name: Haoran Lyu
+    - name: Yulong Chen
+    - name: Humiao Li
+    - name: Zhengke Yang
+    - name: Wang Liao
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    title: A Full-MWPM Surface Code Decoder with On-the-Fly Weight Computation and Cross-Platform Adaptability Achieving
+      1.9×10⁻⁶ LER and 20.8-ns Decode Time at 4K
+    venue: 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits)
+    detail: 1-3, 2026
+    year: 2026
+    link: https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577379
+    anchor: scholar-1qzjygNMrQYC
+    scholar_rank: 11
+  - authors:
+    - name: Jin Wang
+    - name: Zhengke Yang
+    - name: Yulong Chen
+    - name: Yufu Zhang
+    - name: Haolong Li
+    - name: Ruijie Peng
+    - name: Zhen Kong
+    - name: Jiamin Li
+    - name: Yida Li
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Liang Ran
+    - name: Xinhe Feng
+    - name: Zhichao Lyu
+    - name: Liang Zhao
+    title: A Scalable Vision-Language-Action Edge Processor with Token Filtering and Hybrid Processing-Near-Memory for 6.7-ms
+      Perception-To-Action Latency in Robot Control
+    venue: 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits)
+    detail: 1-3, 2026
+    year: 2026
+    link: https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577377
+    anchor: scholar-V3AGJWp-ZtQC
+    scholar_rank: 12
+  - authors:
+    - name: Junjie He
+      equal: true
+    - name: Zhen Kong
+      equal: true
+    - name: Yida Liang
+    - name: Humiao Li
+    - name: Yida Li
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    title: A 40-nm Resilient MLC RRAM Macro with Self-Referenced Time-Based Readout and 3-Bit Interleaved ECC Achieving
+      0.22 pJ/bit Read Energy
+    venue: 2026 IEEE International Symposium on Circuits and Systems (ISCAS)
+    detail: 4548-4552, 2026
+    year: 2026
+    link: https://doi.org/10.1109/iscas66217.2026.11562759
+    anchor: scholar-mvPsJ3kp5DgC
+    scholar_rank: 14
+  - authors:
+    - name: Zhen Kong
+    - name: Weirong Dong
+    - name: Junjie He
+    - name: Zhengke Yang
+    - name: Jun Lan
+    - name: Yida Liang
+    - name: Jiamin Li
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    title: Mitigating Conductance Drift via In-Situ Calibration for Reliable RRAM-Based CIM Edge Inference
+    venue: 2026 IEEE International Symposium on Circuits and Systems (ISCAS)
+    detail: 4212-4216, 2026
+    year: 2026
+    link: https://doi.org/10.1109/iscas66217.2026.11562039
+    anchor: scholar-q3oQSFYPqjQC
+    scholar_rank: 15
+  - authors:
+    - name: Shiheng Li
+    - name: Humiao Li
+    - name: Longyang Lin
+      pi: true
+    title: An MRAM-Based TCAM with Static Match-Line and Search-Line Gating for Low-Power and High-Speed Search
+    venue: 2026 International Symposium of Electronics Design Automation (ISEDA)
+    detail: 128-133, 2026
+    year: 2026
+    link: https://doi.org/10.1109/iseda70083.2026.11751491
+    anchor: scholar-HE397vMXCloC
+    scholar_rank: 16
+  - authors:
+    - name: Zhenzhe Chen
+    - name: Kunyang Liu
+    - name: Weirong Dong
+    - name: Quan Cheng
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    - name: Takashi Sato
+    title: An 83-F2 2T PUF Featuring Isolated Hot-Carrier Injection and Lightweight Majority-Voting-Based Strong PUF Mode
+    venue: 2026 IEEE Custom Integrated Circuits Conference (CICC)
+    detail: 1-4, 2026
+    year: 2026
+    link: https://doi.org/10.1109/cicc65509.2026.11509575
+    anchor: scholar-eflP2zaiRacC
+    scholar_rank: 19
+  - authors:
+    - name: Zhizhao Ma
+    - name: Shilong Li
+    - name: Yuhuan Lin
+    - name: Haihan Wu
+    - name: Hao Su
+    - name: Yiyuan Cai
+    - name: Yunfeng Xie
+    - name: Yuxuan Zhou
+    - name: Qishu Luo
+    - name: Jiarui Ma
+    - name: Xu Si
+    - name: Shenghua Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Quan Chen
+    - name: Kai Chen
+    title: Fundamental Physics Limits of MOSFET Operation at Milli-Kelvin Temperatures
+    venue: 2026 10th IEEE Electron Devices Technology &amp; Manufacturing Conference (EDTM)
+    detail: 1-3, 2026
+    year: 2026
+    link: https://doi.org/10.1109/edtm65772.2026.11497162
+    anchor: scholar-eJXPG6dFmWUC
+    scholar_rank: 22
+  - authors:
+    - name: Zhengke Yang
+    - name: Haofeng Yu
+    - name: Xiao Liu
+    - name: Zhen Kong
+    - name: Humiao Li
+    - name: Liang Ran
+    - name: Zhichao Lyu
+    - name: Xinhe Feng
+    - name: Liang Zhao
+    - name: Yida Li
+    - name: Jiamin Li
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: 7.8 A 55nm Intelligent Vision SoC Achieving 346TOPS/W System Efficiency via Fully Analog Sensing-to-Inference
+      Pipeline
+    venue: 2026 IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: 126-128, 2026
+    year: 2026
+    link: https://doi.org/10.1109/isscc49663.2026.11409209
+    anchor: scholar-B3FOqHPlNUQC
+    scholar_rank: 23
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/884.html
+  - authors:
+    - name: Quan Cheng
+    - name: Zhengke Yang
+    - name: Haoyuan Li
+    - name: Qiufeng Li
+    - name: Zhen Kong
+    - name: Gaoqiang Niu
+    - name: Yuan Liang
+    - name: Jiamin Li
+    - name: Jerald Yoo
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: A Radiation-Hardened Self-Healing CMOS Imager with Online Pixel/Logic Annealing and Tile-Adaptive Compression
+      for Space Applications
+    venue: 2026 IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: 390-392, 2026
+    year: 2026
+    link: https://doi.org/10.1109/isscc49663.2026.11408995
+    anchor: scholar-4fKUyHm3Qg0C
+    scholar_rank: 24
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/884.html
+  - authors:
+    - name: Yang Wang
+    - name: Longyang Lin
+      pi: true
+    - name: Jerald Yoo
+    - name: Jiamin Li
+    title: A 16.4nJ/Class Patient-Independent Prototype-Based Spatio-Temporal CNN Processor with Forward-Inference-Based
+      Adaptation for Robust and Low-Latency Seizure Detection
+    venue: 2026 IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: 604-606, 2026
+    year: 2026
+    link: https://doi.org/10.1109/isscc49663.2026.11409275
+    anchor: scholar-tS2w5q8j5-wC
+    scholar_rank: 25
+  - authors:
+    - name: Quan Cheng
+    - name: Haoyuan Li
+    - name: Weirong Dong
+    - name: Mingqiang Huang
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'Gundam: A Generalized Unified Design and Analysis Model for Matrix Multiplication on Edge'
+    venue: 2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)
+    detail: 1028-1034, 2026
+    year: 2026
+    link: https://doi.org/10.1109/asp-dac66049.2026.11420712
+    anchor: scholar-sSrBHYA8nusC
+    scholar_rank: 28
+  - authors:
+    - name: Quan Cheng
+    - name: Haoyuan Li
+    - name: Zhenzhe Chen
+    - name: Wang Liao
+    - name: Jing-Jia Liou
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+    title: 'Ramen: Radiation-Aware Modeling Framework for PDK-Enabled Design and Library Characterization'
+    venue: 2026 Design, Automation &amp; Test in Europe Conference (DATE)
+    detail: 1-7, 2026
+    year: 2026
+    link: https://doi.org/10.23919/date69613.2026.11539702
+    anchor: scholar-fQNAKQ3IYiAC
+    scholar_rank: 30
+  - authors:
+    - name: Quan Cheng
+    - name: Haoyuan Li
+    - name: Wang Liao
+    - name: Feng Liang
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'Gohan: A Golden-Copy-Aided Platform Enabling Online Hybrid-Interactive Reliability Analysis'
+    venue: 2026 Design, Automation &amp; Test in Europe Conference (DATE)
+    detail: 1-7, 2026
+    year: 2026
+    link: https://doi.org/10.23919/date69613.2026.11539579
+    anchor: scholar-LPZeul_q3PIC
+    scholar_rank: 31
+  - authors:
+    - name: Kai Zhou
+    - name: Zhanzhi Liu
+    - name: Ruiqi Xu
+    - name: Zhengke Yang
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    title: 'HyP-GCN: Hybrid RRAM-Transistor Processing for Graph Partitioning and Reconfigurable Mapping'
+    venue: 2025 5th International Conference on Electron Devices and Applications (ICEDA)
+    detail: 79-84, 2025
+    year: 2025
+    link: https://doi.org/10.1109/iceda68428.2025.11376750
+    anchor: scholar-vRqMK49ujn8C
+    scholar_rank: 34
+  - authors:
+    - name: Zhen Kong
+    - name: Junjie He
+    - name: Zhengke Yang
+    - name: Xuye Wang
+    - name: Haoran Lyu
+    - name: Yiqing Lan
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    title: A Throughput-Enhanced Voltage-Domain Non-Volatile CIM Architecture with Pipelined Compute-Quantize Operation
+      and Two-Step Sub-Ranging ADC
+    venue: 2025 5th International Conference on Electron Devices and Applications (ICEDA)
+    detail: 10-14, 2025
+    year: 2025
+    link: https://doi.org/10.1109/iceda68428.2025.11376891
+    anchor: scholar-08ZZubdj9fEC
+    scholar_rank: 35
+  - authors:
+    - name: Conghao Gao
+    - name: Weiran Chen
+    - name: Zhenghao Li
+    - name: Yiqing Lan
+    - name: Zhengke Yang
+    - name: Chenyuan Zhang
+    - name: Xuye Wang
+    - name: Yida Li
+    - name: Yipeng Lu
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+    title: Simultaneous Ultrasound Powering and Communication System with Adaptive Backscatter Modulation for Bio Implants
+    venue: 2025 IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 37-39, 2025
+    year: 2025
+    link: https://doi.org/10.1109/a-sscc67472.2025.11349554
+    anchor: scholar-K3LRdlH-MEoC
+    scholar_rank: 40
+  - authors:
+    - name: Quan Cheng
+    - name: Huizi Zhang
+    - name: Chien-Hsing Liang
+    - name: Mingtao Zhang
+    - name: Jing-jia Liou
+    - name: Jinjun Xiong
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'Tenpura: A General Transient Fault Evaluation and Scope Narrowing Platform for Ultra-fast Reliability Analysis'
+    venue: 2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)
+    detail: 1-9, 2025
+    year: 2025
+    link: https://doi.org/10.1109/iccad66269.2025.11240869
+    anchor: scholar-uWQEDVKXjbEC
+    scholar_rank: 43
+  - authors:
+    - name: Bo Mai
+    - name: Jin Wang
+    - name: Zhen Zhai
+    - name: Liang Zhang
+    - name: Yufu Zhang
+    - name: Longyang Lin
+      pi: true
+    title: 'CIMWise: An IREE-based End-To-End AI Compiler with Auto-Tuning for CIM Processors'
+    venue: 2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)
+    detail: 1-8, 2025
+    year: 2025
+    link: https://doi.org/10.1109/iccad66269.2025.11240989
+    anchor: scholar-1sJd4Hv_s6UC
+    scholar_rank: 44
+  - authors:
+    - name: Haofeng Yu
+    - name: Zhengke Yang
+    - name: Bingzheng Qiu
+    - name: Haoran Lyu
+    - name: Yida Liang
+    - name: Xuye Wang
+    - name: Humiao Li
+    - name: Zhen Kong
+    - name: Jian Zhao
+    - name: Huan Hu
+    - name: Longyang Lin
+      pi: true
+    title: A 1320 μm² and 0.247 μW Distributed Temperature Sensor for Thermal Monitoring in Cryogenic Systems Down to 4
+      K
+    venue: 2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 242-243, 2025
+    year: 2025
+    link: https://doi.org/10.1109/icta68203.2025.11329987
+    anchor: scholar-Tiz5es2fbqcC
+    scholar_rank: 45
+  - authors:
+    - name: Zhengke Yang
+    - name: Xiao Liu
+    - name: Humiao Li
+    - name: Jun Lan
+    - name: Meishan Zhang
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    title: Monolithically Stacked IGZO-CMOS 2T0C CIM Macro with Reconfigurable Periphery Enabling Unified SNN/CNN Processing
+    venue: 2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 129-130, 2025
+    year: 2025
+    link: https://doi.org/10.1109/icta68203.2025.11329807
+    anchor: scholar-XiSMed-E-HIC
+    scholar_rank: 46
+  - authors:
+    - name: Humiao Li
+    - name: Longyang Lin
+      pi: true
+    title: High-Performance and Energy Efficient CAM Design Using STT-MRAM and Pipelined Searching
+    venue: 2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 119-120, 2025
+    year: 2025
+    link: https://doi.org/10.1109/icta68203.2025.11329823
+    anchor: scholar-u9iWguZQMMsC
+    scholar_rank: 47
+  - authors:
+    - name: Jin Wang
+    - name: Moxiao Lou
+    - name: Longyang Lin
+      pi: true
+    title: An Energy-Efficient SRAM-Based CIM Accelerator Featuring Adaptive Kernel Update and In-Situ Transpose
+    venue: 2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 127-128, 2025
+    year: 2025
+    link: https://doi.org/10.1109/icta68203.2025.11329818
+    anchor: scholar-OU6Ihb5iCvQC
+    scholar_rank: 48
+  - authors:
+    - name: Zhizhao Ma
+    - name: Yuhuan Lin
+    - name: Yunfeng Xie
+    - name: Yuxuan Zhou
+    - name: Shilong Li
+    - name: Hao Su
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Kai Chen
+    - name: Quan Chen
+    title: Ring Oscillator Modeling for Cryogenic Temperature Performance
+    venue: 2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 174-175, 2025
+    year: 2025
+    link: https://doi.org/10.1109/icta68203.2025.11330136
+    anchor: scholar-UxriW0iASnsC
+    scholar_rank: 49
+  - authors:
+    - name: Quan Cheng
+    - name: Hao-Yang Chi
+    - name: Chien-Hsing Liang
+    - name: Yu-Hong Chao
+    - name: Huizi Zhang
+    - name: Yuan Liang
+    - name: Mingtao Zhang
+    - name: Wang Liao
+    - name: Jinjun Xiong
+    - name: Jing-Jia Liou
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+    title: 'Genshin: A Generalized Framework with Software-Hardware Co-design and Pruned Fault Injection for Reliability
+      Analysis'
+    venue: 2025 IEEE International Test Conference (ITC)
+    detail: 27-36, 2025
+    year: 2025
+    link: https://doi.org/10.1109/itc58126.2025.00008
+    anchor: scholar-KxtntwgDAa4C
+    scholar_rank: 54
+  - authors:
+    - name: Yuchi Zou
+    - name: Benhao Huang
+    - name: Yuwei Huang
+    - name: Yang Bo
+    - name: Jing Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: Jian Zhao
+    title: A 0.18-μg Bias-Instability 0.8-μg/√Hz Resolution Silicon Oscillating Accelerometers with Low-Hysteresis Temperature
+      Extraction and On-Chip Learning-Based Compensation
+    venue: 2025 IEEE European Solid-State Electronics Research Conference (ESSERC)
+    detail: 177-180, 2025
+    year: 2025
+    link: https://doi.org/10.1109/esserc66193.2025.11214057
+    anchor: scholar-8AbLer7MMksC
+    scholar_rank: 57
+  - authors:
+    - name: Quan Cheng
+    - name: Huizi Zhang
+    - name: Qiufeng Li
+    - name: Yuan Liang
+    - name: Mingtao Zhang
+    - name: Zhenzhe Chen
+    - name: Ruilin Zhang
+    - name: Jinjun Xiong
+    - name: Mingqiang Huang
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'A Scalable External Memory Access and On-Chip Storage Architecture for Edge-AI Accelerators : – Multi-Path Rolling
+      Data Refresh and Layer-Wise Bank Allocation –'
+    venue: 2025 IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+    detail: 1-7, 2025
+    year: 2025
+    link: https://doi.org/10.1109/islped65674.2025.11261804
+    anchor: scholar-P5F9QuxV20EC
+    scholar_rank: 58
+  - authors:
+    - name: Quan Cheng
+    - name: Qiufeng Li
+    - name: Zhengke Yang
+    - name: Zhen Kong
+    - name: Gaoqiang Niu
+    - name: Yuan Liang
+    - name: Jiamin Li
+    - name: Jeong Hoan Park
+    - name: Wang Liao
+    - name: Hiromitsu Awano
+    - name: Takashi Sato
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: A Radiation-Hardened Neuromorphic Imager with Self-Healing Spiking Pixels and Unified Spiking Neural Network
+      for Space Robotics
+    venue: 2025 Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits)
+    detail: 1-3, 2025
+    year: 2025
+    link: https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075180
+    anchor: scholar-cFHS6HbyZ2cC
+    scholar_rank: 61
+  - authors:
+    - name: Xuye Wang
+      equal: true
+    - name: Yingjie Zhu
+      equal: true
+    - name: Xihui Qian
+    - name: Jian Zhao
+    - name: Yida Li
+    - name: Guoxing Wang
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    title: A 425pW, 0.3V, 32kHz Crystal Oscillator in 22nm FDSOI with Adaptive Pulse Injection and Amplitude Regulation
+      Across −40°C to 125°C
+    venue: 2025 Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits)
+    detail: 1-3, 2025
+    year: 2025
+    link: https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074963
+    anchor: scholar-dfsIfKJdRG4C
+    scholar_rank: 62
+    role_source: https://faculty.sustech.edu.cn/?p=231307&tagid=linly&cat=5&iscss=1&snapid=1&lang=zh&go=2
+  - authors:
+    - name: Jin Wang
+    - name: Moxiao Lou
+    - name: Zhengke Yanq
+    - name: Ruijie Peng
+    - name: Humiao Li
+    - name: Weirong Dong
+    - name: Haoran Lyu
+    - name: Yida Li
+    - name: Jiamin Li
+    - name: Hao Yu
+    - name: Jerald Yoo
+    - name: Longyang Lin
+      pi: true
+      corresponding: true
+    title: A 22nm 29.3TOPS/W End-to-End CIM-Utilization-Aware Accelerator with Reconfigurable 4D-CIM Mapping and Adaptive
+      Feature Reuse for Diverse CNNs and Transformers
+    venue: 2025 IEEE Custom Integrated Circuits Conference (CICC)
+    detail: 1-3, 2025
+    year: 2025
+    link: https://doi.org/10.1109/cicc63670.2025.10983287
+    anchor: scholar-3s1wT3WcHBgC
+    scholar_rank: 64
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/793.html
+  - authors:
+    - name: Yingjie Zhu
+    - name: Ruizhi Liu
+    - name: Yiqing Lan
+    - name: Yilong Dong
+    - name: Zhenyu Guo
+    - name: Ruohan Wu
+    - name: Yuxin Chen
+    - name: Longyang Lin
+      pi: true
+    - name: Jerald Yoo
+    - name: Jiamin Li
+    title: A Wireless Biopotential Sensing Node with Simultaneous Body-Channel Communication by TX-Coupled 21 Vpp Common-Mode
+      Interference Suppression
+    venue: 2025 IEEE Custom Integrated Circuits Conference (CICC)
+    detail: 1-3, 2025
+    year: 2025
+    link: https://doi.org/10.1109/cicc63670.2025.10983597
+    anchor: scholar-ZHo1McVdvXMC
+    scholar_rank: 65
+  - authors:
+    - name: Quan Cheng
+    - name: Qiufeng Li
+    - name: Weirong Dong
+    - name: Mingtao Zhang
+    - name: Ruilin Zhang
+    - name: Mingqiang Huang
+    - name: Hao Yu
+    - name: Yiyu Shi
+    - name: Hiromitsu Awano
+    - name: Takashi Sato
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: A 22nm Resource-Frugal Hyper-Heterogeneous Multi-Modal System-on-Chip Towards In-Orbit Computing
+    venue: 2025 IEEE Custom Integrated Circuits Conference (CICC)
+    detail: 1-3, 2025
+    year: 2025
+    link: https://doi.org/10.1109/cicc63670.2025.10983627
+    anchor: scholar-SeFeTyx0c_EC
+    scholar_rank: 66
+  - authors:
+    - name: Hefei Wang
+    - name: Jianghao Su
+    - name: Junhe Xue
+    - name: Haoran Lyu
+    - name: Junhua Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: Kai Chen
+    - name: Lijuan Yang
+    - name: Shenghua Zhou
+    title: Post-Layout Automated Optimization for Capacitor Array in Digital-to-Time Converter
+    venue: 2025 Design, Automation &amp; Test in Europe Conference (DATE)
+    detail: 1-5, 2025
+    year: 2025
+    link: https://doi.org/10.23919/date64628.2025.10992826
+    anchor: scholar-a0OBvERweLwC
+    scholar_rank: 68
+  - authors:
+    - name: Quan Cheng
+    - name: Wang Liao
+    - name: Ruilin Zhang
+    - name: Hao Yu
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'HachiFI: A Lightweight SoC Architecture-Independent Fault-Injection Framework for SEU Impact Evaluation'
+    venue: 2025 Design, Automation &amp; Test in Europe Conference (DATE)
+    detail: 1-7, 2025
+    year: 2025
+    link: https://doi.org/10.23919/date64628.2025.10993139
+    anchor: scholar-rO6llkc54NcC
+    scholar_rank: 69
+  - authors:
+    - name: Hui Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: Dingyi Xiong
+    - name: Massimo Bruno Alioto
+    title: '17.1: Sensor-Less Laser Voltage-Probing Attack Detection via Run-Time-Leakage-Shift Monitoring with 4.35% Area
+      Overhead'
+    venue: 2025 IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: 292-294, 2025
+    year: 2025
+    link: https://doi.org/10.1109/isscc49661.2025.10904588
+    anchor: scholar-pqnbT2bcN3wC
+    scholar_rank: 71
+  - authors:
+    - name: Yingna Huang
+    - name: Chne-Wuen Tsai
+    - name: Jiaer Chen
+    - name: Zhongqi Li
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+    - name: Jerald Yoo
+    title: 'PRIM-CAEFA: A 64K-spin Packet-based Reconfigurable Ising Machine with Cross-problem Adjustment-free Energy Feedback
+      Annealing'
+    venue: 2024 IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 1-3, 2024
+    year: 2024
+    link: https://doi.org/10.1109/a-sscc60305.2024.10849084
+    anchor: scholar-2P1L_qKh6hAC
+    scholar_rank: 75
+  - authors:
+    - name: Mingtao Zhang
+    - name: Quan Cheng
+    - name: Hiromitsu Awano
+    - name: Longyang Lin
+      pi: true
+    - name: Masanori Hashimoto
+    title: 'S3M: Static Semi-Segmented Multipliers for Energy-Efficient DNN Inference Accelerators'
+    venue: 2024 IEEE 42nd International Conference on Computer Design (ICCD)
+    detail: 16-23, 2024
+    year: 2024
+    link: https://doi.org/10.1109/iccd63220.2024.00014
+    anchor: scholar-70eg2SAEIzsC
+    scholar_rank: 76
+  - authors:
+    - name: Quan Cheng
+    - name: Longyang Lin
+      pi: true
+    - name: Mingqiang Huang
+    - name: Qiufeng Li
+    - name: Zhengke Yang
+    - name: Liuyao Dai
+    - name: Hao Yu
+    - name: Yu-Jen Chen
+    - name: Yiyu Shi
+    - name: Masanori Hashimoto
+    title: A 13-34 TOPS/W Edge-AI Processor Featuring Booth-Value-Confined Accelerator, Near-Memory Computing, and Contiguity-Aware
+      Mapping
+    venue: 2024 IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 1-3, 2024
+    year: 2024
+    link: https://doi.org/10.1109/a-sscc60305.2024.10849341
+    anchor: scholar-35N4QoGY0k4C
+    scholar_rank: 77
+  - authors:
+    - name: Jiaer Chen
+    - name: Yingna Huang
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    - name: Han Wu
+    - name: Jerald Yoo
+    title: A 3-D Ising Machine with 12-Way Supply-and-Bulk Injection Locking Oscillators for Combinatorial Problem Solving
+    venue: 2024 IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 1-3, 2024
+    year: 2024
+    link: https://doi.org/10.1109/a-sscc60305.2024.10849161
+    anchor: scholar-vV6vV6tmYwMC
+    scholar_rank: 78
+  - authors:
+    - name: Yidan Zhu
+    - name: Ruohan Wu
+    - name: Xuye Wang
+    - name: Jiamin Li
+    - name: Longyang Lin
+      pi: true
+    title: A Biofuel-Cell-based Energy Harvester with 91% Peak Efficiency and Inherent Biosensor
+    venue: 2024 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: 218-219, 2024
+    year: 2024
+    link: https://doi.org/10.1109/icta64028.2024.10860517
+    anchor: scholar-_xSYboBqXhAC
+    scholar_rank: 79
+  - authors:
+    - name: Hao Su
+    - name: Yunfeng Xie
+    - name: Yuhuan Lin
+    - name: Haihan Wu
+    - name: Wenxin Li
+    - name: Zhizhao Ma
+    - name: Yiyuan Cai
+    - name: Xu Si
+    - name: Shenghua Zhou
+    - name: Guangchong Hu
+    - name: Yu He
+    - name: Feichi Zhou
+    - name: Xiaoguang Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Hongyu Yu
+    - name: Kai Chen
+    title: Characterizations and Framework Modeling of Bulk MOSFET Threshold Voltage Based on a Physical Charge-Based Model
+      Down to 4 K
+    venue: 2024 IEEE European Solid-State Electronics Research Conference (ESSERC)
+    detail: 733-736, 2024
+    year: 2024
+    link: https://doi.org/10.1109/esserc62670.2024.10719583
+    anchor: scholar-ns9cj8rnVeAC
+    scholar_rank: 80
+  - authors:
+    - name: Yuhuan Lin
+    - name: Tianyue Wen
+    - name: Yuxuan Zhou
+    - name: Shilong Li
+    - name: Zhizhao Ma
+    - name: Hao Su
+    - name: Shenghua Zhou
+    - name: Yida Li
+    - name: Longyang Lin
+      pi: true
+    - name: Hongyu Yu
+    - name: Kai Chen
+    title: Characterization and Study on MOSFET Source/Drain Series Resistance Down to 4 K
+    venue: 2024 IEEE International Symposium on Radio-Frequency Integration Technology (RFIT)
+    detail: 1-3, 2024
+    year: 2024
+    link: https://doi.org/10.1109/rfit60557.2024.10812512
+    anchor: scholar-ldfaerwXgEUC
+    scholar_rank: 82
+  - authors:
+    - name: Zhizhao Ma
+    - name: Hao Su
+    - name: Yuhuan Lin
+    - name: Shenghua Zhou
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    - name: Hongyu Yu
+    - name: Kai Chen
+    title: Characterization and Extraction Method Study on MOSFET Threshold Voltage DIBL Effects from 300 K Down to 10 K
+    venue: 2024 IEEE International Symposium on Radio-Frequency Integration Technology (RFIT)
+    detail: 1-3, 2024
+    year: 2024
+    link: https://doi.org/10.1109/rfit60557.2024.10812367
+    anchor: scholar-lSLTfruPkqcC
+    scholar_rank: 83
+  - authors:
+    - name: Quan Cheng
+    - name: Qiufeng Li
+    - name: Longyang Lin
+      pi: true
+    - name: Wang Liao
+    - name: Liuyao Dai
+    - name: Hao Yu
+    - name: Masanori Hashimoto
+    title: How accurately can soft error impact be estimated in black-box/white-box cases? -- a case study with an edge
+      AI SoC --
+    venue: Proceedings of the 61st ACM/IEEE Design Automation Conference
+    detail: 1-6, 2024
+    year: 2024
+    link: https://doi.org/10.1145/3649329.3656537
+    anchor: scholar-RGFaLdJalmkC
+    scholar_rank: 84
+  - authors:
+    - name: Wenhui Wang
+    - name: Meishan Zhang
+    - name: Jun Lan
+    - name: Jiqing Lu
+    - name: Mei Shen
+    - name: Feichi Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Panpan Zhang
+    - name: Yida Li
+    title: Transport Study of PEALD IGZO TFT at Cryogenic Temperatures down to 6 K
+    venue: 2024 International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)
+    detail: 1-2, 2024
+    year: 2024
+    link: https://doi.org/10.1109/vlsitsa60681.2024.10546411
+    anchor: scholar-YFjsv_pBGBYC
+    scholar_rank: 87
+  - authors:
+    - name: Kai Li
+    - name: Hantao Huang
+    - name: Mingqiang Huang
+    - name: Chenchen Ding
+    - name: Longyang Lin
+      pi: true
+    - name: Liebing Ni
+    - name: Hao Yu
+    title: A 29.12 TOPS/W and 1.13 TOPS/mm2 NAS-Optimized Mixed-Precision DNN Accelerator with Vector Split- and-Combination
+      Systolic in 28nm CMOS
+    venue: 2024 IEEE Custom Integrated Circuits Conference (CICC)
+    detail: 1-2, 2024
+    year: 2024
+    link: https://doi.org/10.1109/cicc60959.2024.10529039
+    anchor: scholar-g5m5HwL7SMYC
+    scholar_rank: 88
+  - citation: Lyu, Z. Yang, B. Qiu, H. Li, Z. Kong, H. Yu, S. Zhou, F. Zhou, K. Chen, J. Li, Y. Li, L. Lin, ” Bi-Voltage
+      Scaling via Cryo-CMOS Standard-Cell Library and Fully-Automated Design for 34% Power Reduction and 1.5× DVFS Efficiency
+      Improvement at 4K,” 2024 IEEE 50th European Solid-State Electronics Research Conference (ESSERC) (Accepted)
+    authors:
+    - name: Lyu
+    - name: Z. Yang
+    - name: B. Qiu
+    - name: H. Li
+    - name: Z. Kong
+    - name: H. Yu
+    - name: S. Zhou
+    - name: F. Zhou
+    - name: K. Chen
+    - name: J. Li
+    - name: Y. Li
+    - name: L. Lin
+      pi: true
+      corresponding: true
+    title: Bi-Voltage Scaling via Cryo-CMOS Standard-Cell Library and Fully-Automated Design for 34% Power Reduction and
+      1.5× DVFS Efficiency Improvement at 4K
+    venue: IEEE 50th European Solid-State Electronics Research Conference (ESSERC)
+    detail: 2024, (Accepted)
+    year: 2024
+    anchor: conferences-1
+    link: https://doi.org/10.1109/esserc62670.2024.10719550
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/736.html
+  - citation: Y. Zhu, Y. Lan, H. Li, H. Lyu, Z. Kong, J. Zhao, Y. Li, G. Wang, J. Li, L. Lin, “A 0.72nW, 0.006mm2 32kHz
+      Crystal Oscillator with Adaptive Sub-Harmonic Pulse Injection from -40oC to 125oC in 22nm FDSOI,” 2024 IEEE VLSI Symposium
+      on Technology and Circuits (Accepted)
+    authors:
+    - name: Y. Zhu
+    - name: Y. Lan
+    - name: H. Li
+    - name: H. Lyu
+    - name: Z. Kong
+    - name: J. Zhao
+    - name: Y. Li
+    - name: G. Wang
+    - name: J. Li
+    - name: L. Lin
+      pi: true
+      corresponding: true
+    title: A 0.72nW, 0.006mm2 32kHz Crystal Oscillator with Adaptive Sub-Harmonic Pulse Injection from -40oC to 125oC in
+      22nm FDSOI
+    venue: IEEE VLSI Symposium on Technology and Circuits
+    detail: 2024, (Accepted)
+    year: 2024
+    anchor: conferences-2
+    link: https://doi.org/10.1109/vlsitechnologyandcir46783.2024.10631555
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/736.html
+  - citation: 'Y. Zhu, J. Y. Fong, L. Lin, J. Yoo and J. Li, “Biomedical System-on-Chip Design with Integrated Body-Coupled
+      Powering,” 2023 IEEE Biomedical Circuits and Systems Conference (BioCAS), Toronto, ON, Canada, 2023, pp. 1-4, doi:
+      10.1109/BioCAS58349.2023.10388567.'
+    link: https://doi.org/10.1109/BioCAS58349.2023.10388567
+    authors:
+    - name: Y. Zhu
+    - name: J. Y. Fong
+    - name: L. Lin
+      pi: true
+    - name: J. Yoo
+    - name: J. Li
+    title: Biomedical System-on-Chip Design with Integrated Body-Coupled Powering
+    venue: IEEE Biomedical Circuits and Systems Conference (BioCAS)
+    detail: 'Toronto, ON, Canada, 2023, pp. 1-4, doi: 10.1109/BioCAS58349.2023.10388567'
+    year: 2023
+    anchor: conferences-3
+  - citation: 'W. Chen, C. Gao, Y. Zhu, L. Lin and J. Li, “Intra-Body Wireless Power and Data Links for Biomedical Microsystems,”
+      2023 IEEE Biomedical Circuits and Systems Conference (BioCAS), Toronto, ON, Canada, 2023, pp. 1-5, doi: 10.1109/BioCAS58349.2023.10388442.'
+    link: https://doi.org/10.1109/BioCAS58349.2023.10388442
+    authors:
+    - name: W. Chen
+    - name: C. Gao
+    - name: Y. Zhu
+    - name: L. Lin
+      pi: true
+    - name: J. Li
+    title: Intra-Body Wireless Power and Data Links for Biomedical Microsystems
+    venue: IEEE Biomedical Circuits and Systems Conference (BioCAS)
+    detail: 'Toronto, ON, Canada, 2023, pp. 1-5, doi: 10.1109/BioCAS58349.2023.10388442'
+    year: 2023
+    anchor: conferences-4
+  - citation: 'Q. Fang, L. Lin, H. Zhang, T. Wang and M. Alioto, “Voltage Scaling-Agnostic Counteraction of Side-Channel
+      Neural Net Reverse Engineering via Machine Learning Compensation and Multi-Level Shuffling,” 2023 IEEE Symposium on
+      VLSI Circuits, Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185228.'
+    link: https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185228
+    authors:
+    - name: Q. Fang
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: H. Zhang
+    - name: T. Wang
+    - name: M. Alioto
+    title: Voltage Scaling-Agnostic Counteraction of Side-Channel Neural Net Reverse Engineering via Machine Learning Compensation
+      and Multi-Level Shuffling
+    venue: IEEE Symposium on VLSI Circuits
+    detail: 'Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185228'
+    year: 2023
+    anchor: conferences-5
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/659.html
+  - citation: 'H. Zhang, L. Lin, Q. Fang, U. S. H. Kalingage and M. Alioto, “Self-Referenced Design-Agnostic Laser Voltage
+      Probing Attack Detection with 100% Protection Coverage, 58% Area Overhead for Automated Design,” 2023 IEEE Symposium
+      on VLSI Circuits, Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185360.'
+    link: https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185360
+    authors:
+    - name: H. Zhang
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: Q. Fang
+    - name: U. S. H. Kalingage
+    - name: M. Alioto
+    title: Self-Referenced Design-Agnostic Laser Voltage Probing Attack Detection with 100% Protection Coverage, 58% Area
+      Overhead for Automated Design
+    venue: IEEE Symposium on VLSI Circuits
+    detail: 'Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185360'
+    year: 2023
+    anchor: conferences-6
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/659.html
+  - citation: 'J. Li, Y. Dong, L. Lin, J. S. Y. Tan, F. J. Yi and J. Yoo, “Wireless Body-Area Network Transceiver ICs with
+      Concurrent Body-Coupled Powering and Communication using Single Electrode,” 2023 IEEE Symposium on VLSI Circuits,
+      Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185270.'
+    link: https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185270
+    authors:
+    - name: J. Li
+    - name: Y. Dong
+    - name: L. Lin
+      pi: true
+    - name: J. S. Y. Tan
+    - name: F. J. Yi
+    - name: J. Yoo
+    title: Wireless Body-Area Network Transceiver ICs with Concurrent Body-Coupled Powering and Communication using Single
+      Electrode
+    venue: IEEE Symposium on VLSI Circuits
+    detail: 'Kyoto, Japan, 2023, pp. 1-2, doi: 10.23919/VLSITechnologyandCir57934.2023.10185270'
+    year: 2023
+    anchor: conferences-7
+  - authors:
+    - name: Yabin Zheng
+    - name: Tao He
+    - name: Xu Liang
+    - name: Zhen Kong
+    - name: Longyang Lin
+      pi: true
+    - name: Jian Zhao
+    title: Body-Channel Wireless Power Transfer Employing Transmitter-Side Received Power Monitoring and Maximum Point Tracking
+    venue: 2022 IEEE Biomedical Circuits and Systems Conference (BioCAS)
+    detail: 495-499, 2022
+    year: 2022
+    link: https://doi.org/10.1109/biocas54905.2022.9948696
+    anchor: scholar-ZeXyd9-uunAC
+    scholar_rank: 107
+  - citation: 'H. Wu, J. H. Park, M. Zhang, L. Lin, R. Jiang, J. Choi, J. Yoo, “A 0.95pJ/b 5.12Gb/s/pin Charge-Recycling
+      IOs with 47% Energy Reduction for Big Data Applications,” 2022 IEEE Asian Solid-State Circuits Conference (A-SSCC),
+      Taipei, Taiwan, 2022, pp. 1-3, doi: 10.1109/A-SSCC56115.2022.9980680.'
+    link: https://doi.org/10.1109/A-SSCC56115.2022.9980680
+    authors:
+    - name: H. Wu
+    - name: J. H. Park
+    - name: M. Zhang
+    - name: L. Lin
+      pi: true
+    - name: R. Jiang
+    - name: J. Choi
+    - name: J. Yoo
+    title: A 0.95pJ/b 5.12Gb/s/pin Charge-Recycling IOs with 47% Energy Reduction for Big Data Applications
+    venue: IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 'Taipei, Taiwan, 2022, pp. 1-3, doi: 10.1109/A-SSCC56115.2022.9980680'
+    year: 2022
+    anchor: conferences-8
+  - citation: 'K. A. Ahmed, L. Lin, P. S. Salamani and M. Alioto, “Imager with Dynamic LSB Adaptation and Ratiometric Readout
+      for Low-Bit Depth 5-μW Peak Power in Purely-Harvested Systems,” 2022 IEEE Symposium on VLSI Circuits, Honolulu, HI,
+      USA, 2022, pp. 50-51, doi: 10.1109/VLSITechnologyandCir46769.2022.9830147.'
+    link: https://doi.org/10.1109/VLSITechnologyandCir46769.2022.9830147
+    authors:
+    - name: K. A. Ahmed
+    - name: L. Lin
+      pi: true
+    - name: P. S. Salamani
+    - name: M. Alioto
+    title: Imager with Dynamic LSB Adaptation and Ratiometric Readout for Low-Bit Depth 5-μW Peak Power in Purely-Harvested
+      Systems
+    venue: IEEE Symposium on VLSI Circuits
+    detail: 'Honolulu, HI, USA, 2022, pp. 50-51, doi: 10.1109/VLSITechnologyandCir46769.2022.9830147'
+    year: 2022
+    anchor: conferences-9
+  - citation: 'H. Zhang, L. Lin, Q. Fang and M. Alioto, “On-Chip Laser Voltage Probing Attack Detection with 100% Area Coverage
+      at Above/Below the Bandgap Wavelength and Fully-Automated Design,” 2022 IEEE Symposium on VLSI Circuits, Honolulu,
+      HI, USA, 2022, pp. 140-141, doi: 10.1109/VLSITechnologyandCir46769.2022.9830144.'
+    link: https://doi.org/10.1109/VLSITechnologyandCir46769.2022.9830144
+    authors:
+    - name: H. Zhang
+    - name: L. Lin
+      pi: true
+    - name: Q. Fang
+    - name: M. Alioto
+    title: On-Chip Laser Voltage Probing Attack Detection with 100% Area Coverage at Above/Below the Bandgap Wavelength
+      and Fully-Automated Design
+    venue: IEEE Symposium on VLSI Circuits
+    detail: 'Honolulu, HI, USA, 2022, pp. 140-141, doi: 10.1109/VLSITechnologyandCir46769.2022.9830144'
+    year: 2022
+    anchor: conferences-10
+  - citation: Q. Fang*, L. Lin*, Y. Z. Wong, H. Zhang, M. Alioto, “Side-Channel Attack Counteraction via Machine Learning-Targeted
+      Power Compensation for Post-Silicon HW Security Patching”, 2022 IEEE International Solid-State Circuits Conference
+      (ISSCC) , Feb. 2022. (*equally credited authors)
+    authors:
+    - name: Q. Fang
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: Y. Z. Wong
+    - name: H. Zhang
+    - name: M. Alioto
+    title: Side-Channel Attack Counteraction via Machine Learning-Targeted Power Compensation for Post-Silicon HW Security
+      Patching
+    venue: IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: Feb. 2022.
+    year: 2022
+    anchor: conferences-11
+    link: https://doi.org/10.1109/isscc42614.2022.9731755
+    role_source: https://sme.sustech.edu.cn/index/news/neiye/id/518.html
+  - citation: 'L. Wu, J. Guo, R. Jiang, Y. Peng, H. Wu, J. Li, Y. Dong, M. Zhang, Z. Li, K. A. Ng, C.-W. Tsai, L. Zhang,
+      L. Lin, L. Lin and J. Yoo, “BatDrone: A 9.83M-focal points/s, 7.76μs Latency Ultrasound Imaging Sensor SoC with On-Chip
+      Per-Voxel RX Beam-Focusing for 7-m Range Drone Applications”, 2022 IEEE International Solid-State Circuits Conference
+      (ISSCC) , Feb. 2022.'
+    authors:
+    - name: L. Wu
+    - name: J. Guo
+    - name: R. Jiang
+    - name: Y. Peng
+    - name: H. Wu
+    - name: J. Li
+    - name: Y. Dong
+    - name: M. Zhang
+    - name: Z. Li
+    - name: K. A. Ng
+    - name: C.-W. Tsai
+    - name: L. Zhang
+    - name: L. Lin
+      pi: true
+    - name: L. Lin
+    - name: J. Yoo
+    title: 'BatDrone: A 9.83M-focal points/s, 7.76μs Latency Ultrasound Imaging Sensor SoC with On-Chip Per-Voxel RX Beam-Focusing
+      for 7-m Range Drone Applications'
+    venue: IEEE International Solid-State Circuits Conference (ISSCC)
+    detail: Feb. 2022
+    year: 2022
+    anchor: conferences-12
+  - citation: 'T. He, Z. Kong, X. Liang, J. Luo, L. Lin, L. Qi, Y. Li, J. Zhao, G. Wang, “A 10-Mbps 119.2-pJ/bit Software
+      Defined Body Channel Transceiver Employing a CCII-based PGA and a 2.5-bit/cycle ADC in 180-nm CMOS,” 2021 IEEE International
+      Conference on Integrated Circuits, Technologies and Applications (ICTA), 2021, pp. 206-207, doi: 10.1109/ICTA53157.2021.9661912.'
+    link: https://doi.org/10.1109/ICTA53157.2021.9661912
+    authors:
+    - name: T. He
+    - name: Z. Kong
+    - name: X. Liang
+    - name: J. Luo
+    - name: L. Lin
+      pi: true
+    - name: L. Qi
+    - name: Y. Li
+    - name: J. Zhao
+    - name: G. Wang
+    title: A 10-Mbps 119.2-pJ/bit Software Defined Body Channel Transceiver Employing a CCII-based PGA and a 2.5-bit/cycle
+      ADC in 180-nm CMOS
+    venue: IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+    detail: '2021, pp. 206-207, doi: 10.1109/ICTA53157.2021.9661912'
+    year: 2021
+    anchor: conferences-13
+  - citation: 'L. Fassio*, L. Lin*, R. De Rose, M. Lanuzza, F. Crupi and M. Alioto, “A 3.2-pW, 0.2-V Trimming-Less Voltage
+      Reference with 1.4-mV Across-Wafer Total Accuracy,” ESSCIRC 2021 – IEEE 47th European Solid State Circuits Conference
+      (ESSCIRC), 2021, pp. 343-346, doi: 10.1109/ESSCIRC53450.2021.9567778. (*equally credited authors)'
+    link: https://doi.org/10.1109/ESSCIRC53450.2021.9567778
+    authors:
+    - name: L. Fassio
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: R. De Rose
+    - name: M. Lanuzza
+    - name: F. Crupi
+    - name: M. Alioto
+    title: A 3.2-pW, 0.2-V Trimming-Less Voltage Reference with 1.4-mV Across-Wafer Total Accuracy
+    venue: IEEE 47th European Solid State Circuits Conference (ESSCIRC)
+    detail: '2021, pp. 343-346, doi: 10.1109/ESSCIRC53450.2021.9567778.'
+    year: 2021
+    anchor: conferences-14
+  - citation: 'Y. Dong, J. Li, L. Lin, T. Tang, J. H. Park, K. A. Ng, M. Zhang, L. Zhang, J. S. Y. Tan, J. Yoo., “Body-Coupled
+      Power Transceiver with Node-Specific Body-Area Powering,” ESSCIRC 2021 – IEEE 47th European Solid State Circuits Conference
+      (ESSCIRC), 2021, pp. 423-426, doi: 10.1109/ESSCIRC53450.2021.9567745.'
+    link: https://doi.org/10.1109/ESSCIRC53450.2021.9567745
+    authors:
+    - name: Y. Dong
+    - name: J. Li
+    - name: L. Lin
+      pi: true
+    - name: T. Tang
+    - name: J. H. Park
+    - name: K. A. Ng
+    - name: M. Zhang
+    - name: L. Zhang
+    - name: J. S. Y. Tan
+    - name: J. Yoo
+    title: Body-Coupled Power Transceiver with Node-Specific Body-Area Powering
+    venue: IEEE 47th European Solid State Circuits Conference (ESSCIRC)
+    detail: '2021, pp. 423-426, doi: 10.1109/ESSCIRC53450.2021.9567745'
+    year: 2021
+    anchor: conferences-15
+  - citation: 'L. Lin, K. A. Ahmed, P. S. Salamani and M. Alioto, “Battery-Less IoT Sensor Node with PLL-Less WiFi Backscattering
+      Communications in a 2.5-μW Peak Power Envelope,” 2021 Symposium on VLSI Circuits, 2021, pp. 1-2, doi: 10.23919/VLSICircuits52068.2021.9492358.'
+    link: https://doi.org/10.23919/VLSICircuits52068.2021.9492358
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: K. A. Ahmed
+    - name: P. S. Salamani
+    - name: M. Alioto
+    title: Battery-Less IoT Sensor Node with PLL-Less WiFi Backscattering Communications in a 2.5-μW Peak Power Envelope
+    venue: Symposium on VLSI Circuits
+    detail: '2021, pp. 1-2, doi: 10.23919/VLSICircuits52068.2021.9492358'
+    year: 2021
+    anchor: conferences-16
+  - citation: 'M. Zhang, L. Zhang, J. H. Park, C-W. Tsai, K. A. Ng, L. Lin, Y. Dong, J. Li, T. Tang, H. Wu, L. Wu, J. Yoo,
+      “A One-Shot Learning, Online-Tuning, Closed-Loop Epilepsy Management SoC with 0.97μJ/Classification and 97.8% Vector-Based
+      Sensitivity,” 2021 Symposium on VLSI Circuits, 2021, pp. 1-2, doi: 10.23919/VLSICircuits52068.2021.9492429.'
+    link: https://doi.org/10.23919/VLSICircuits52068.2021.9492429
+    authors:
+    - name: M. Zhang
+    - name: L. Zhang
+    - name: J. H. Park
+    - name: C-W. Tsai
+    - name: K. A. Ng
+    - name: L. Lin
+      pi: true
+    - name: Y. Dong
+    - name: J. Li
+    - name: T. Tang
+    - name: H. Wu
+    - name: L. Wu
+    - name: J. Yoo
+    title: A One-Shot Learning, Online-Tuning, Closed-Loop Epilepsy Management SoC with 0.97μJ/Classification and 97.8%
+      Vector-Based Sensitivity
+    venue: Symposium on VLSI Circuits
+    detail: '2021, pp. 1-2, doi: 10.23919/VLSICircuits52068.2021.9492429'
+    year: 2021
+    anchor: conferences-17
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Multi-Sensor Platform with Five-Order-of-Magnitude System Power Adaptation down
+      to 3.1nW and Sustained Operation under Moonlight Harvesting”, 2020 Symposium on VLSI Circuit, Honolulu, HI, USA, 2020,
+      pp. 1-2, doi: 10.1109/VLSICircuits18222.2020.9162898.'
+    link: https://doi.org/10.1109/VLSICircuits18222.2020.9162898
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Multi-Sensor Platform with Five-Order-of-Magnitude System Power Adaptation down to 3.1nW and Sustained Operation
+      under Moonlight Harvesting
+    venue: Symposium on VLSI Circuit
+    detail: 'Honolulu, HI, USA, 2020, pp. 1-2, doi: 10.1109/VLSICircuits18222.2020.9162898'
+    year: 2020
+    anchor: conferences-18
+  - citation: 'L. Fassio*, L. Lin*, R. Rose, M. Lanuzza, F. Crupi, M. Alioto, “A 0.25-V, 5.3-pW Voltage Reference with 25-µV/oC
+      Temperature Coefficient, 140µV/V Line Sensitivity and 2,200-µm2 Area in 180nm”, 2020 Symposium on VLSI Circuit, Honolulu,
+      HI, USA, 2020, pp. 1-2, doi: 10.1109/VLSICircuits18222.2020.9162872. (*equally credited authors)'
+    link: https://doi.org/10.1109/VLSICircuits18222.2020.9162872
+    authors:
+    - name: L. Fassio
+      equal: true
+    - name: L. Lin
+      pi: true
+      equal: true
+    - name: R. Rose
+    - name: M. Lanuzza
+    - name: F. Crupi
+    - name: M. Alioto
+    title: A 0.25-V, 5.3-pW Voltage Reference with 25-µV/oC Temperature Coefficient, 140µV/V Line Sensitivity and 2,200-µm2
+      Area in 180nm
+    venue: Symposium on VLSI Circuit
+    detail: 'Honolulu, HI, USA, 2020, pp. 1-2, doi: 10.1109/VLSICircuits18222.2020.9162872.'
+    year: 2020
+    anchor: conferences-19
+  - citation: 'J. Li, Y. Dong, J. Park, L. Lin, T. Tang, M. Zhang, H. Wu, L. Zhang, J. S. Y. Tan, J. Yoo “Human-Body-Coupled
+      Power-Delivery and Ambient-Energy-Harvesting ICs for a Full-Body-Area Power Sustainability”, 2020 IEEE International
+      Solid- State Circuits Conference – (ISSCC), San Francisco, CA, USA, 2020, pp. 514-516, doi: 10.1109/ISSCC19947.2020.9063042.'
+    link: https://doi.org/10.1109/ISSCC19947.2020.9063042
+    authors:
+    - name: J. Li
+    - name: Y. Dong
+    - name: J. Park
+    - name: L. Lin
+      pi: true
+    - name: T. Tang
+    - name: M. Zhang
+    - name: H. Wu
+    - name: L. Zhang
+    - name: J. S. Y. Tan
+    - name: J. Yoo
+    title: Human-Body-Coupled Power-Delivery and Ambient-Energy-Harvesting ICs for a Full-Body-Area Power Sustainability
+    venue: IEEE International Solid- State Circuits Conference – (ISSCC)
+    detail: 'San Francisco, CA, USA, 2020, pp. 514-516, doi: 10.1109/ISSCC19947.2020.9063042'
+    year: 2020
+    anchor: conferences-20
+  - citation: 'S. Jain, L. Lin, M. Alioto, “Drop-In Energy-Performance Range Extension in Microcontrollers Beyond VDD Scaling”,
+      2019 IEEE Asian Solid-State Circuits Conference (A-SSCC), Macau, China, 2019, pp. 125-128, doi: 10.1109/A-SSCC47793.2019.9056919.'
+    link: https://doi.org/10.1109/A-SSCC47793.2019.9056919
+    authors:
+    - name: S. Jain
+    - name: L. Lin
+      pi: true
+    - name: M. Alioto
+    title: Drop-In Energy-Performance Range Extension in Microcontrollers Beyond VDD Scaling
+    venue: IEEE Asian Solid-State Circuits Conference (A-SSCC)
+    detail: 'Macau, China, 2019, pp. 125-128, doi: 10.1109/A-SSCC47793.2019.9056919'
+    year: 2019
+    anchor: conferences-21
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Integrated Power Management and Microcontroller for Ultra-Wide Power Adaptation
+      down to nW”, 2019 Symposium on VLSI Circuit, Kyoto, Japan, 2019, pp. C178-C179, doi: 10.23919/VLSIC.2019.8778085.'
+    link: https://doi.org/10.23919/VLSIC.2019.8778085
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Integrated Power Management and Microcontroller for Ultra-Wide Power Adaptation down to nW
+    venue: Symposium on VLSI Circuit
+    detail: 'Kyoto, Japan, 2019, pp. C178-C179, doi: 10.23919/VLSIC.2019.8778085'
+    year: 2019
+    anchor: conferences-22
+  - citation: 'L. Lin, S. Jain, M. Alioto, “A 595pW 14pJ/cycle Microcontroller with Dual-mode Standard Cells and Self-startup
+      for Battery-Indifferent Distributed Sensing”, 2018 IEEE International Solid- State Circuits Conference – (ISSCC),
+      San Francisco, CA, 2018, pp. 44-46, doi: 10.1109/ISSCC.2018.8310175.'
+    link: https://doi.org/10.1109/ISSCC.2018.8310175
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: A 595pW 14pJ/cycle Microcontroller with Dual-mode Standard Cells and Self-startup for Battery-Indifferent Distributed
+      Sensing
+    venue: IEEE International Solid- State Circuits Conference – (ISSCC)
+    detail: 'San Francisco, CA, 2018, pp. 44-46, doi: 10.1109/ISSCC.2018.8310175'
+    year: 2018
+    anchor: conferences-23
+  - citation: 'L. Lin, K. Trinh Quang, M. Alioto, “Transistor Sizing Strategy for Simultaneous Energy-Delay Optimization
+      in CMOS Buffers”, 2017 IEEE International Symposium on Circuits and Systems (ISCAS), Baltimore, MD, 2017, pp. 1-4,
+      doi: 10.1109/ISCAS.2017.8050997.'
+    link: https://doi.org/10.1109/ISCAS.2017.8050997
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: K. Trinh Quang
+    - name: M. Alioto
+    title: Transistor Sizing Strategy for Simultaneous Energy-Delay Optimization in CMOS Buffers
+    venue: IEEE International Symposium on Circuits and Systems (ISCAS)
+    detail: 'Baltimore, MD, 2017, pp. 1-4, doi: 10.1109/ISCAS.2017.8050997'
+    year: 2017
+    anchor: conferences-24
+  - citation: 'L. Lin, S. Jain, M. Alioto, “Reconfigurable Clock Networks for Random Skew Mitigation from Sub-Threshold
+      to Nominal Voltage”, 2017 IEEE International Solid- State Circuits Conference – (ISSCC), San Francisco, CA, 2017,
+      pp. 440-441, doi: 10.1109/ISSCC.2017.7870450.'
+    link: https://doi.org/10.1109/ISSCC.2017.7870450
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Reconfigurable Clock Networks for Random Skew Mitigation from Sub-Threshold to Nominal Voltage
+    venue: IEEE International Solid- State Circuits Conference – (ISSCC)
+    detail: 'San Francisco, CA, 2017, pp. 440-441, doi: 10.1109/ISSCC.2017.7870450'
+    year: 2017
+    anchor: conferences-25
+- id: patents
+  label:
+    zh: 专利
+    en: Patents
+  entries:
+  - authors:
+    - name: H Zhang
+    - name: Q Fang
+    - name: USH Kalingage
+    - name: Longyang Lin
+      pi: true
+    - name: M Alioto
+    title: System and method for detecting a laser voltage probing attack on a chip
+    venue: ''
+    detail: US Patent App. 19/491,293, 2026
+    year: 2026
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:AXPGKjj_ei8C
+    anchor: scholar-AXPGKjj_ei8C
+    scholar_rank: 3
+  - authors:
+    - name: Q Fang
+    - name: Longyang Lin
+      pi: true
+    - name: M Alioto
+    title: Method and system for counteracting side channel attacks
+    venue: ''
+    detail: US Patent App. 19/491,362, 2026
+    year: 2026
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:Mojj43d5GZwC
+    anchor: scholar-Mojj43d5GZwC
+    scholar_rank: 4
+  - authors:
+    - name: Q Fang
+    - name: Longyang Lin
+      pi: true
+    - name: M Alioto
+    title: Device for Counteracting Side-Channel Attacks
+    venue: ''
+    detail: US Patent App. 18/839,304, 2026
+    year: 2026
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:WbkHhVStYXYC
+    anchor: scholar-WbkHhVStYXYC
+    scholar_rank: 29
+  - authors:
+    - name: H Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: M Alioto
+    title: Detector scheme for detecting laser voltage probing attacks
+    venue: ''
+    detail: US Patent App. 18/873,185, 2025
+    year: 2025
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:EUQCXRtRnyEC
+    anchor: scholar-EUQCXRtRnyEC
+    scholar_rank: 50
+  - authors:
+    - name: Longyang Lin
+      pi: true
+    - name: S Jain
+    - name: M Alioto
+    title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
+    venue: ''
+    detail: US Patent App. 17/516,233, 2022
+    year: 2022
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:fPk4N6BV_jEC
+    anchor: scholar-fPk4N6BV_jEC
+    scholar_rank: 114
+  - authors:
+    - name: Longyang Lin
+      pi: true
+    - name: S Jain
+    - name: M Alioto
+    title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
+    venue: ''
+    detail: US Patent 11,196,422, 2021
+    year: 2021
+    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:KlAtU1dfN6UC
+    anchor: scholar-KlAtU1dfN6UC
+    scholar_rank: 115
+  - citation: L. Lin, S. Jain, M. Alioto, “Multi-mode standard cell logic and self-startup for battery-indifferent or pure
+      energy harvesting systems”, pending U.S. Patent 2020/0395940 A1, Dec. 17, 2020.
+    authors:
+    - name: L. Lin
+      pi: true
+    - name: S. Jain
+    - name: M. Alioto
+    title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
+    venue: ''
+    detail: pending U.S. Patent 2020/0395940 A1, Dec. 17, 2020
+    year: 2020
+    anchor: patents-1
+- id: preprints
+  label:
+    zh: 预印本
+    en: Preprints
+  entries:
+  - authors:
+    - name: Weirong Dong
+    - name: Kai Zhou
+    - name: Zhen Kong
+    - name: Quan Cheng
+    - name: Junkai Huang
+    - name: Zhengke Yang
+    - name: Masanori Hashimoto
+    - name: Longyang Lin
+      pi: true
+    title: Efficient calibration for RRAM-based in-memory computing using DoRA
+    venue: arXiv preprint arXiv:2504.03763
+    detail: '2025'
+    year: 2025
+    link: https://arxiv.org/abs/2504.03763
+    anchor: scholar-HoB7MX3m0LUC
+    scholar_rank: 67

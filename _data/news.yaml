@@ -1,0 +1,837 @@
+- id: axon-platform
+  date: '2026-10-21'
+  source: https://mp.weixin.qq.com/s/IoQ0vRt639HUcprr-JZxQw
+  title:
+    zh: 林龙扬在隼瞻科技 Axon Platform 发布会上介绍全栈存算一体技术
+    en: Longyang Lin presents full-stack computing-in-memory at WingSemi’s Axon Platform launch
+  blocks:
+  - text:
+      zh: 10月20日，隼瞻科技在深圳发布面向 AI 应用的全定制算力平台 Axon Platform。南方科技大学深港微电子学院助理教授、隼瞻科技 AI 研究科学家林龙扬在发布会上作《Axon 的“算力引擎”：全栈存算一体技术》报告。
+      en: WingSemi launched Axon Platform, a customizable computing platform for AI applications, in Shenzhen
+        on October 20. Longyang Lin, then an assistant professor at SUSTech’s School of Microelectronics and
+        an AI research scientist at WingSemi, spoke about the platform’s computing-in-memory engine and the
+        hardware and software that support it.
+  - image: images/news/axon-platform-4.jpg
+    alt:
+      zh: 林龙扬在 Axon Platform 发布会上介绍存算一体技术。
+      en: Longyang Lin discusses computing-in-memory at the Axon Platform launch.
+    caption:
+      zh: 林龙扬在 Axon Platform 发布会上介绍存算一体技术。
+      en: Longyang Lin discusses computing-in-memory at the Axon Platform launch.
+  - text:
+      zh: 林龙扬从板级、封装、存储宏到存储单元，介绍了逐步缩短数据在存储和计算之间传输距离的设计思路，并比较了数字与模拟、易失与非易失存算一体的不同方案。团队在 SRAM 和 MRAM 上验证了数字域存内计算宏，保持计算精度的同时，能效超过
+        100 TOPS/W。
+      en: Lin described how moving computation closer to stored data, from the board down to the package, memory
+        macro and bit cell, affects bandwidth and energy efficiency. He compared digital and analog approaches
+        in volatile and nonvolatile memory. The team validated digital computing-in-memory macros in both SRAM
+        and MRAM, preserving numerical precision while exceeding 100 TOPS/W.
+  - text:
+      zh: 他强调：“光靠一个存算阵列无法跑完端到端模型，阵列的峰值能效和系统能效之间有很大落差。”为此，Axon 平台提供全栈协同优化，通过 AdaPIM 存算芯片的可重构 4D-CIM 引擎与专用编译器，支持
+        CNN、Transformer 及混合模型，硬件利用率最高达 83.12%。
+      en: Lin pointed to the gap between the peak efficiency of a single array and the efficiency of a system
+        running a complete model. The AdaPIM chip pairs a reconfigurable 4D-CIM engine with a dedicated compiler.
+        It supports convolutional networks, transformers and hybrid models, reaching up to 83.12% hardware
+        utilization.
+  - text:
+      zh: Axon Platform 基于 RISC-V，集成标量核、向量单元、张量 NPU 阵列和片上互联。发布会上，曾轶介绍了平台整体架构，姚彦斌介绍了 ArchitStudio 和架构探索工具，陆斌介绍了可配置片上网络
+        HiCon-NoC。
+      en: Axon Platform combines a RISC-V scalar core, vector units, a tensor NPU array and an on-chip interconnect.
+        At the launch, Yi Zeng introduced the platform architecture, Yanbin Yao presented ArchitStudio and
+        the architecture exploration tools, and Bin Lu described the configurable HiCon-NoC interconnect.
+- id: wingsemi-joint-research-center
+  date: '2026-10-15'
+  source: https://mp.weixin.qq.com/s/q6pKlK67tYeo_aGSoN959Q
+  title:
+    zh: 南科大微电子–隼瞻科技联合研究中心揭牌，林龙扬受聘为 AI 研究科学家
+    en: SUSTech and WingSemi open joint research center and WingSemi appoints Longyang Lin as AI research scientist
+  blocks:
+  - text:
+      zh: 10月14日，南方科技大学深港微电子学院与隼瞻科技签署战略合作协议，并为南科大微电子–隼瞻科技联合研究中心揭牌。签约仪式上，隼瞻科技聘任学院助理教授、博士生导师林龙扬为 AI 研究科学家。
+      en: On October 14, SUSTech’s School of Microelectronics and WingSemi signed a strategic cooperation agreement
+        and inaugurated their joint research center. At the ceremony, WingSemi appointed Longyang Lin, then
+        an assistant professor and doctoral supervisor at the school, as an AI research scientist.
+  - image: images/news/wingsemi-joint-research-center-3.png
+    alt:
+      zh: 隼瞻科技向林龙扬颁发聘书。
+      en: Longyang Lin receives his letter of appointment from WingSemi.
+    caption:
+      zh: 隼瞻科技向林龙扬颁发聘书。
+      en: Longyang Lin receives his letter of appointment from WingSemi.
+  - text:
+      zh: 联合研究中心将围绕高性能 AI 处理器架构与编译器技术、存算一体技术开展研究，合作内容涵盖处理器架构设计、工具链开发、芯片实现与应用验证。
+      en: The center will study high-performance AI processor architectures and compilers, as well as computing-in-memory.
+        Joint projects will span architecture design, toolchain development, chip implementation and validation
+        in applications.
+  - image: images/news/wingsemi-joint-research-center-2.jpg
+    alt:
+      zh: 联合研究中心揭牌。左起为林龙扬、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
+      en: At the unveiling, from left, are Longyang Lin, Quan Pan, vice dean of SUSTech’s School of Microelectronics,
+        and Yi Zeng, WingSemi founder and CEO.
+    caption:
+      zh: 联合研究中心揭牌。左起为林龙扬、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
+      en: At the unveiling, from left, are Longyang Lin, Quan Pan, vice dean of SUSTech’s School of Microelectronics,
+        and Yi Zeng, WingSemi founder and CEO.
+  - text:
+      zh: 双方将面向端侧大模型、工业视觉和具身智能，推进专用架构（DSA）编译器优化、存算一体与 RISC-V 融合架构以及联合流片验证，并合作开展人才培养、知识产权布局和产学研项目申报。
+      en: For large models running on edge devices, industrial vision and embodied AI, the partners plan to
+        optimize compilers for domain-specific architectures, integrate computing-in-memory with RISC-V, and
+        validate chips through joint tape-outs. They will also train students together, develop intellectual
+        property and apply for collaborative research funding.
+- id: graduate-ic-competition-2026
+  date: '2026-08-20'
+  source: https://newshub.sustech.edu.cn/html/202608/47813.html
+  title:
+    zh: 林龙扬获第九届中国研究生创“芯”大赛优秀指导教师称号
+    en: Longyang Lin receives Outstanding Advisor Award at China’s ninth graduate chip design competition
+  blocks:
+  - text:
+      zh: 在南方科技大学举办的“华为杯”第九届中国研究生创“芯”大赛全国总决赛上，林龙扬老师获评优秀指导教师。南科大化梦媛老师也获此项荣誉。8月16日，大赛在南科大举行颁奖仪式。
+      en: Longyang Lin received the Outstanding Advisor Award at the national finals of the ninth Huawei Cup
+        China Graduate Chip Design Competition, hosted by SUSTech. Fellow SUSTech faculty member Mengyuan Hua
+        also received the award. The university hosted the awards ceremony on August 16.
+  - image: images/news/graduate-ic-competition-2026.jpg
+    alt:
+      zh: 第九届中国研究生创“芯”大赛会场内的参赛师生合影
+      en: Group photograph in the auditorium at the ninth China Graduate Chip Design Competition
+    caption:
+      zh: 全国总决赛现场。图片来自南方科技大学新闻网。
+      en: Participants at the national finals. Photo courtesy of SUSTech News.
+  - text:
+      zh: 本届大赛共有来自254所高校及科研院所的1885支队伍、5275名学生参赛，198支队伍进入全国总决赛。参赛队伍通过基础题笔试、上机设计、项目答辩和公开竞演等环节展示芯片设计能力。南科大参赛团队在自主命题赛道共获一等奖2项、二等奖2项。
+      en: The competition drew 5,275 students on 1,885 teams from 254 universities and research institutes.
+        Of those teams, 198 advanced to the national finals, where events included a written examination, computer-based
+        design, project defenses and public presentations. SUSTech teams won two first prizes and two second
+        prizes in the open-topic track.
+- id: vlsi-2026
+  date: '2026-07-06'
+  source: https://mp.weixin.qq.com/s/0D8toLGg0SdTOVJbRQQQyQ
+  title:
+    zh: 林龙扬团队在 VLSI Symposium 2026 发表低温量子纠错芯片和具身智能芯片成果
+    en: Lin group presents cryogenic quantum error correction and edge robot control chips at VLSI Symposium
+      2026
+  blocks:
+  - text:
+      zh: 6月14日至18日，2026 IEEE/JSAP Symposium on VLSI Technology and Circuits 在美国檀香山举行。南方科技大学深港微电子学院林龙扬团队的两篇论文分别面向4
+        K低温量子纠错和机器人端侧视觉–语言–动作模型推理。林龙扬为两篇论文的通讯作者，南科大均为第一单位。
+      en: At the 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits in Honolulu on June 14–18, Longyang
+        Lin’s group presented chips for quantum error correction at 4 K and for running vision-language-action
+        models on robots. Lin was the corresponding author of both papers, with SUSTech as the first affiliation.
+  - text:
+      zh: 低温全 MWPM 表面码解码芯片
+      en: A cryogenic full-MWPM surface code decoder
+  - text:
+      zh: 南科大与日本高知工科大学合作完成的表面码解码芯片论文入选大会 Highlight。访问学生吕浩然（南科大2025届硕士毕业生）与硕士生陈宇龙为共同第一作者。将解码器移至4 K，可缩短量子比特读出与室温处理器之间的数据传输路径。团队选择了精度较高的最小权完美匹配（MWPM）算法，解决其实时实现中的权重存储和搜索开销。
+      en: The symposium selected the decoder paper, a collaboration with Kochi University of Technology in
+        Japan, as a Highlight. Visiting student Haoran Lyu, a 2025 SUSTech master’s graduate, and master’s
+        student Yulong Chen were co-first authors. Decoding at 4 K reduces the distance between qubit readout
+        and processing. The team tackled the weight storage and search costs of implementing full minimum-weight
+        perfect matching (MWPM) in real time.
+  - text:
+      zh: 芯片只存相邻边的权重，动态计算搜索所需的其他权重，将权重存储面积缩减至原来的1/989。并行匹配引擎搜索完整匹配空间，Lock-pair机制可根据不同量子平台的相干时间和物理错误率调整解码速度。40
+        nm CMOS芯片在4 K实测达到1.9 × 10⁻⁶的逻辑错误率、20.8 ns的解码时间和2.46 nJ的单次解码能耗。
+      en: The chip stores only adjacent-edge weights and computes the remaining weights on demand, cutting
+        weight storage area by a factor of 989. Parallel engines search the full matching space. A lock-pair
+        mechanism adjusts decoding speed to the qubit coherence time and physical error rate of each platform.
+        At 4 K, the fabricated 40 nm CMOS chip achieved a logical error rate of 1.9 × 10⁻⁶ and a decoding time
+        of 20.8 ns, using 2.46 nJ per decode.
+  - image: images/news/vlsi-2026-2.png
+    alt:
+      zh: 全 MWPM 表面码解码器架构。
+      en: Architecture of the full-MWPM surface code decoder.
+    caption:
+      zh: 全 MWPM 表面码解码器架构。
+      en: Architecture of the full-MWPM surface code decoder.
+  - image: images/news/vlsi-2026-3.png
+    alt:
+      zh: 40 nm 解码芯片照片与 4 K 低温测试环境。
+      en: The 40 nm decoder die and its 4 K measurement setup.
+    caption:
+      zh: 40 nm 解码芯片照片与 4 K 低温测试环境。
+      en: The 40 nm decoder die and its 4 K measurement setup.
+  - text:
+      zh: 面向机器人控制的可扩展视觉–语言–动作边缘处理器
+      en: A scalable vision-language-action edge processor for robot control
+  - text:
+      zh: 第二项工作由南科大与北京犀灵视觉、合肥睿科微电子合作完成，博士生王瑾和硕士生杨郑轲为共同第一作者。视觉–语言–动作（VLA）模型需要从图像和语言指令连续生成机器人控制动作。相邻动作步骤之间的大量视觉信息保持静止，重复计算会拖慢视觉语言模型，动作生成模型则受限于片外存储访问。
+      en: The second paper was a collaboration with Beijing Xiling Vision and Hefei Ruike Microelectronics.
+        Doctoral student Jin Wang and master’s student Zhengke Yang were co-first authors. A vision-language-action
+        (VLA) model must continuously translate images and language instructions into robot actions. Processing
+        unchanged visual information from one step to the next slows the vision-language model, while the action
+        model is limited by off-chip memory access.
+  - text:
+      zh: 芯片通过基于 SimHash 的时序 token 过滤跳过静态视觉 token 的重复运算。混合 RRAM–SRAM 近存计算架构将权重存入嵌入式 RRAM，在 SRAM 中缓冲中间激活值，通过压缩和数据流编排消除推理时的片外存储访问。团队用16颗55
+        nm芯片搭建模块，实测感知到动作的端到端延迟为6.7 ms，对应150 Hz的控制频率，单次推理能耗为12.74 mJ。
+      en: SimHash-based temporal token filtering skips repeated computations on static visual tokens. A hybrid
+        near-memory architecture stores weights in embedded RRAM and buffers intermediate activations in SRAM.
+        Compression and dataflow scheduling eliminate off-chip memory accesses during inference. A module built
+        from sixteen 55 nm chips achieved 6.7 ms perception-to-action latency, equivalent to a 150 Hz control
+        rate, using 12.74 mJ per inference.
+  - image: images/news/vlsi-2026-5.png
+    alt:
+      zh: VLA 处理器与混合 RRAM–SRAM 近存计算架构。
+      en: VLA processor and its hybrid RRAM–SRAM near-memory architecture.
+    caption:
+      zh: VLA 处理器与混合 RRAM–SRAM 近存计算架构。
+      en: VLA processor and its hybrid RRAM–SRAM near-memory architecture.
+  - image: images/news/vlsi-2026-6.png
+    alt:
+      zh: 55 nm 处理器芯片照片及 LIBERO 基准任务演示。
+      en: The 55 nm processor die and demonstration using the LIBERO benchmark.
+    caption:
+      zh: 55 nm 处理器芯片照片及 LIBERO 基准任务演示。
+      en: The 55 nm processor die and demonstration using the LIBERO benchmark.
+  - text:
+      zh: H. Lyu, Y. Chen, H. Li, Z. Yang, W. Liao, J. Li and L. Lin, “A Full-MWPM Surface Code Decoder with
+        On-the-Fly Weight Computation and Cross-Platform Adaptability Achieving 1.9×10^-6 LER and 20.8-ns Decode
+        Time at 4K,” 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits, Honolulu, HI, USA, 2026.
+      en: H. Lyu, Y. Chen, H. Li, Z. Yang, W. Liao, J. Li and L. Lin, “A Full-MWPM Surface Code Decoder with
+        On-the-Fly Weight Computation and Cross-Platform Adaptability Achieving 1.9×10^-6 LER and 20.8-ns Decode
+        Time at 4K,” 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits, Honolulu, HI, USA, 2026.
+  - text:
+      zh: J. Wang, Z. Yang, Y. Chen, Y. Zhang, H. Li, R. Peng, Z. Kong, L. Ran, X. Feng, Z. Lyu, L. Zhao, J.
+        Li, Y. Li, F. Zhou and L. Lin, “A Scalable Vision-Language-Action Edge Processor with Token Filtering
+        and Hybrid Processing-Near Memory for 6.7-ms Perception-to-Action Latency in Robot Control,” 2026 IEEE/JSAP
+        Symposium on VLSI Technology and Circuits, Honolulu, HI, USA, 2026.
+      en: J. Wang, Z. Yang, Y. Chen, Y. Zhang, H. Li, R. Peng, Z. Kong, L. Ran, X. Feng, Z. Lyu, L. Zhao, J.
+        Li, Y. Li, F. Zhou and L. Lin, “A Scalable Vision-Language-Action Edge Processor with Token Filtering
+        and Hybrid Processing-Near Memory for 6.7-ms Perception-to-Action Latency in Robot Control,” 2026 IEEE/JSAP
+        Symposium on VLSI Technology and Circuits, Honolulu, HI, USA, 2026.
+- id: isscc-2026
+  date: '2026-03-22'
+  source: https://mp.weixin.qq.com/s/N8Wt3sHan-XtIeShh42z7Q
+  title:
+    zh: 林龙扬课题组在 ISSCC 2026 发表全模拟智能视觉芯片和抗辐射自修复图像传感器成果
+    en: Lin group presents an all-analog vision SoC and a radiation-hardened self-healing imager at ISSCC 2026
+  blocks:
+  - text:
+      zh: 在旧金山举行的国际固态电路大会（ISSCC 2026）上，南方科技大学深港微电子学院林龙扬课题组发表两篇智能视觉芯片论文，分别研究边缘视觉推理中的信号转换能耗和太空成像中的辐射损伤与传输带宽。林龙扬为两篇论文的通讯作者，南科大深港微电子学院为第一通讯单位。
+      en: At the 2026 IEEE International Solid-State Circuits Conference in San Francisco, Longyang Lin’s group
+        presented two vision chips. One addresses the energy cost of signal conversion in edge inference. The
+        other tackles radiation damage and downlink bandwidth in space imaging. Lin was the corresponding author
+        of both papers, with SUSTech’s School of Microelectronics as the lead corresponding institution.
+  - text:
+      zh: 全模拟端到端智能视觉 SoC
+      en: An all-analog sensing-to-inference vision SoC
+  - text:
+      zh: 团队与犀灵视觉、睿科微电子合作开发了55 nm智能视觉SoC，第一作者为杨郑轲。芯片将脉宽调制图像传感器与阻变存储器（RRAM）存算阵列结合。传感器输出的时间脉冲直接驱动阵列，计算结果以电压形式写入具有线性恢复能力的模拟存储器（LR-AMEM）。内置电压–时间转换器将结果转换为下一层的输入脉冲，省去传感与计算之间、神经网络各层之间的模数转换。
+      en: The team developed the 55 nm vision SoC with Xiling Vision and Ruike Microelectronics. Zhengke Yang
+        was first author. A pulse-width-modulated image sensor drives an RRAM computing-in-memory array directly.
+        Linearity-recovery analog memory (LR-AMEM) stores the resulting voltages, and its built-in voltage-to-time
+        converter generates the input pulses for the next layer. This avoids analog-to-digital conversion both
+        at the sensor interface and between neural network layers.
+  - text:
+      zh: 实测传感能耗为11 pJ/(像素·帧)，乘加运算峰值能效为8,791 TOPS/W，系统端到端能效为346 TOPS/W。芯片验证了特征提取、图像分类和目标检测三类任务。
+      en: Measurements showed a sensing energy of 11 pJ per pixel per frame, peak multiply–accumulate efficiency
+        of 8,791 TOPS/W and end-to-end system efficiency of 346 TOPS/W. The chip demonstrated feature extraction,
+        image classification and object detection.
+  - image: images/news/isscc-2026-2.png
+    alt:
+      zh: 全模拟智能视觉 SoC 的架构。
+      en: Architecture of the all-analog vision SoC.
+    caption:
+      zh: 全模拟智能视觉 SoC 的架构。
+      en: Architecture of the all-analog vision SoC.
+  - image: images/news/isscc-2026-3.png
+    alt:
+      zh: 55 nm 芯片照片及三种视觉任务的测试结果。
+      en: The 55 nm die and results for the three vision tasks.
+    caption:
+      zh: 55 nm 芯片照片及三种视觉任务的测试结果。
+      en: The 55 nm die and results for the three vision tasks.
+  - text:
+      zh: 面向航天应用的自修复 CMOS 图像传感器
+      en: A self-healing CMOS imager for space applications
+  - text:
+      zh: 第二篇论文由程全、杨郑轲共同第一署名。芯片将局部在线热退火与分块自适应压缩集成在同一个CMOS图像传感器中。当辐射损伤像素时，6T脉宽调制像素电路通过正向偏置加热受损位置，相邻像素插值维持成像。逻辑电路则通过冗余触发器定位出现时序错误的路径，利用局部高频时钟产生焦耳热，对受损逻辑进行修复。
+      en: Quan Cheng and Zhengke Yang were co-first authors of the second paper. Its CMOS imager integrates
+        local online thermal annealing with tile-adaptive compression. Forward bias heats damaged sites in
+        the six-transistor pulse-width-modulated pixels, while interpolation from neighboring pixels maintains
+        imaging. In the digital logic, redundant flip-flops identify paths with timing errors, and a local
+        high-frequency clock generates Joule heat to anneal those paths.
+  - text:
+      zh: 在20 kGy的X射线辐照后，芯片初始暗电流增至原来的约181倍。数轮在线退火后，像素和逻辑电路的漏电流相对受损状态分别降低4.82倍和3.97倍。片上压缩引擎保留感兴趣区域的细节，对平缓背景实施更高强度压缩，使图像数据量减少约75%。
+      en: Following 20 kGy of X-ray irradiation, dark current rose to about 181 times its original level. Several
+        rounds of online annealing reduced pixel and logic leakage by factors of 4.82 and 3.97, respectively,
+        relative to the damaged state. The on-chip compressor preserved detail in regions of interest and compressed
+        low-detail backgrounds more aggressively, cutting image data volume by approximately 75%.
+  - image: images/news/isscc-2026-6.png
+    alt:
+      zh: X 射线辐照后的修复测量与自适应图像压缩测试。
+      en: Measurements of recovery after X-ray irradiation and tests of adaptive image compression.
+    caption:
+      zh: X 射线辐照后的修复测量与自适应图像压缩测试。
+      en: Measurements of recovery after X-ray irradiation and tests of adaptive image compression.
+  - image: images/news/isscc-2026-7.png
+    alt:
+      zh: 抗辐射自修复 CMOS 图像传感器芯片照片。
+      en: Die photograph of the radiation-hardened self-healing CMOS imager.
+    caption:
+      zh: 抗辐射自修复 CMOS 图像传感器芯片照片。
+      en: Die photograph of the radiation-hardened self-healing CMOS imager.
+  - text:
+      zh: 以上研究得到了国家自然科学基金、广东省项目、南科大-犀灵视觉联合实验室以及南科大-存厚科技联合实验室的支持。
+      en: The projects received support from the National Natural Science Foundation of China, Guangdong provincial
+        programs, the SUSTech–Xiling Vision Joint Laboratory and the SUSTech–Cunhou Technology Joint Laboratory.
+  - text:
+      zh: 'Z. Yang, H. Yu, X. Liu, Z. Kong, H. Li, L. Ran, Z. Lyu, X. Feng, L. Zhao, Y. Li, J. Li, F. Zhou
+        and L. Lin, "A 55nm Intelligent Vision SoC Achieving 346TOPS/W System Efficiency via Fully Analog Sensing-to-Inference
+        Pipeline," 2026 IEEE International Solid-State Circuits Conference (ISSCC), San Francisco, CA, USA,
+        2026, pp. 126-128, doi: 10.1109/ISSCC49663.2026.11409209.'
+      en: 'Z. Yang, H. Yu, X. Liu, Z. Kong, H. Li, L. Ran, Z. Lyu, X. Feng, L. Zhao, Y. Li, J. Li, F. Zhou
+        and L. Lin, "A 55nm Intelligent Vision SoC Achieving 346TOPS/W System Efficiency via Fully Analog Sensing-to-Inference
+        Pipeline," 2026 IEEE International Solid-State Circuits Conference (ISSCC), San Francisco, CA, USA,
+        2026, pp. 126-128, doi: 10.1109/ISSCC49663.2026.11409209.'
+  - text:
+      zh: 'Q. Cheng*, Z. Yang*, H. Li, Q. Li, Z. Kong, G. Niu, Y. Liang, J. Li, J. Yoo, M. Hashimoto and L.
+        Lin, "A Radiation-Hardened Self-Healing CMOS Imager with Online Pixel/Logic Annealing and Tile-Adaptive
+        Compression for Space Applications," 2026 IEEE International Solid-State Circuits Conference (ISSCC),
+        San Francisco, CA, USA, 2026, pp. 390-392, doi: 10.1109/ISSCC49663.2026.11408995.'
+      en: 'Q. Cheng*, Z. Yang*, H. Li, Q. Li, Z. Kong, G. Niu, Y. Liang, J. Li, J. Yoo, M. Hashimoto and L.
+        Lin, "A Radiation-Hardened Self-Healing CMOS Imager with Online Pixel/Logic Annealing and Tile-Adaptive
+        Compression for Space Applications," 2026 IEEE International Solid-State Circuits Conference (ISSCC),
+        San Francisco, CA, USA, 2026, pp. 390-392, doi: 10.1109/ISSCC49663.2026.11408995.'
+- id: sustech-top-ten-2025
+  date: '2026-01-23'
+  source: https://mp.weixin.qq.com/s/OM95paVNTOmO4uIgfx1wMg
+  title:
+    zh: 林龙扬团队的全数字式非易失存算一体 AI 芯片入选南科大 2025 年度十大科技进展
+    en: The lab’s all-digital nonvolatile computing-in-memory AI chip named among SUSTech’s top ten advances
+      of 2025
+  blocks:
+  - text:
+      zh: 南方科技大学公布2025年度十大科技进展。由工学院推荐、深港微电子学院林龙扬团队完成的“突破‘存储墙’瓶颈：高能效全数字式非易失存算一体AI芯片”入选。学校通过院系推荐、专家评审、师生网络投票和评审工作办公室审议，选出十项年度成果。
+      en: SUSTech named the all-digital, nonvolatile computing-in-memory AI chip developed by Longyang Lin’s
+        team at the School of Microelectronics among its ten scientific and technological advances of 2025.
+        The College of Engineering nominated the work. The selection included expert review, a campus-wide
+        vote and a final review by the selection office.
+  - image: images/news/sustech-top-ten-2025-2.jpg
+    alt:
+      zh: 南方科技大学 2025 年度十大科技进展。
+      en: SUSTech’s top ten scientific and technological advances of 2025.
+    caption:
+      zh: 南方科技大学 2025 年度十大科技进展。
+      en: SUSTech’s top ten scientific and technological advances of 2025.
+  - text:
+      zh: 数据在处理器与存储器之间搬运会消耗大量能量。团队将磁性随机存储器（MRAM）与40 nm CMOS工艺集成，设计并流片验证了全数字式非易失存算一体架构。芯片在存储单元内完成乘法和数字化，配合支持多比特精度的可重构累加器和全数字读出电路，在存内实现无损数字计算，省去了模数转换器。
+      en: Moving data between a processor and memory consumes energy. The team integrated magnetic random-access
+        memory (MRAM) with 40 nm CMOS and fabricated an all-digital nonvolatile computing-in-memory chip. Multiplication
+        and digitization take place in the memory cell. A reconfigurable accumulator supports multiple precisions,
+        and digital readout preserves numerical precision without an analog-to-digital converter.
+  - text:
+      zh: 团队还开发了翻转率感知的软硬件协同训练算法，在保持模型任务精度的前提下降低推理过程中的动态功耗。研究成果于2025年10月16日发表于 Nature Electronics，并获该刊以 Research
+        Briefing 形式介绍。
+      en: The team also developed a training algorithm that accounts for switching activity, reducing dynamic
+        power during inference while preserving task accuracy. Nature Electronics published the study on October
+        16, 2025, and featured it in a Research Briefing.
+- id: nvdcim-nature-electronics
+  date: '2025-10-18'
+  source: https://mp.weixin.qq.com/s/XUW8EKAg_wvF5H187rNlAw
+  title:
+    zh: 林龙扬课题组在 Nature Electronics 发表全并行非易失数字存算一体芯片
+    en: Longyang Lin’s group reports a fully parallel nonvolatile digital compute-in-memory chip in Nature
+      Electronics
+  blocks:
+  - text:
+      zh: 林龙扬课题组联合西安交通大学等单位，基于40纳米CMOS及自旋转移矩磁阻存储器（STT-MRAM）工艺，设计并流片验证了一款64 kb非易失数字存算一体芯片。论文“A lossless and
+        fully parallel spintronic compute-in-memory macro for artificial intelligence chips”发表于 Nature Electronics。课题组2024级博士生李瑚淼为论文第一署名作者，林龙扬和西安交通大学闵泰为通讯作者，南方科技大学为第一单位和通讯单位。
+      en: Longyang Lin’s group and collaborators at Xi’an Jiaotong University and other institutions fabricated
+        and tested a 64 kb digital compute-in-memory macro using 40 nm CMOS and spin-transfer torque magnetic
+        RAM (STT-MRAM). Their paper, “A lossless and fully parallel spintronic compute-in-memory macro for
+        artificial intelligence chips,” appeared in Nature Electronics. Humiao Li, who joined the lab’s doctoral
+        program in 2024, is the first-listed author. Longyang Lin and Tai Min of Xi’an Jiaotong University
+        are the corresponding authors. SUSTech is the first-listed and a corresponding institution.
+  - image: images/news/ne2025-nvdcim-paper.png
+    alt:
+      zh: Nature Electronics 论文首页
+      en: The paper in Nature Electronics
+    caption:
+      zh: Nature Electronics 论文首页
+      en: The paper in Nature Electronics
+  - text:
+      zh: 存算一体架构把矩阵向量乘法移入存储阵列，减少了处理器与存储器之间的数据搬运。传统模拟式实现的精度容易受工艺、电压和温度变化影响，数模和模数转换器也会增加面积和功耗。团队在STT-MRAM位单元中直接完成单比特乘法和数字化，输出输入与权重的逻辑“与”结果，省去了这些转换器。
+      en: Computing matrix–vector products in the memory array reduces data movement between processor and
+        memory. In analog implementations, accuracy can vary with process, voltage and temperature, and data
+        converters add area and power overhead. The team’s bitcell multiplies a one-bit input by its stored
+        weight and digitizes the result inside the cell, producing a logical AND without separate data converters.
+  - text:
+      zh: 全精度加法树和可重构累加器支持4、8、12和16比特输入与权重，实现全并行、精度无损的矩阵向量乘法。在算法层，团队将阵列输入信号的翻转率作为正则项引入神经网络训练，在保持模型精度的同时降低推理过程的动态功耗。
+      en: A full-precision adder tree and a reconfigurable accumulator support 4-, 8-, 12- and 16-bit inputs
+        and weights, enabling fully parallel, lossless matrix–vector multiplication. The team also added an
+        input toggle-rate penalty to the network’s training objective. Reducing bit transitions during inference
+        lowered dynamic power while preserving model accuracy.
+  - image: images/news/ne2025-nvdcim-overview.png
+    alt:
+      zh: 非易失数字存算一体芯片的位单元、电路架构与芯片照片
+      en: Bitcell, circuit architecture and die micrograph of the nonvolatile digital compute-in-memory macro
+    caption:
+      zh: 非易失数字存算一体芯片的位单元、电路架构与芯片照片
+      en: Bitcell, circuit architecture and die micrograph of the nonvolatile digital compute-in-memory macro
+  - text:
+      zh: 本研究获国家重点研发计划、国家自然科学基金和深圳市高等院校稳定支持计划等资助。论文 DOI 为 10.1038/s41928-025-01479-y。
+      en: The work received support from China’s National Key R&D Program, the National Natural Science Foundation
+        of China and Shenzhen’s stable funding program for higher education institutions. The paper’s DOI is
+        10.1038/s41928-025-01479-y.
+- id: '231307'
+  date: '2025-05-02'
+  source: https://mp.weixin.qq.com/s/KRcLYcaXae3yVWiCFLH58w
+  title:
+    zh: 林龙扬课题组两项芯片成果入选 VLSI Symposium 2025
+    en: Two papers from Longyang Lin’s group accepted at the 2025 VLSI Symposium
+  blocks:
+  - text:
+      zh: 2025年VLSI Symposium公布录用结果，林龙扬课题组的亚纳瓦晶体振荡器和抗辐射神经形态图像传感器两项成果入选。会议定于6月8日至12日在日本京都召开。
+      en: The 2025 Symposium on VLSI Technology and Circuits accepted two papers from Longyang Lin’s group,
+        on a subnanowatt crystal oscillator and a radiation-hardened neuromorphic imager. The symposium was
+        scheduled for June 8–12 in Kyoto, Japan.
+  - image: images/news/vlsi2025-kyoto.png
+    alt:
+      zh: 2025年VLSI Symposium京都会议信息
+      en: Announcement of the 2025 VLSI Symposium in Kyoto
+    caption:
+      zh: 2025年VLSI Symposium京都会议信息
+      en: Announcement of the 2025 VLSI Symposium in Kyoto
+  - text:
+      zh: 第一项成果采用22 nm FDSOI工艺，结合自适应脉冲注入与幅度调节，在0.3 V供电下实现425 pW、32 kHz晶体振荡器，工作温度覆盖−40 °C至125 °C。2023级硕士生王绪业和2023级博士生朱英杰为共同第一作者。
+      en: The first paper describes a 425 pW, 32 kHz crystal oscillator fabricated in 22 nm FDSOI. Adaptive
+        pulse injection and amplitude regulation enable operation at 0.3 V over a temperature range of −40
+        °C to 125 °C. Xuye Wang, a master’s student, and Yingjie Zhu, a doctoral student, both from the 2023
+        cohort, are the co-first authors.
+  - text:
+      zh: 第二项成果面向空间机器人，将自愈脉冲像素与统一的脉冲神经网络集成于抗辐射神经形态图像传感器中。访问博士生程全为第一作者。林龙扬为两篇论文的通讯作者，南科大深港微电子学院为第一单位，相关工作均获国家自然科学基金支持。
+      en: The second paper presents a radiation-hardened neuromorphic imager for space robotics that combines
+        self-healing spiking pixels with a unified spiking neural network. Visiting doctoral student Quan Cheng
+        is the first author. Longyang Lin is the corresponding author of both papers. SUSTech’s School of Microelectronics
+        is the first-listed institution on each, and both projects received support from the National Natural
+        Science Foundation of China.
+- id: cicc-2025
+  date: '2025-05-01'
+  source: https://mp.weixin.qq.com/s/5fFN-YAAQHo1LJ7bR2UKgw
+  title:
+    zh: 林龙扬课题组在 CICC 2025 报告面向 CNN 与 Transformer 的可重构存算一体加速器
+    en: Longyang Lin’s group presents a reconfigurable compute-in-memory accelerator for CNNs and Transformers
+      at CICC 2025
+  blocks:
+  - text:
+      zh: 4月13日至16日，林龙扬课题组在美国波士顿举行的IEEE专用集成电路会议（CICC）报告了一款22 nm可重构存算一体加速芯片。论文第一作者为2022级博士生王瑾，林龙扬为通讯作者，南方科技大学为第一单位。该成果同时入选ISSCC
+        2025学生科研前瞻单元，并在会议期间进行了现场芯片演示。
+      en: Longyang Lin’s group presented its 22 nm reconfigurable compute-in-memory (CIM) accelerator at the
+        IEEE Custom Integrated Circuits Conference (CICC), held in Boston on April 13–16. Jin Wang, a doctoral
+        student from the 2022 cohort, is the first author, Longyang Lin is the corresponding author, and SUSTech
+        is the first-listed institution. The work was also selected for the Student Research Preview at ISSCC
+        2025, where the team gave a live chip demonstration.
+  - text:
+      zh: 卷积神经网络和Transformer对并行计算和数据重用的需求各不相同。固定并行度的存算阵列难以充分利用硬件，片外数据搬运消耗能量，softmax和层归一化等向量算子也会限制端到端推理速度。
+      en: CNN and Transformer operators have different parallelism and data-reuse requirements. Fixed array
+        parallelism can leave compute resources idle, off-chip memory access consumes energy, and vector operations
+        such as softmax and layer normalization can limit end-to-end inference throughput.
+  - image: images/news/cicc2025-motivation.png
+    alt:
+      zh: CNN和Transformer加速中的算子映射、数据复用与向量计算问题
+      en: Operator mapping, data reuse and vector processing challenges in CNN and Transformer inference
+    caption:
+      zh: CNN和Transformer加速中的算子映射、数据复用与向量计算问题
+      en: Operator mapping, data reuse and vector processing challenges in CNN and Transformer inference
+  - text:
+      zh: 团队提出四维可重构存算单元，按算子的形状动态调整并行度，硬件利用率最高提升至原来的2.6倍。编译器根据访存特征配置全局缓存和寄存器的数据重用方式。向量引擎将三阶段计算改为两阶段在线计算，并结合流水线并行，使softmax和层归一化等算子的吞吐率提升59%。
+      en: The team’s four-dimensional CIM mapping adjusts parallelism to the shape of each operator, improving
+        hardware utilization by up to 2.6×. The compiler configures data reuse across the global buffer and
+        registers according to each operator’s memory-access pattern. A pipelined vector engine uses a two-stage
+        online algorithm in place of a three-stage computation, raising throughput for operators such as softmax
+        and layer normalization by 59%.
+  - image: images/news/cicc2025-techniques.png
+    alt:
+      zh: 四维存算映射、自适应特征复用和两阶段向量计算
+      en: Four-dimensional CIM mapping, adaptive feature reuse and two-stage vector processing
+    caption:
+      zh: 四维存算映射、自适应特征复用和两阶段向量计算
+      en: Four-dimensional CIM mapping, adaptive feature reuse and two-stage vector processing
+  - text:
+      zh: 在VGG-16、ResNet-50和BERT上的芯片实测中，存算单元利用率达到88.9%至99.7%，系统能效最高为29.3 TOPS/W。本研究获国家自然科学基金、广东省基础与应用基础研究基金及存厚科技有限公司支持。
+      en: Measurements on VGG-16, ResNet-50 and BERT showed CIM utilization of 88.9% to 99.7% and peak system
+        energy efficiency of 29.3 TOPS/W. The work received support from the National Natural Science Foundation
+        of China, the Guangdong Basic and Applied Basic Research Foundation and Cunhou Technology.
+  - image: images/news/cicc2025-chip.png
+    alt:
+      zh: 22 nm加速器的整体架构与芯片照片
+      en: Architecture and die micrograph of the 22 nm accelerator
+    caption:
+      zh: 22 nm加速器的整体架构与芯片照片
+      en: Architecture and die micrograph of the 22 nm accelerator
+- id: sustech-nus-joint-program
+  date: '2024-12-25'
+  source: https://mp.weixin.qq.com/s/ICk2AI5SHgFQlGo8YLfoZg
+  title:
+    zh: 林龙扬主持深港微电子学院与新加坡国立大学“3+1+1”联合培养项目宣讲会
+    en: Longyang Lin hosts briefing on the SUSTech–NUS 3+1+1 joint degree program
+  blocks:
+  - text:
+      zh: 12月24日中午，林龙扬主持深港微电子学院与新加坡国立大学（NUS）“3+1+1”本硕联合培养项目第二场宣讲会。该项目主要面向学院大三本科生。80余名本科生到场了解项目设置与申请要求，新加坡国立大学设计与工程学院副教授龚萧担任主讲。
+      en: On December 24, Longyang Lin hosted the second information session on the 3+1+1 joint bachelor’s
+        and master’s program between SUSTech’s School of Microelectronics and the National University of Singapore
+        (NUS). More than 80 undergraduates attended. The program primarily serves third-year students in the
+        school. Associate Professor Xiao Gong of the NUS College of Design and Engineering gave the presentation.
+  - image: images/news/nus-2024-lin-opening.jpg
+    alt:
+      zh: 林龙扬在宣讲会上致开场辞
+      en: Longyang Lin gives the opening remarks
+    caption:
+      zh: 林龙扬在宣讲会上致开场辞
+      en: Longyang Lin gives the opening remarks
+  - text:
+      zh: 林龙扬在开场致辞中谈到国际视野对微电子人才培养的重要性，并介绍了联合培养项目为学生继续深造及职业发展带来的机会。龚萧随后介绍了新加坡国立大学苏州研究院、项目的培养模式、学分要求和课程设置，以及学费和生活费用。他还介绍了NUS微电子、半导体物理和集成电路设计等方向的教学和研究条件。
+      en: In his opening remarks, Lin discussed why an international perspective matters to microelectronics
+        students and the opportunities the program offers for further study and employment. Gong introduced
+        the NUS Suzhou Research Institute and explained the program structure, credit requirements, curriculum,
+        tuition and living costs. He also described teaching and research facilities for microelectronics,
+        semiconductor physics and integrated circuit design at NUS.
+  - image: images/news/nus-2024-gong-briefing.jpg
+    alt:
+      zh: 龚萧介绍联合培养项目
+      en: Xiao Gong introduces the joint program
+    caption:
+      zh: 龚萧介绍联合培养项目
+      en: Xiao Gong introduces the joint program
+  - text:
+      zh: 交流环节中，龚萧和新加坡国立大学苏州研究院陈老师回答了学生关于选课、学分置换、语言考试、申请流程、奖学金及就业前景的问题。图文来自刘碧。
+      en: During the discussion, Gong and a representative from the NUS Suzhou Research Institute, Chen, answered
+        students’ questions about courses, credit transfers, language tests, applications, scholarships and
+        career prospects. Reporting and photographs by Bi Liu.
+- id: '211115'
+  date: '2024-08-18'
+  source: https://mp.weixin.qq.com/s/6neLfPT7B7CjSIqQdWSjyA
+  title:
+    zh: 林龙扬课题组的亚纳瓦晶体振荡器与4 K数字芯片分别入选 VLSI Symposium 和 ESSERC
+    en: Longyang Lin’s group reports a subnanowatt crystal oscillator at VLSI Symposium and a 4 K digital chip
+      at ESSERC
+  blocks:
+  - text:
+      zh: 林龙扬课题组在超低功耗和超低温集成电路设计方面取得两项进展。2023级博士生朱英杰为VLSI Symposium 2024晶体振荡器论文的第一作者，2022级硕士生吕浩然为ESSERC 2024超低温CMOS论文的第一作者。林龙扬为两篇论文的通讯作者，南方科技大学为第一单位。
+      en: Two papers from Longyang Lin’s group address low-power timekeeping and cryogenic digital logic. Yingjie
+        Zhu, a doctoral student from the 2023 cohort, is the first author of the crystal oscillator paper at
+        the 2024 Symposium on VLSI Technology and Circuits. Haoran Lyu, a master’s student from the 2022 cohort,
+        is the first author of the cryogenic CMOS paper at ESSERC 2024. Longyang Lin is the corresponding author
+        and SUSTech the first-listed institution on both papers.
+  - text:
+      zh: 对于需要周期性唤醒的低功耗系统，晶体振荡器必须在工艺、电压和温度变化下保持稳定计时。团队用零电压检测闭环控制次谐波脉冲的注入时刻，避免时序偏差增加功耗或抖动。采用22 nm FDSOI工艺的32
+        kHz晶体振荡器面积极小，仅0.006 mm²，功耗为0.72 nW，艾伦偏差为11 ppb，可在−40 °C至125 °C工作。
+      en: Low-power systems that wake periodically need a stable time reference across process, supply and
+        temperature variations. The team used a zero-voltage detector in a feedback loop to time subharmonic
+        pulse injection and control the energy and jitter penalties of mistimed pulses. The 32 kHz oscillator,
+        fabricated in 22 nm FDSOI, occupies 0.006 mm², consumes 0.72 nW and achieves an Allan deviation of
+        11 ppb. Its operating range extends from −40 °C to 125 °C.
+  - image: images/news/vlsi2024-crystal-oscillator.png
+    alt:
+      zh: 32 kHz晶体振荡器的闭环脉冲注入电路及温度范围比较
+      en: Closed-loop pulse injection in the 32 kHz oscillator and comparison of operating temperature ranges
+    caption:
+      zh: 32 kHz晶体振荡器的闭环脉冲注入电路及温度范围比较
+      en: Closed-loop pulse injection in the 32 kHz oscillator and comparison of operating temperature ranges
+  - text:
+      zh: 量子比特的低温控制电子学受制于4 K温区有限的制冷功率。团队利用CMOS晶体管低温下的关断特性，在数字逻辑中交替设置常规电压摆幅和双边压降摆幅的逻辑门，开发了相应的超低温标准单元库，并通过全自动设计流程实现了一款40
+        nm RISC-V子系统芯片。相对于传统压降方式，该方案在4 K下使功耗降低34%，动态电压频率调节效率提升至原来的1.5倍。两项研究均获国家自然科学基金与广东省基础与应用基础研究基金支持。
+      en: The cooling power available at 4 K limits the power budget of electronics for qubit control. The
+        team exploited the cryogenic turn-off characteristics of CMOS transistors by alternating conventional-voltage-swing
+        gates with bi-voltage-scaled gates. It built a standard-cell library for this circuit style and implemented
+        a 40 nm RISC-V subsystem using a fully automated design flow. At 4 K, bi-voltage scaling reduced power
+        by 34% and improved dynamic voltage and frequency scaling efficiency by 1.5× relative to conventional
+        voltage scaling. Both studies received funding from the National Natural Science Foundation of China
+        and the Guangdong Basic and Applied Basic Research Foundation.
+  previous_id: '211123'
+- id: cunhou-joint-lab
+  date: '2023-10-12'
+  source: https://mp.weixin.qq.com/s/HkP-NCpWMw4NdWoHTWMhTw
+  title:
+    zh: 林龙扬出任深港微电子学院与存厚科技联合实验室主任
+    en: Longyang Lin named director of the joint laboratory with Shenzhen Cunhou Technology
+  blocks:
+  - text:
+      zh: 南方科技大学深港微电子学院与深圳市存厚科技有限公司签署合作协议，共建联合实验室。林龙扬助理教授出任实验室主任，其研究聚焦超低功耗集成电路和存算一体电路设计。李毅达助理教授担任实验室负责人，沈美博士、周菲迟博士和李嘉敏博士为核心成员。
+      en: Longyang Lin was named director of a joint laboratory established by the SUSTech School of Microelectronics
+        and Shenzhen Cunhou Technology. Lin studies ultra-low-power integrated circuits and compute-in-memory
+        circuit design. Yida Li leads the laboratory, whose core members include Mei Shen, Feichi Zhou and
+        Jiamin Li.
+  - image: images/news/cunhou-joint-lab.png
+    caption:
+      zh: 深港微电子学院与深圳市存厚科技有限公司联合实验室牌匾
+      en: Plaque of the joint laboratory established by the School of Microelectronics and Shenzhen Cunhou
+        Technology.
+    alt:
+      zh: 深港微电子学院与深圳市存厚科技有限公司联合实验室牌匾
+      en: Plaque of the joint laboratory established by the School of Microelectronics and Shenzhen Cunhou
+        Technology.
+  - text:
+      zh: 双方将围绕新型存储薄膜材料、存储器件和存算一体架构开展合作，研究薄膜材料检测方法、检测设备及存储芯片测试技术。存厚科技专注存算一体及新型存储芯片应用，双方希望通过联合研发、人才培养和应用示范，满足人工智能、自动驾驶等应用对存储速度、可靠性和功耗的要求。
+      en: The partners will investigate thin-film materials for emerging memories, memory devices and compute-in-memory
+        architectures. They plan to develop methods and instruments for characterizing thin films and testing
+        memory chips. Cunhou specializes in emerging memory and compute-in-memory chips. The joint research,
+        training and application demonstrations will address the speed, reliability and power requirements
+        of AI and autonomous driving.
+- id: jssc-vlsi-security-2023
+  date: '2023-10-11'
+  source: https://mp.weixin.qq.com/s/aNhUp94nd3aOXHo9srGBfg
+  title:
+    zh: 林龙扬课题组在 JSSC 和 VLSI Symposium 报道三项芯片安全研究
+    en: Longyang Lin’s group reports three studies on chip security in JSSC and at the VLSI Symposium
+  blocks:
+  - text:
+      zh: 林龙扬课题组与新加坡国立大学 Massimo Alioto 教授团队合作，针对激光电压探测和神经网络侧信道逆向工程提出三种片上防护方案。林龙扬为三篇论文的共同第一作者，并担任 JSSC 论文通讯作者。三项工作分别以新加坡国立大学和南方科技大学为第一、第二通讯单位。
+      en: Longyang Lin’s group and Massimo Alioto’s team at the National University of Singapore (NUS) reported
+        three chip-level defenses against laser voltage probing and side-channel reverse engineering of neural
+        networks. Lin shared first authorship on all three papers and was a corresponding author of the JSSC
+        paper. NUS and SUSTech were the first and second corresponding institutions on the three studies.
+  - text:
+      zh: 在 IEEE Journal of Solid-State Circuits 发表的工作中，张慧和林龙扬等人利用标准数字逻辑单元中的寄生二极管构建光传感器，并在芯片中嵌入分布式检测器。传感器符合标准单元和布局布线规则，可接入现有商用自动化设计流程。28
+        nm 测试芯片在标准制造与封装条件下实现了全区域、全天候检测，可覆盖带隙波长两侧的激光探测。
+      en: In the IEEE Journal of Solid-State Circuits, Hui Zhang, Lin and colleagues reported optical sensors
+        built from parasitic diodes in digital logic cells, coupled to distributed on-chip detectors. The sensors
+        conform to standard-cell and place-and-route rules for integration into commercial design flows. A
+        28 nm chip made with standard fabrication and packaging processes demonstrated full-area, always-on
+        detection at wavelengths on both sides of the bandgap wavelength.
+  - image: images/news/jssc-lvp-optical-2023.png
+    caption:
+      zh: 光传感检测方案的芯片照片及测试环境
+      en: Test chip and measurement setup for optical detection of laser voltage probing.
+    alt:
+      zh: 光传感检测方案的芯片照片及测试环境
+      en: Test chip and measurement setup for optical detection of laser voltage probing.
+  - text:
+      zh: 同年发表于 VLSI Symposium 的第一项工作由张慧和林龙扬共同第一署名。研究人员以关断晶体管作热传感器，按菱形阵列分布在芯片上。在 28 nm 芯片测试中，该方案实现 100% 区域覆盖，面积开销为
+        58%，约为先前最佳方案的五分之二，额外功耗低于 0.1%。
+      en: In the first VLSI Symposium paper, co-first authors Zhang and Lin used off-state transistors as thermal
+        sensors in a diamond pattern across the die. On a 28 nm chip, the design achieved full-area coverage
+        with 58% area overhead, about two-fifths of the previous best overhead for comparable coverage. The
+        additional power consumption was below 0.1%.
+  - image: images/news/vlsi-lvp-thermal-2023.png
+    caption:
+      zh: 热传感检测芯片与测试设备
+      en: Thermal detection chip and measurement equipment.
+    alt:
+      zh: 热传感检测芯片与测试设备
+      en: Thermal detection chip and measurement equipment.
+  - text:
+      zh: 另一篇 VLSI Symposium 论文由方强和林龙扬共同第一署名。团队将多级混排与基于机器学习的动态、静态功率补偿结合，保护神经网络权重，并支持电压调节。40 nm 芯片的测试表明，与此前最佳方案相比，在无额外延迟的条件下，额外功耗降至约三分之一，披露权重所需的最少跟踪次数提高了约
+        100 倍。
+      en: In the second VLSI Symposium paper, co-first authors Qiang Fang and Lin combined multilevel shuffling
+        with machine-learning-based dynamic and static power compensation to protect neural-network weights
+        across supply voltages. Measurements on a 40 nm chip showed power overhead of about one-third of the
+        previous best result and a roughly hundredfold increase in the minimum number of traces required for
+        disclosure, with no additional latency.
+  - image: images/news/vlsi-neural-security-2023.png
+    caption:
+      zh: 神经网络保护芯片及实验测试平台
+      en: Neural-network protection chip and experimental test setup.
+    alt:
+      zh: 神经网络保护芯片及实验测试平台
+      en: Neural-network protection chip and experimental test setup.
+- id: xiling-joint-lab
+  date: '2023-01-13'
+  source: https://mp.weixin.qq.com/s/j5EoWKQ1PaVi9hjHj0rpgA
+  title:
+    zh: 林龙扬加入深港微电子学院与犀灵视觉神经形态感存算芯片联合实验室
+    en: Longyang Lin joins the SUSTech–Xiling Vision joint laboratory for neuromorphic chips
+  blocks:
+  - text:
+      zh: 林龙扬助理教授作为核心成员加入深港微电子学院与北京犀灵视觉科技有限公司共建的神经形态感存算芯片联合实验室。联合实验室由周菲迟副教授负责，李毅达助理教授、李嘉敏助理教授同为核心成员。
+      en: Longyang Lin joined the new joint laboratory for neuromorphic chips integrating sensing, memory and
+        computing as a core member. The SUSTech School of Microelectronics and Beijing Xiling Vision Technology
+        established the laboratory under the leadership of Feichi Zhou. Yida Li and Jiamin Li also serve as
+        core members.
+  - image: images/news/xiling-joint-lab-signing.png
+    caption:
+      zh: 深港微电子学院与犀灵视觉联合实验室签约仪式
+      en: Signing ceremony for the joint laboratory.
+    alt:
+      zh: 深港微电子学院与犀灵视觉联合实验室签约仪式
+      en: Signing ceremony for the joint laboratory.
+  - text:
+      zh: 双方将围绕新型神经形态器件与芯片开展长期合作，探索适用于边缘处理的应用场景和产品。犀灵视觉在感存算融合像素阵列、感算器件及三维堆叠芯片方面已有研发基础。其单芯片智能视觉传感器将像素与计算单元结合，已实现超高帧率边缘视觉处理。联合实验室将支持技术研发与集成、人才培养、应用示范及成果转化。
+      en: The partners will develop neuromorphic devices and chips and investigate how to implement them in
+        products for edge processing. Xiling Vision works on pixel arrays that integrate sensing, memory and
+        computing, as well as sensor-computing devices and three-dimensional chip stacks. Its single-chip vision
+        sensor combines pixels and compute elements to process images at ultrahigh frame rates at the edge.
+        The laboratory will support joint development, integration, training, demonstrations and technology
+        transfer.
+- id: nsfc-2022
+  date: '2022-09-09'
+  source: https://mp.weixin.qq.com/s/umBeEwclnRkRumJXxaVEkg
+  title:
+    zh: 林龙扬获国家自然科学基金面上项目资助
+    en: Longyang Lin receives an NSFC General Program grant for energy-autonomous sensing and computing chips
+  blocks:
+  - text:
+      zh: 国家自然科学基金委员会公布 2022 年度部分项目评审结果，林龙扬负责的“基于全模拟域数据路径的能量自主智能感算芯片关键技术”获面上项目资助。
+      en: The National Natural Science Foundation of China awarded Longyang Lin a General Program grant for
+        his project on key technologies for energy-autonomous intelligent sensing and computing chips with
+        an all-analog data path.
+  - text:
+      zh: 深港微电子学院本次共有六个项目获批，其中四项为面上项目、两项为青年科学基金项目，六项合计获资助 278 万元。
+      en: The School of Microelectronics received six awards in this round, comprising four General Program
+        grants and two Young Scientists Fund grants. Together, the six projects received RMB 2.78 million.
+  - image: images/news/nsfc-2022-projects.png
+    caption:
+      zh: 2022 年学院获批项目名单，林龙扬负责的面上项目列于第二行
+      en: The school’s 2022 list of funded projects. Lin’s General Program grant appears in the second row.
+    alt:
+      zh: 2022 年学院获批项目名单，林龙扬负责的面上项目列于第二行
+      en: The school’s 2022 list of funded projects. Lin’s General Program grant appears in the second row.
+- id: isscc
+  date: '2022-03-03'
+  source: https://mp.weixin.qq.com/s/pheRMHVqRl8UduuaTF3HEQ
+  title:
+    zh: 林龙扬课题组在 ISSCC 2022 报道芯片安全研究，并参与无人机超声成像芯片研制
+    en: Longyang Lin’s group reports a chip-security technique and contributes to an ultrasound imaging chip
+      at ISSCC 2022
+  blocks:
+  - text:
+      zh: 林龙扬课题组与新加坡国立大学 Massimo Alioto 教授团队合作，在 2022 年 IEEE 国际固态电路会议（ISSCC）发表基于机器学习的芯片侧信道防护研究。方强和林龙扬为共同第一作者，南方科技大学深港微电子学院为共同联系单位。
+      en: At the 2022 IEEE International Solid-State Circuits Conference (ISSCC), Longyang Lin’s group and
+        Massimo Alioto’s team at the National University of Singapore presented a machine-learning technique
+        for protecting cryptographic chips against side-channel attacks. Qiang Fang and Lin shared first authorship.
+        The SUSTech School of Microelectronics was a corresponding institution.
+  - text:
+      zh: 加密运算中，与密钥有关的微小功耗变化可能泄露敏感信息。传统的噪声注入、电流均衡等保护措施需要掩盖整个加密核心的功耗波动，能量开销较大，芯片流片后也很难调整。对于传感节点、可穿戴设备和植入式设备，能否以较低功耗持续更新防护尤为重要。
+      en: Small, key-dependent changes in power consumption during encryption can reveal sensitive information.
+        Conventional measures such as noise injection or current equalization mask power fluctuations across
+        an entire cryptographic core, consume energy and are difficult to adapt after fabrication. Low overhead
+        and updatable protection matter particularly for sensor nodes, wearables and implantable devices.
+  - image: images/news/isscc-2022-countermeasures.png
+    caption:
+      zh: 不同类别的侧信道防护方法
+      en: Comparison of side-channel countermeasures.
+    alt:
+      zh: 不同类别的侧信道防护方法
+      en: Comparison of side-channel countermeasures.
+  - text:
+      zh: 团队提出一种设计自适应的功率补偿电路。特征提取电路对加密处理器中与密钥相关的累积能量建模，机器学习电路预测所需的补偿量，再由数字控制的电容阵列完成补偿。该方法可在多种加密算法间复用，并允许在设备服役期间通过固件更新防护功能。
+      en: The team developed a design-adaptive power-compensation circuit. Feature-extraction circuitry models
+        the accumulated energy associated with key-dependent signals. A machine-learning circuit predicts the
+        compensation required, which a digitally controlled capacitor array then delivers. The design supports
+        multiple encryption algorithms and lets a device’s protection be updated through firmware during its
+        service life.
+  - image: images/news/isscc-2022-compensation.png
+    caption:
+      zh: 基于机器学习的功率补偿电路架构
+      en: Architecture of the machine-learning-based power-compensation circuit.
+    alt:
+      zh: 基于机器学习的功率补偿电路架构
+      en: Architecture of the machine-learning-based power-compensation circuit.
+  - text:
+      zh: 研究人员在 40 nm CMOS 测试芯片上验证了 AES-128 和 PRESENT-80 两种加密算法的防护效果，并利用 PRESENT-80 演示了通过固件更新应对新型侧信道漏洞。测试结果显示，防护效果较此前最佳相关工作提高三倍以上，功耗开销为
+        8.6%，约为此前密钥披露所需跟踪次数最高方案的六分之一。
+      en: Experiments on a 40 nm CMOS test chip demonstrated protection for both AES-128 and PRESENT-80. The
+        team also used PRESENT-80 to demonstrate how a firmware update could address a newly identified vulnerability.
+        The reported protection improved more than threefold over the best previous result, with an 8.6% power
+        overhead. That overhead was lower by a factor of 5.8 than in the previous design with the highest minimum
+        trace count for key disclosure.
+  - image: images/news/isscc-2022-chip-pcb.png
+    caption:
+      zh: 40 nm 测试芯片及测试电路板
+      en: The 40 nm test chip and its test board.
+    alt:
+      zh: 40 nm 测试芯片及测试电路板
+      en: The 40 nm test chip and its test board.
+  - text:
+      zh: 林龙扬课题组还参与了新加坡国立大学 Jerald Yoo 副教授团队的 BatDrone 超声成像芯片研究，同样发表于本届 ISSCC。该系统面向 7 米距离的无人机应用，片上逐体素接收波束聚焦每秒可处理
+        983 万个焦点，延迟为 7.76 微秒。
+      en: Lin’s group also contributed to BatDrone, an ultrasound imaging chip developed with Jerald Yoo’s
+        group at the National University of Singapore and presented at the same conference. Designed for drone
+        applications at a range of seven meters, the system uses on-chip, per-voxel receive beam focusing to
+        process 9.83 million focal points per second with a latency of 7.76 microseconds.
+- id: interview
+  date: '2021-12-01'
+  source: https://mp.weixin.qq.com/s/7zN2smv4WrDF7CTT3OCH0g
+  title:
+    zh: 积累沉淀，化解万难 | 专访深港微电子学院林龙扬助理教授
+    en: 'Building experience and overcoming challenges: an interview with Assistant Professor Longyang Lin'
+  blocks:
+  - image: images/news/interview-lin.jpg
+    alt:
+      zh: 林龙扬在办公室
+      en: Longyang Lin in his office
+  - text:
+      zh: '#编者按：'
+      en: Editor’s note
+  - text:
+      zh: 我们在一个傍晚采访了林龙扬教授，他热情地带我们进他的办公室，和上课时给人的感觉一样，他待学生如同朋友，平等地和我们交流，年龄的距离似乎瞬间消失了，给我们留下了深刻的印象。
+      en: We interviewed Professor Longyang Lin one evening. He welcomed us into his office. Just as he does
+        in class, he spoke to us as equals, the way he would with friends. The age difference seemed to disappear
+        in an instant. That stayed with us.
+  - text:
+      zh: 走出国门，多种视角
+      en: Studying abroad and seeing things from another perspective
+  - text:
+      zh: 林龙扬教授本科就读于深圳大学和瑞典于默奥大学电子与电气工程系。在于默奥大学的一年，林老师感受到了许多和国内不同的地方，“我在瑞典读书的时候，和国内的教学还是有很大差别的。我们每个学期分成上下两个小学期，每个小学期只上两到三门课，但每门课学分比较多，课程时间跨度短，但课程少而精，基础打得很牢，相比之下在深大的学习过程之中更显得学的博而不精，在深大时要求同时上很多门课，同学们可能没有足够的时间彻底消化。瑞典的考试也很不一样，我们是给五个小时的时间，并且题量较少，可以翻阅资料，但是题目都是必须掌握相关知识并且经过充分思考才能做出来。在瑞典给我印象最深的一点就是我们和老师的关系都很好，大家都是平等坦诚地交流，像朋友一样，这对我的影响特别深刻，所以我也一直愿意和学生们平等交流。“
+      en: Professor Lin studied electrical and electronic engineering at Shenzhen University and Umeå University
+        in Sweden as an undergraduate. During his year at Umeå, he noticed many differences. “When I studied
+        in Sweden, the teaching was quite different from what I knew in China. Each semester was split into
+        two shorter terms. We took just two or three courses per term, but each carried more credits. With
+        a few subjects to concentrate on at a time, we built a solid foundation. At Shenzhen University, I
+        covered more ground but in less depth. We had to take so many courses at once that it could be hard
+        to absorb everything. Exams in Sweden were different, too. We had five hours and relatively few questions.
+        We could consult reference materials, but you had to understand the subject and think carefully to
+        solve the problems. What struck me most was how well we got along with our teachers. We spoke openly
+        as equals, like friends. That had a lasting influence on me. It’s why I’ve always wanted my students
+        to feel they can talk to me as equals.”
+  - text:
+      zh: 林老师说，出国确实能见识到很多不同的东西，发现很多不同的视角，要是有机会，希望同学们也可以出国看一看。
+      en: Professor Lin said that going abroad had shown him different ways of doing things and helped him
+        see things from other perspectives. He hoped his students would have the chance to experience that
+        for themselves.
+  - text:
+      zh: 敢于尝试，找到兴趣
+      en: Trying things out and finding an interest
+  - text:
+      zh: 本科毕业后，林老师留在了瑞典隆德大学攻读数字电路方向的硕士学位，其实最开始他也和大家一样比较迷茫，就有点从众心理地跟着周围的同仁一起选了这个方向，做着做着才慢慢产生了对这个方向的兴趣。他提到，在瑞典读硕士的时候，因为瑞典的各个职业的税后工资都相差不大，所以大家都是凭兴趣学习，周围的同学和老师们都很认真地在各自的方向上努力。
+      en: After graduating, Professor Lin stayed in Sweden to pursue a master’s degree in digital circuits
+        at Lund University. At first he felt as unsure as many of us do. He chose digital circuits partly because
+        his peers had chosen it, and his interest grew as he worked on it. He recalled that take-home pay in
+        Sweden varied relatively little across occupations, so people felt free to study what interested them.
+        The students and teachers around him worked hard in the fields they had chosen.
+  - text:
+      zh: 我作为一名高年级的本科生，不免对自己的技能缺乏产生焦虑，但林老师建议道：“在本科阶段，我认为兴趣才是最重要的，需要掌握的技能最好都是与自己感兴趣的方向相关，其实也不一定非要掌握什么技能，能找到自己真正感兴趣的方向就已经很不错了。”兴趣是最好的老师，从事与自己感兴趣的方向，就很容易坚持下去，这是林老师亲身经历得到的道理。
+      en: As a senior undergraduate, I sometimes worry about the skills I lack. Professor Lin offered this
+        advice. “As an undergraduate, I think the most important thing is to find out what interests you. Ideally,
+        the skills you learn will relate to that interest. There’s no particular skill you absolutely have
+        to master. Finding something you genuinely want to pursue is already an achievement.” He had learned
+        from experience how much easier it is to keep going when the work itself interests you.
+  - text:
+      zh: 静心积累，化解万难
+      en: Building knowledge patiently and working through difficulties
+  - text:
+      zh: 随后，我问林老师，科研遇到困难时究竟应该用什么心态来面对或者怎么解决它。林老师强调了一个词：积累。在他攻读硕士的时候，由于仿真软件不能满足他们设计的要求，他们必须手动更改EDA工具的设计，在这个过程中，林老师遇到了许多计算机方面的困难还有其他自己从未接触过的问题，也发现了很多之前只是了解但不清楚其本质的知识，于是他开始看书查漏补缺，有什么不懂的地方就看书或者向老师或者其他同学请教，补充自己的学识。眼看着每年流片的机会一次又一次地经过，别的组一年发两次paper，要说不着急那是不可能的，但他还是坚持了下来，不断积累自己的知识，三年后才发表了自己的第一篇文章，但第一次发表就刊登在了集成电路领域奥林匹克大会ISSCC上。林老师说到：“我自己一直有这样的感觉，就是你积累的知识多了，你看问题的视角也会不一样，这就是一个量变到质变的过程。”
+      en: I then asked Professor Lin how to approach difficulties in research and how to work through them.
+        He emphasized the importance of building knowledge over time. During his master’s studies, the simulation
+        software could not meet his group’s design requirements, so they had to modify the electronic design
+        automation tools by hand. He ran into unfamiliar computing problems and discovered gaps in his understanding
+        of things he thought he knew. He turned to books, his teachers and fellow students for help. As year
+        after year went by, so did opportunities to tape out a chip. Other groups were publishing two papers
+        a year, and of course he worried. He kept learning. It took three years to publish his first paper,
+        but it was at ISSCC, often called the Olympics of integrated circuits. “I’ve always felt that as you
+        build up knowledge, the way you look at a problem changes,” he said. “All those small gains eventually
+        make a qualitative difference.”
+  - text:
+      zh: 小编总结：
+      en: Closing thoughts
+  - text:
+      zh: 感受不同环境，以多种不同视角来看待问题，选择自己感兴趣的方向并付出努力，面对困难不断积累，不断沉淀，这是林老师用自己亲身经历给同学们的建议。非常感谢林龙扬老师能在百忙之中接受我们的采访，也祝愿林龙扬老师能在科研中再创佳绩。
+      en: Experience different environments. Look at a problem from more than one perspective. Choose a field
+        that interests you and put in the work. When you run into difficulties, give yourself time to build
+        and absorb what you need to know. This was Professor Lin’s advice to students, drawn from his own experience.
+        We thank him for making time for this interview and wish him continued success in his research.
+  - text:
+      zh: '编辑 | 段海东
+
+        采访 | 段海东
+
+        校对 | 王沛然
+
+        审核 | 刘晓光
+
+        @深港微电子学院学生会'
+      en: 'Editing and interview by Haidong Duan
+
+        Proofreading by Peiran Wang
+
+        Reviewed by Xiaoguang Liu
+
+        School of Microelectronics Student Union'
